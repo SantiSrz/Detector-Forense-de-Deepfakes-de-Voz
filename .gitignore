@@ -1,0 +1,16 @@
+# Entornos y caché de Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+
+# Ignorar audios pesados del dataset completo y pesos entrenados
+data/raw/
+data/processed/
+*.pt
+*.pth
+*.onnx
+
+# EXCEPCIÓN: Permitir los 40 audios del mini-dataset de muestra
+!data/sample/
+!data/sample/**

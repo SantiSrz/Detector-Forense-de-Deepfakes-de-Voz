@@ -1,0 +1,16 @@
+torch
+torchaudio
+transformers
+librosa
+soundfile
+pandas
+numpy
+scikit-learn
+xgboost
+tqdm
+datasets
+coqui-tts
+edge-tts
+matplotlib
+seaborn
+gradio
