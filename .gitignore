@@ -1,16 +1,19 @@
-# Entornos y caché de Python
+# Entornos virtuales y caché de Python
 __pycache__/
 *.py[cod]
 .venv/
+venv/
 env/
 
-# Ignorar audios pesados del dataset completo y pesos entrenados
-data/raw/
+# Audios pesados procesados y crudos (se comparten por Drive/OneDrive)
 data/processed/
-*.pt
-*.pth
-*.onnx
+data/raw/
+data/raw_team/
+*.wav
+*.mp3
+*.ogg
+*.m4a
 
-# EXCEPCIÓN: Permitir los 40 audios del mini-dataset de muestra
-!data/sample/
+# Mantener explícitamente en Git el índice maestro y las 40 muestras de prueba rápida
+!data/metadata.csv
 !data/sample/**
