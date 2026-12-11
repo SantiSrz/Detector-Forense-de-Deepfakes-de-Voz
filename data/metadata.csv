@@ -1199,6 +1199,30 @@ data/processed/fake_cross_tts/fake_cross_0057.wav,1,cross_es-MX-JorgeNeural,edge
 data/processed/fake_cross_tts/fake_cross_0058.wav,1,cross_es-AR-ElenaNeural,edge_tts,clean,test
 data/processed/fake_cross_tts/fake_cross_0059.wav,1,cross_es-AR-TomasNeural,edge_tts,clean,test
 data/processed/fake_cross_tts/fake_cross_0060.wav,1,cross_es-ES-AlvaroNeural,edge_tts,clean,test
+data/processed/real/real_team_audio _00.wav,0,team_audio ,none,clean,test
+data/processed/real/real_team_audio _01.wav,0,team_audio ,none,clean,test
+data/processed/real/real_team_audio _02.wav,0,team_audio ,none,clean,test
+data/processed/real/real_team_audio _03.wav,0,team_audio ,none,clean,test
+data/processed/real/real_team_audio _04.wav,0,team_audio ,none,clean,test
+data/processed/real/real_team_audio _05.wav,0,team_audio ,none,clean,test
+data/processed/real/real_team_audio _06.wav,0,team_audio ,none,clean,test
+data/processed/real/real_team_audio _07.wav,0,team_audio ,none,clean,test
+data/processed/real/real_team_audio _08.wav,0,team_audio ,none,clean,test
+data/processed/real/real_team_audio _09.wav,0,team_audio ,none,clean,test
+data/processed/real/real_team_audio _10.wav,0,team_audio ,none,clean,test
+data/processed/real/real_team_audio _11.wav,0,team_audio ,none,clean,test
+data/processed/fake_xtts/fake_xtts_team_audio _00.wav,1,team_audio ,xtts_v2,clean,test
+data/processed/fake_xtts/fake_xtts_team_audio _01.wav,1,team_audio ,xtts_v2,clean,test
+data/processed/fake_xtts/fake_xtts_team_audio _02.wav,1,team_audio ,xtts_v2,clean,test
+data/processed/fake_xtts/fake_xtts_team_audio _03.wav,1,team_audio ,xtts_v2,clean,test
+data/processed/fake_xtts/fake_xtts_team_audio _04.wav,1,team_audio ,xtts_v2,clean,test
+data/processed/fake_xtts/fake_xtts_team_audio _05.wav,1,team_audio ,xtts_v2,clean,test
+data/processed/fake_xtts/fake_xtts_team_audio _06.wav,1,team_audio ,xtts_v2,clean,test
+data/processed/fake_xtts/fake_xtts_team_audio _07.wav,1,team_audio ,xtts_v2,clean,test
+data/processed/fake_xtts/fake_xtts_team_audio _08.wav,1,team_audio ,xtts_v2,clean,test
+data/processed/fake_xtts/fake_xtts_team_audio _09.wav,1,team_audio ,xtts_v2,clean,test
+data/processed/fake_xtts/fake_xtts_team_audio _10.wav,1,team_audio ,xtts_v2,clean,test
+data/processed/fake_xtts/fake_xtts_team_audio _11.wav,1,team_audio ,xtts_v2,clean,test
 data/processed/test_degraded/whatsapp/real_spk10206_0160_whatsapp.wav,0,spk_10206,none,whatsapp,test
 data/processed/test_degraded/whatsapp/real_spk10206_0161_whatsapp.wav,0,spk_10206,none,whatsapp,test
 data/processed/test_degraded/whatsapp/real_spk10206_0162_whatsapp.wav,0,spk_10206,none,whatsapp,test
@@ -1441,6 +1465,30 @@ data/processed/test_degraded/whatsapp/fake_cross_0057_whatsapp.wav,1,cross_es-MX
 data/processed/test_degraded/whatsapp/fake_cross_0058_whatsapp.wav,1,cross_es-AR-ElenaNeural,edge_tts,whatsapp,test
 data/processed/test_degraded/whatsapp/fake_cross_0059_whatsapp.wav,1,cross_es-AR-TomasNeural,edge_tts,whatsapp,test
 data/processed/test_degraded/whatsapp/fake_cross_0060_whatsapp.wav,1,cross_es-ES-AlvaroNeural,edge_tts,whatsapp,test
+data/processed/test_degraded/whatsapp/real_team_audio _00_whatsapp.wav,0,team_audio ,none,whatsapp,test
+data/processed/test_degraded/whatsapp/real_team_audio _01_whatsapp.wav,0,team_audio ,none,whatsapp,test
+data/processed/test_degraded/whatsapp/real_team_audio _02_whatsapp.wav,0,team_audio ,none,whatsapp,test
+data/processed/test_degraded/whatsapp/real_team_audio _03_whatsapp.wav,0,team_audio ,none,whatsapp,test
+data/processed/test_degraded/whatsapp/real_team_audio _04_whatsapp.wav,0,team_audio ,none,whatsapp,test
+data/processed/test_degraded/whatsapp/real_team_audio _05_whatsapp.wav,0,team_audio ,none,whatsapp,test
+data/processed/test_degraded/whatsapp/real_team_audio _06_whatsapp.wav,0,team_audio ,none,whatsapp,test
+data/processed/test_degraded/whatsapp/real_team_audio _07_whatsapp.wav,0,team_audio ,none,whatsapp,test
+data/processed/test_degraded/whatsapp/real_team_audio _08_whatsapp.wav,0,team_audio ,none,whatsapp,test
+data/processed/test_degraded/whatsapp/real_team_audio _09_whatsapp.wav,0,team_audio ,none,whatsapp,test
+data/processed/test_degraded/whatsapp/real_team_audio _10_whatsapp.wav,0,team_audio ,none,whatsapp,test
+data/processed/test_degraded/whatsapp/real_team_audio _11_whatsapp.wav,0,team_audio ,none,whatsapp,test
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _00_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _01_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _02_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _03_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _04_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _05_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _06_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _07_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _08_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _09_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _10_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _11_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test
 data/processed/test_degraded/phone/real_spk10206_0160_phone.wav,0,spk_10206,none,phone,test
 data/processed/test_degraded/phone/real_spk10206_0161_phone.wav,0,spk_10206,none,phone,test
 data/processed/test_degraded/phone/real_spk10206_0162_phone.wav,0,spk_10206,none,phone,test
@@ -1683,6 +1731,30 @@ data/processed/test_degraded/phone/fake_cross_0057_phone.wav,1,cross_es-MX-Jorge
 data/processed/test_degraded/phone/fake_cross_0058_phone.wav,1,cross_es-AR-ElenaNeural,edge_tts,phone,test
 data/processed/test_degraded/phone/fake_cross_0059_phone.wav,1,cross_es-AR-TomasNeural,edge_tts,phone,test
 data/processed/test_degraded/phone/fake_cross_0060_phone.wav,1,cross_es-ES-AlvaroNeural,edge_tts,phone,test
+data/processed/test_degraded/phone/real_team_audio _00_phone.wav,0,team_audio ,none,phone,test
+data/processed/test_degraded/phone/real_team_audio _01_phone.wav,0,team_audio ,none,phone,test
+data/processed/test_degraded/phone/real_team_audio _02_phone.wav,0,team_audio ,none,phone,test
+data/processed/test_degraded/phone/real_team_audio _03_phone.wav,0,team_audio ,none,phone,test
+data/processed/test_degraded/phone/real_team_audio _04_phone.wav,0,team_audio ,none,phone,test
+data/processed/test_degraded/phone/real_team_audio _05_phone.wav,0,team_audio ,none,phone,test
+data/processed/test_degraded/phone/real_team_audio _06_phone.wav,0,team_audio ,none,phone,test
+data/processed/test_degraded/phone/real_team_audio _07_phone.wav,0,team_audio ,none,phone,test
+data/processed/test_degraded/phone/real_team_audio _08_phone.wav,0,team_audio ,none,phone,test
+data/processed/test_degraded/phone/real_team_audio _09_phone.wav,0,team_audio ,none,phone,test
+data/processed/test_degraded/phone/real_team_audio _10_phone.wav,0,team_audio ,none,phone,test
+data/processed/test_degraded/phone/real_team_audio _11_phone.wav,0,team_audio ,none,phone,test
+data/processed/test_degraded/phone/fake_xtts_team_audio _00_phone.wav,1,team_audio ,xtts_v2,phone,test
+data/processed/test_degraded/phone/fake_xtts_team_audio _01_phone.wav,1,team_audio ,xtts_v2,phone,test
+data/processed/test_degraded/phone/fake_xtts_team_audio _02_phone.wav,1,team_audio ,xtts_v2,phone,test
+data/processed/test_degraded/phone/fake_xtts_team_audio _03_phone.wav,1,team_audio ,xtts_v2,phone,test
+data/processed/test_degraded/phone/fake_xtts_team_audio _04_phone.wav,1,team_audio ,xtts_v2,phone,test
+data/processed/test_degraded/phone/fake_xtts_team_audio _05_phone.wav,1,team_audio ,xtts_v2,phone,test
+data/processed/test_degraded/phone/fake_xtts_team_audio _06_phone.wav,1,team_audio ,xtts_v2,phone,test
+data/processed/test_degraded/phone/fake_xtts_team_audio _07_phone.wav,1,team_audio ,xtts_v2,phone,test
+data/processed/test_degraded/phone/fake_xtts_team_audio _08_phone.wav,1,team_audio ,xtts_v2,phone,test
+data/processed/test_degraded/phone/fake_xtts_team_audio _09_phone.wav,1,team_audio ,xtts_v2,phone,test
+data/processed/test_degraded/phone/fake_xtts_team_audio _10_phone.wav,1,team_audio ,xtts_v2,phone,test
+data/processed/test_degraded/phone/fake_xtts_team_audio _11_phone.wav,1,team_audio ,xtts_v2,phone,test
 data/processed/test_degraded/noise/real_spk10206_0160_noise.wav,0,spk_10206,none,noise,test
 data/processed/test_degraded/noise/real_spk10206_0161_noise.wav,0,spk_10206,none,noise,test
 data/processed/test_degraded/noise/real_spk10206_0162_noise.wav,0,spk_10206,none,noise,test
@@ -1925,3 +1997,27 @@ data/processed/test_degraded/noise/fake_cross_0057_noise.wav,1,cross_es-MX-Jorge
 data/processed/test_degraded/noise/fake_cross_0058_noise.wav,1,cross_es-AR-ElenaNeural,edge_tts,noise,test
 data/processed/test_degraded/noise/fake_cross_0059_noise.wav,1,cross_es-AR-TomasNeural,edge_tts,noise,test
 data/processed/test_degraded/noise/fake_cross_0060_noise.wav,1,cross_es-ES-AlvaroNeural,edge_tts,noise,test
+data/processed/test_degraded/noise/real_team_audio _00_noise.wav,0,team_audio ,none,noise,test
+data/processed/test_degraded/noise/real_team_audio _01_noise.wav,0,team_audio ,none,noise,test
+data/processed/test_degraded/noise/real_team_audio _02_noise.wav,0,team_audio ,none,noise,test
+data/processed/test_degraded/noise/real_team_audio _03_noise.wav,0,team_audio ,none,noise,test
+data/processed/test_degraded/noise/real_team_audio _04_noise.wav,0,team_audio ,none,noise,test
+data/processed/test_degraded/noise/real_team_audio _05_noise.wav,0,team_audio ,none,noise,test
+data/processed/test_degraded/noise/real_team_audio _06_noise.wav,0,team_audio ,none,noise,test
+data/processed/test_degraded/noise/real_team_audio _07_noise.wav,0,team_audio ,none,noise,test
+data/processed/test_degraded/noise/real_team_audio _08_noise.wav,0,team_audio ,none,noise,test
+data/processed/test_degraded/noise/real_team_audio _09_noise.wav,0,team_audio ,none,noise,test
+data/processed/test_degraded/noise/real_team_audio _10_noise.wav,0,team_audio ,none,noise,test
+data/processed/test_degraded/noise/real_team_audio _11_noise.wav,0,team_audio ,none,noise,test
+data/processed/test_degraded/noise/fake_xtts_team_audio _00_noise.wav,1,team_audio ,xtts_v2,noise,test
+data/processed/test_degraded/noise/fake_xtts_team_audio _01_noise.wav,1,team_audio ,xtts_v2,noise,test
+data/processed/test_degraded/noise/fake_xtts_team_audio _02_noise.wav,1,team_audio ,xtts_v2,noise,test
+data/processed/test_degraded/noise/fake_xtts_team_audio _03_noise.wav,1,team_audio ,xtts_v2,noise,test
+data/processed/test_degraded/noise/fake_xtts_team_audio _04_noise.wav,1,team_audio ,xtts_v2,noise,test
+data/processed/test_degraded/noise/fake_xtts_team_audio _05_noise.wav,1,team_audio ,xtts_v2,noise,test
+data/processed/test_degraded/noise/fake_xtts_team_audio _06_noise.wav,1,team_audio ,xtts_v2,noise,test
+data/processed/test_degraded/noise/fake_xtts_team_audio _07_noise.wav,1,team_audio ,xtts_v2,noise,test
+data/processed/test_degraded/noise/fake_xtts_team_audio _08_noise.wav,1,team_audio ,xtts_v2,noise,test
+data/processed/test_degraded/noise/fake_xtts_team_audio _09_noise.wav,1,team_audio ,xtts_v2,noise,test
+data/processed/test_degraded/noise/fake_xtts_team_audio _10_noise.wav,1,team_audio ,xtts_v2,noise,test
+data/processed/test_degraded/noise/fake_xtts_team_audio _11_noise.wav,1,team_audio ,xtts_v2,noise,test
