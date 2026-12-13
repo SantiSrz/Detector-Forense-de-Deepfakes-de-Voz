@@ -128,12 +128,26 @@ def analyze(audio_path: str):
     return spectrogram_figure(first), results_html(probs, len(windows), duration)
 
 
-def examples() -> List[List[str]]:
-    out = []
+DEMO_LABELS = {
+    "1_voz_real_equipo.wav": "1 · Voz real del equipo",
+    "2_clon_xtts_equipo.wav": "2 · Clon XTTS de esa voz",
+    "3_clon_xtts_whatsapp.wav": "3 · El clon tras pasar por WhatsApp",
+    "4_fake_edge_tts.wav": "4 · Fake de edge-tts (motor no visto)",
+}
+
+
+def examples() -> Tuple[List[List[str]], List[str]]:
+    """Audios de data/sample/demo pensados para la presentación; si no están, usa data/sample."""
+    demo_dir = PROJECT_ROOT / "data" / "sample" / "demo"
+    files = sorted(demo_dir.glob("*.wav"))
+    if files:
+        return [[str(f)] for f in files], [DEMO_LABELS.get(f.name, f.stem) for f in files]
+    out, labels = [], []
     for sub in ("real", "fake"):
-        files = sorted((PROJECT_ROOT / "data" / "sample" / sub).glob("*.wav"))[:2]
-        out += [[str(f)] for f in files]
-    return out
+        for f in sorted((PROJECT_ROOT / "data" / "sample" / sub).glob("*.wav"))[:2]:
+            out.append([str(f)])
+            labels.append(f"{sub} · {f.stem}")
+    return out, labels
 
 
 def build_ui() -> gr.Blocks:
@@ -148,8 +162,9 @@ def build_ui() -> gr.Blocks:
             with gr.Column(scale=1):
                 audio = gr.Audio(sources=["upload", "microphone"], type="filepath", label="Audio de entrada")
                 btn = gr.Button("Analizar", variant="primary")
-                if examples():
-                    gr.Examples(examples(), inputs=audio, label="Ejemplos de data/sample (2 reales, 2 fake)")
+                ex, ex_labels = examples()
+                if ex:
+                    gr.Examples(ex, inputs=audio, example_labels=ex_labels, label="Audios de ejemplo para la demo")
             with gr.Column(scale=1):
                 result = gr.HTML("<i>Sube un audio o graba con el micrófono.</i>")
         spec = gr.Plot(label="Espectrograma Log-Mel")
