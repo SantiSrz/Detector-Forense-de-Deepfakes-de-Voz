@@ -80,7 +80,7 @@ def _load_cnn(ckpt_path: Optional[Union[str, Path]] = None) -> Tuple[SpectralCNN
         raise FileNotFoundError(f"No se encontró el checkpoint del modelo en: {resolved_ckpt}")
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    checkpoint = torch.load(resolved_ckpt, map_location=device)
+    checkpoint = torch.load(resolved_ckpt, map_location=device, weights_only=False)
 
     model = SpectralCNN(dropout=0.4).to(device)
     model.load_state_dict(checkpoint["model_state_dict"])
