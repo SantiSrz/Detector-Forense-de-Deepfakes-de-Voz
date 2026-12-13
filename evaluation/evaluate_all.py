@@ -18,7 +18,9 @@ Salidas en evaluation/results/:
     predictions.csv                  probabilidad de cada modelo para cada audio (caché)
     metrics_by_scenario.csv / .md    AUC, EER, F1, accuracy, precisión y recall por modelo y escenario
     metrics_engine_condition.csv     EER y AUC por motor TTS x condición de canal
-    figures/*.png                    ROC, EER, F1, heatmap y matrices de confusión
+    figures/*.png                    ROC, EER, F1, heatmaps (escenario y motor x condición) y matrices de confusión
+
+    python -m evaluation.evaluate_all --plots-only   # rehace tablas y gráficas desde predictions.csv
 """
 import os
 
@@ -287,30 +289,74 @@ def plot_confusions(df, scenarios, models, out: Path) -> None:
     plt.close(fig)
 
 
+def plot_engine_condition(eng: pd.DataFrame, out: Path) -> None:
+    """Un panel por motor TTS: AUC de cada modelo en cada condición de canal.
+    Separa la robustez al canal (motor visto) del fallo de generalización (motor nuevo)."""
+    from matplotlib.colors import LinearSegmentedColormap
+
+    plt = _style()
+    cmap = LinearSegmentedColormap.from_list("blue", BLUE_RAMP)
+    engines = [e for e in ENGINE_LABELS if e in eng["tts_engine"].unique()]
+    conds = [c for c in CONDITION_LABELS if c in eng["condition"].unique()]
+    models = [m for m in MODEL_COLORS if m in eng["model"].unique()]
+    fig, axes = plt.subplots(1, len(engines), figsize=(5.2 * len(engines) + 1.5, 1.0 * len(models) + 2.2),
+                             squeeze=False, layout="constrained")
+    im = None
+    for ax, e in zip(axes[0], engines):
+        piv = eng[eng["tts_engine"] == e].pivot(index="model", columns="condition", values="auc")
+        piv = piv.reindex(index=models, columns=conds)
+        im = ax.imshow(piv.to_numpy(), cmap=cmap, vmin=0, vmax=1, aspect="auto")
+        ax.grid(False)
+        ax.set_xticks(range(len(conds)))
+        ax.set_xticklabels([CONDITION_LABELS[c] for c in conds], rotation=20, ha="right")
+        ax.set_yticks(range(len(models)))
+        ax.set_yticklabels([MODEL_LABELS[m] for m in models] if ax is axes[0, 0] else [""] * len(models))
+        for i in range(piv.shape[0]):
+            for j in range(piv.shape[1]):
+                v = piv.iat[i, j]
+                if not np.isnan(v):
+                    ax.text(j, i, f"{v:.3f}", ha="center", va="center", fontsize=9,
+                            color="white" if v > 0.6 else TEXT)
+        ax.set_title(f"Fakes de {ENGINE_LABELS[e]}", loc="left")
+    cb = fig.colorbar(im, ax=axes[0].tolist(), fraction=0.03)
+    cb.set_label("ROC-AUC · 1 = perfecto, 0.5 = azar, < 0.5 = invertido")
+    fig.suptitle("Robustez al canal (motor visto) frente a generalización a un motor TTS nuevo",
+                 fontsize=12, x=0.01, ha="left")
+    fig.savefig(out, dpi=150)
+    plt.close(fig)
+
+
 # --------------------------------------------------------------------------- main
 def main() -> None:
     ap = argparse.ArgumentParser(description="Evaluación forense de los tres detectores")
     ap.add_argument("--metadata", default="data/metadata.csv")
     ap.add_argument("--recompute", action="store_true", help="Recalcula todas las predicciones")
+    ap.add_argument("--plots-only", action="store_true",
+                    help="Rehace tablas y gráficas desde predictions.csv, sin audios ni modelos")
     args = ap.parse_args()
 
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     fig_dir = RESULTS_DIR / "figures"
     fig_dir.mkdir(exist_ok=True)
 
-    meta = pd.read_csv(PROJECT_ROOT / args.metadata)
-    test = meta[meta["split"] == "test"].reset_index(drop=True)
-    missing = [p for p in test["file_path"] if not (PROJECT_ROOT / p).is_file()]
-    if missing:
-        raise FileNotFoundError(f"Faltan {len(missing)} audios del test (p. ej. {missing[0]}). "
-                                "¿Has descomprimido processed.zip dentro de data/?")
-    print(f"Test: {len(test)} audios")
+    if args.plots_only:
+        df = pd.read_csv(RESULTS_DIR / "predictions.csv")
+        models = [m for m in MODEL_LABELS if m in df.columns and df[m].notna().all()]
+        print(f"Usando predictions.csv: {len(df)} audios, modelos {models}")
+    else:
+        meta = pd.read_csv(PROJECT_ROOT / args.metadata)
+        test = meta[meta["split"] == "test"].reset_index(drop=True)
+        missing = [p for p in test["file_path"] if not (PROJECT_ROOT / p).is_file()]
+        if missing:
+            raise FileNotFoundError(f"Faltan {len(missing)} audios del test (p. ej. {missing[0]}). "
+                                    "¿Has descomprimido processed.zip dentro de data/?")
+        print(f"Test: {len(test)} audios")
 
-    predictors = available_predictors()
-    if not predictors:
-        raise RuntimeError("No hay ningún modelo con pesos disponibles")
-    df = predict_all(test, predictors, args.recompute)
-    models = list(predictors)
+        predictors = available_predictors()
+        if not predictors:
+            raise RuntimeError("No hay ningún modelo con pesos disponibles")
+        df = predict_all(test, predictors, args.recompute)
+        models = list(predictors)
 
     scenarios = {k: v for k, v in build_scenarios(df).items() if v.sum() > 0}
     rows: List[Dict] = []
@@ -333,7 +379,8 @@ def main() -> None:
                 r = metrics(sub["label"].to_numpy(), sub[m].to_numpy())
                 eng_rows.append({"tts_engine": eng, "condition": cond, "model": m,
                                  "auc": r["auc"], "eer": r["eer"], "f1": r["f1"], "n": r["n"]})
-    pd.DataFrame(eng_rows).to_csv(RESULTS_DIR / "metrics_engine_condition.csv", index=False)
+    eng_df = pd.DataFrame(eng_rows)
+    eng_df.to_csv(RESULTS_DIR / "metrics_engine_condition.csv", index=False)
 
     # Tabla legible para la memoria
     show = table.copy()
@@ -357,6 +404,8 @@ def main() -> None:
     plot_grouped_bars(table, "f1", f"F1-Score por escenario (umbral {THRESHOLD})", "F1", fig_dir / "f1_comparativa.png")
     plot_heatmap(ok, fig_dir / "eer_heatmap.png")
     plot_confusions(df, scenarios, models, fig_dir / "matrices_confusion.png")
+    if not eng_df.empty:
+        plot_engine_condition(eng_df, fig_dir / "auc_motor_condicion.png")
     print(f"\nResultados y gráficas guardados en {RESULTS_DIR.relative_to(PROJECT_ROOT)}/")
 
 

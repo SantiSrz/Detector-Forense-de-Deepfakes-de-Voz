@@ -101,9 +101,31 @@ Evalúa Baseline RF, CNN 2D y Wav2Vec2 sobre `split == test` en siete escenarios
 
 - `metrics_by_scenario.csv` y `.md`: AUC, EER, F1, accuracy, precisión y recall.
 - `metrics_engine_condition.csv`: desglose por motor TTS y condición de canal.
-- `figures/`: `roc_por_escenario.png`, `roc_<modelo>.png`, `eer_comparativa.png`, `f1_comparativa.png`, `eer_heatmap.png` y `matrices_confusion.png`.
+- `figures/`: `auc_motor_condicion.png`, `roc_por_escenario.png`, `roc_<modelo>.png`, `eer_comparativa.png`, `f1_comparativa.png`, `eer_heatmap.png` y `matrices_confusion.png`.
 
-`evaluation/predictors.py` reúne los tres modelos con la firma `f(wav_path) -> float` y omite cualquiera cuyos pesos no estén disponibles.
+Con `--plots-only` se rehacen las tablas y las gráficas a partir de `predictions.csv`, sin necesidad de los audios ni de los modelos.
+
+`evaluation/predictors.py` reúne los tres modelos con la firma `f(wav_path) -> float` y omite cualquiera cuyos pesos no estén disponibles. Si el `baseline_mfcc.joblib` original (guardado con scikit-learn 1.3.2) no se puede abrir con la versión instalada, reentrena el mismo Random Forest (200 árboles, `random_state=42`, split train) y lo guarda como `baseline_mfcc_sklearn<versión>.joblib`.
+
+#### Resultados en test
+
+ROC-AUC por motor TTS y condición de canal (`evaluation/results/metrics_engine_condition.csv`):
+
+| Fakes | Condición | Baseline RF | CNN 2D | Wav2Vec2 |
+|---|---|---|---|---|
+| XTTS-v2 (visto en train) | Limpio | 0.968 | 1.000 | 1.000 |
+| | WhatsApp Opus | 0.968 | 1.000 | 1.000 |
+| | Llamada 8 kHz | 0.713 | 0.998 | 1.000 |
+| | Ruido | 0.934 | 0.594 | 0.999 |
+| edge-tts (Cross-TTS) | Limpio | 0.634 | 0.094 | 0.104 |
+| | WhatsApp Opus | 0.625 | 0.138 | 0.079 |
+| | Llamada 8 kHz | 0.441 | 0.154 | 0.195 |
+| | Ruido | 0.447 | 0.380 | 0.478 |
+
+- Con el motor visto en entrenamiento, los modelos profundos son casi perfectos, y Wav2Vec2 es el único que aguanta todas las degradaciones de canal; la CNN cae con ruido.
+- Con un motor nuevo (edge-tts) los dos modelos profundos dan un AUC muy inferior a 0.5: clasifican las voces de edge-tts como más reales que las reales. Han aprendido la firma de XTTS, no un rasgo general de voz sintética. El baseline generaliza algo mejor.
+- Con ruido, el umbral fijo de 0.5 deja de estar calibrado (F1 bajo aunque el AUC sea alto), por eso se informa también del EER.
+- Las voces del equipo y sus clones XTTS se detectan al 100 % con la CNN y Wav2Vec2 (n = 24).
 
 ### 3. Demo web (`app/`)
 
