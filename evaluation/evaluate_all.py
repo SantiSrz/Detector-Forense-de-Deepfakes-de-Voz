@@ -5,9 +5,9 @@ Uso (desde la raíz del repo):
     python -m evaluation.evaluate_all --recompute     # ignora la caché de predicciones
     python -m evaluation.evaluate_all --metadata data/sample/metadata_sample.csv   # prueba rápida
 
-Escenarios (todos sobre split == test):
-    Limpio · XTTS      real limpio vs fake XTTS (mismo motor que en train, locutores nuevos)
-    Cross-TTS          real limpio vs fake de un motor que el modelo nunca vio (edge-tts)
+Escenarios (todos sobre split == test, con locutores que no están en train):
+    Limpio · edge-tts  real limpio vs voces de edge-tts que no se usan en train (Argentina, EE. UU.)
+    Limpio · XTTS      real limpio vs clones de XTTS-v2 de los propios locutores de test
     Limpio · todo      todo el test sin degradar
     WhatsApp Opus      test completo comprimido con Opus 16 kbps
     Llamada 8 kHz      test completo con banda telefónica y submuestreo a 8 kHz
@@ -21,6 +21,7 @@ Salidas en evaluation/results/:
     figures/*.png                    ROC, EER, F1, heatmaps (escenario y motor x condición) y matrices de confusión
 
     python -m evaluation.evaluate_all --plots-only   # rehace tablas y gráficas desde predictions.csv
+    python -m evaluation.evaluate_all --results-dir evaluation/results_solo_edge   # otra carpeta
 """
 import os
 
@@ -56,7 +57,13 @@ GRID = "#e6e6e6"
 BLUE_RAMP = ["#ffffff", "#cce3fd", "#9dc8f7", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#0e3d7e"]
 
 CONDITION_LABELS = {"clean": "Limpio", "whatsapp": "WhatsApp Opus", "phone": "Llamada 8 kHz", "noise": "Ruido"}
-ENGINE_LABELS = {"xtts_v2": "XTTS-v2 (visto)", "edge_tts": "edge-tts (Cross-TTS)"}
+ENGINE_LABELS = {"edge_tts": "edge-tts (voces nuevas)", "xtts_v2": "XTTS-v2 (clones de locutores nuevos)"}
+
+
+def engine_family(engine: str) -> str:
+    """edge_tts_ar, edge_tts_us... -> edge_tts; el resto se queda igual."""
+    engine = str(engine)
+    return "edge_tts" if engine.startswith("edge_tts") else engine
 
 
 def _is_team(df: pd.DataFrame) -> pd.Series:
@@ -67,8 +74,8 @@ def build_scenarios(test: pd.DataFrame) -> Dict[str, pd.Series]:
     clean = test["condition"] == "clean"
     real = test["label"] == 0
     return {
+        "Limpio · edge-tts": clean & (real | (test["tts_engine"] == "edge_tts")),
         "Limpio · XTTS": clean & (real | (test["tts_engine"] == "xtts_v2")),
-        "Cross-TTS": clean & (real | (test["tts_engine"] == "edge_tts")),
         "Limpio · todo": clean,
         "WhatsApp Opus": test["condition"] == "whatsapp",
         "Llamada 8 kHz": test["condition"] == "phone",
@@ -320,7 +327,7 @@ def plot_engine_condition(eng: pd.DataFrame, out: Path) -> None:
         ax.set_title(f"Fakes de {ENGINE_LABELS[e]}", loc="left")
     cb = fig.colorbar(im, ax=axes[0].tolist(), fraction=0.03)
     cb.set_label("ROC-AUC · 1 = perfecto, 0.5 = azar, < 0.5 = invertido")
-    fig.suptitle("Robustez al canal (motor visto) frente a generalización a un motor TTS nuevo",
+    fig.suptitle("AUC por motor de síntesis y condición de canal",
                  fontsize=12, x=0.01, ha="left")
     fig.savefig(out, dpi=150)
     plt.close(fig)
@@ -333,7 +340,11 @@ def main() -> None:
     ap.add_argument("--recompute", action="store_true", help="Recalcula todas las predicciones")
     ap.add_argument("--plots-only", action="store_true",
                     help="Rehace tablas y gráficas desde predictions.csv, sin audios ni modelos")
+    ap.add_argument("--results-dir", default=None, help="Carpeta de salida (por defecto evaluation/results)")
     args = ap.parse_args()
+    global RESULTS_DIR
+    if args.results_dir:
+        RESULTS_DIR = PROJECT_ROOT / args.results_dir
 
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     fig_dir = RESULTS_DIR / "figures"
@@ -358,6 +369,7 @@ def main() -> None:
         df = predict_all(test, predictors, args.recompute)
         models = list(predictors)
 
+    df["tts_engine"] = df["tts_engine"].map(engine_family)
     scenarios = {k: v for k, v in build_scenarios(df).items() if v.sum() > 0}
     rows: List[Dict] = []
     for s, mask in scenarios.items():

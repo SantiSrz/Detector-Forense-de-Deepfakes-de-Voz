@@ -141,7 +141,7 @@ DEMO_LABELS = {
     "1_voz_real_equipo.wav": "1 · Voz real de referencia",
     "2_clon_xtts_equipo.wav": "2 · Clon XTTS de esa voz",
     "3_clon_xtts_whatsapp.wav": "3 · El clon tras pasar por WhatsApp",
-    "4_fake_edge_tts.wav": "4 · Fake de edge-tts (motor no visto)",
+    "4_fake_edge_tts.wav": "4 · Voz de edge-tts que el modelo no ha oído",
 }
 
 
@@ -216,7 +216,7 @@ def build_ui() -> gr.Blocks:
         gr.Markdown(
             "## Demo en directo: clona tu voz\n"
             "Graba unos 10 s hablando en «Audio de entrada» y pulsa **Clonar mi voz**: XTTS-v2 dirá la frase "
-            "de abajo con tu voz y los modelos analizarán el clon. XTTS-v2 es un motor que no se usó al entrenar."
+            "de abajo con tu voz y los modelos analizarán el clon."
         )
         status = gr.Markdown(clonador.status())
         with gr.Row():

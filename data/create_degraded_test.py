@@ -12,6 +12,13 @@ METADATA_PATH = "data/metadata.csv"
 DEGRADED_DIR = "data/processed/test_degraded"
 SEED = 42
 
+try:  # ffmpeg estático: evita choques de DLL con el ffmpeg de conda en Windows
+    import imageio_ffmpeg
+
+    FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
+except ImportError:
+    FFMPEG = "ffmpeg"
+
 
 def ensure_length_and_norm(y: np.ndarray) -> np.ndarray:
     if y.ndim > 1:
@@ -31,7 +38,7 @@ def degrade_whatsapp(in_path: str, out_path: str) -> None:
     temp_ogg = out_path + ".temp.ogg"
     subprocess.run(
         [
-            "ffmpeg", "-y", "-i", in_path,
+            FFMPEG, "-y", "-i", in_path,
             "-c:a", "libopus", "-b:a", "16k", "-ar", "16000", "-ac", "1",
             temp_ogg,
         ],
@@ -41,7 +48,7 @@ def degrade_whatsapp(in_path: str, out_path: str) -> None:
     )
     subprocess.run(
         [
-            "ffmpeg", "-y", "-i", temp_ogg,
+            FFMPEG, "-y", "-i", temp_ogg,
             "-ar", str(TARGET_SR), "-ac", "1",
             out_path,
         ],
@@ -60,7 +67,7 @@ def degrade_phone(in_path: str, out_path: str) -> None:
     # Filtro paso banda telefónico (300-3400 Hz) + submuestreo a 8 kHz
     subprocess.run(
         [
-            "ffmpeg", "-y", "-i", in_path,
+            FFMPEG, "-y", "-i", in_path,
             "-af", "highpass=f=300,lowpass=f=3400",
             "-ar", "8000", "-ac", "1",
             out_path,
