@@ -6,8 +6,8 @@ Uso (desde la raíz del repo):
     python -m evaluation.evaluate_all --metadata data/sample/metadata_sample.csv   # prueba rápida
 
 Escenarios (todos sobre split == test):
-    Limpio · XTTS      real limpio vs fake XTTS (mismo motor que en train, locutores nuevos)
-    Cross-TTS          real limpio vs fake de un motor que el modelo nunca vio (edge-tts)
+    Limpio · edge-tts  real limpio vs voces de edge-tts que el modelo no ha oído (mismo motor que en train)
+    Cross-TTS · XTTS   real limpio vs clones de XTTS-v2, un motor que el modelo nunca vio
     Limpio · todo      todo el test sin degradar
     WhatsApp Opus      test completo comprimido con Opus 16 kbps
     Llamada 8 kHz      test completo con banda telefónica y submuestreo a 8 kHz
@@ -56,7 +56,14 @@ GRID = "#e6e6e6"
 BLUE_RAMP = ["#ffffff", "#cce3fd", "#9dc8f7", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#0e3d7e"]
 
 CONDITION_LABELS = {"clean": "Limpio", "whatsapp": "WhatsApp Opus", "phone": "Llamada 8 kHz", "noise": "Ruido"}
-ENGINE_LABELS = {"xtts_v2": "XTTS-v2 (visto)", "edge_tts": "edge-tts (Cross-TTS)"}
+# Familias de motor: train y val usan voces de edge-tts; el test añade voces de edge-tts que el modelo
+# no ha oído y clones de XTTS-v2, un motor que no ve al entrenar (Cross-TTS).
+ENGINE_LABELS = {"edge_tts": "edge-tts, voces nuevas (motor visto)", "xtts_v2": "XTTS-v2, clones (motor no visto)"}
+
+
+def engine_family(engine: str) -> str:
+    """edge_tts_ar, edge_tts_us… → edge_tts; xtts_v2 → xtts_v2; none → none."""
+    return "edge_tts" if str(engine).startswith("edge_tts") else str(engine)
 
 
 def _is_team(df: pd.DataFrame) -> pd.Series:
@@ -66,9 +73,10 @@ def _is_team(df: pd.DataFrame) -> pd.Series:
 def build_scenarios(test: pd.DataFrame) -> Dict[str, pd.Series]:
     clean = test["condition"] == "clean"
     real = test["label"] == 0
+    family = test["tts_engine"].map(engine_family)
     return {
-        "Limpio · XTTS": clean & (real | (test["tts_engine"] == "xtts_v2")),
-        "Cross-TTS": clean & (real | (test["tts_engine"] == "edge_tts")),
+        "Limpio · edge-tts": clean & (real | (family == "edge_tts")),
+        "Cross-TTS · XTTS": clean & (real | (family == "xtts_v2")),
         "Limpio · todo": clean,
         "WhatsApp Opus": test["condition"] == "whatsapp",
         "Llamada 8 kHz": test["condition"] == "phone",
@@ -317,10 +325,10 @@ def plot_engine_condition(eng: pd.DataFrame, out: Path) -> None:
                 if not np.isnan(v):
                     ax.text(j, i, f"{v:.3f}", ha="center", va="center", fontsize=9,
                             color="white" if v > 0.6 else TEXT)
-        ax.set_title(f"Fakes de {ENGINE_LABELS[e]}", loc="left")
+        ax.set_title(ENGINE_LABELS[e], loc="left")
     cb = fig.colorbar(im, ax=axes[0].tolist(), fraction=0.03)
     cb.set_label("ROC-AUC · 1 = perfecto, 0.5 = azar, < 0.5 = invertido")
-    fig.suptitle("Robustez al canal (motor visto) frente a generalización a un motor TTS nuevo",
+    fig.suptitle("Robustez al canal con el motor visto frente a generalización a un motor nuevo",
                  fontsize=12, x=0.01, ha="left")
     fig.savefig(out, dpi=150)
     plt.close(fig)
@@ -370,9 +378,10 @@ def main() -> None:
 
     # Desglose motor TTS x condición de canal (cada celda: reales de esa condición vs fakes de ese motor)
     eng_rows = []
-    for eng in [e for e in df["tts_engine"].unique() if e != "none"]:
+    df["engine_family"] = df["tts_engine"].map(engine_family)
+    for eng in [e for e in ENGINE_LABELS if e in df["engine_family"].unique()]:
         for cond in df["condition"].unique():
-            sub = df[(df["condition"] == cond) & ((df["label"] == 0) | (df["tts_engine"] == eng))]
+            sub = df[(df["condition"] == cond) & ((df["label"] == 0) | (df["engine_family"] == eng))]
             if sub["label"].nunique() < 2:
                 continue
             for m in models:

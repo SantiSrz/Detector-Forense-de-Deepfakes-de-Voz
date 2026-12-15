@@ -130,9 +130,9 @@ def analyze(audio_path: str):
 
 DEMO_LABELS = {
     "1_voz_real_equipo.wav": "1 · Voz real del equipo",
-    "2_clon_xtts_equipo.wav": "2 · Clon XTTS de esa voz",
+    "2_clon_xtts_equipo.wav": "2 · Clon XTTS de esa voz (motor no visto)",
     "3_clon_xtts_whatsapp.wav": "3 · El clon tras pasar por WhatsApp",
-    "4_fake_edge_tts.wav": "4 · Fake de edge-tts (motor no visto)",
+    "4_fake_edge_tts.wav": "4 · Voz de edge-tts que el modelo no ha oído",
 }
 
 
