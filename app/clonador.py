@@ -45,8 +45,9 @@ def _load() -> None:
         model.eval()
         _model = model
         print(f"[clonador] XTTS-v2 listo en {time.time() - t0:.0f} s")
-    except ImportError:
-        _error = "XTTS-v2 no está instalado en este entorno (pip install \"coqui-tts>=0.28\", Python 3.10–3.12)."
+    except ImportError as exc:
+        _error = (f"XTTS-v2 no se puede importar en este entorno ({exc}). "
+                  "Necesita pip install \"coqui-tts>=0.28\" con Python 3.10–3.12.")
     except Exception as exc:  # noqa: BLE001 - cualquier fallo deja la app funcionando sin clonador
         _error = f"No se pudo cargar XTTS-v2: {exc}"
     finally:
@@ -104,18 +105,42 @@ def clone(reference_path: str, text: str, out_dir: Path) -> Tuple[Path, float]:
     return path, time.time() - t0
 
 
+def _ffmpeg_candidates() -> list:
+    exes = []
+    try:  # binario estático, evita choques de DLL con el ffmpeg de conda en Windows
+        import imageio_ffmpeg
+        exes.append(imageio_ffmpeg.get_ffmpeg_exe())
+    except Exception:  # noqa: BLE001
+        pass
+    if shutil.which("ffmpeg"):
+        exes.append(shutil.which("ffmpeg"))
+    return exes
+
+
 def whatsapp(in_path: str, out_dir: Path) -> Path:
     """Simula una nota de voz de WhatsApp: Opus a 16 kb/s, como data/create_degraded_test.py,
     pero sin recortar a 4 s para conservar la frase entera."""
-    if shutil.which("ffmpeg") is None:
-        raise RuntimeError("Falta ffmpeg en este entorno para simular WhatsApp.")
     stamp = int(time.time() * 1000)
     ogg = out_dir / f"whatsapp_{stamp}.ogg"
     out = out_dir / f"whatsapp_{stamp}.wav"
     quiet = {"stdout": subprocess.DEVNULL, "stderr": subprocess.DEVNULL, "check": True}
-    subprocess.run(["ffmpeg", "-y", "-i", str(in_path), "-c:a", "libopus", "-b:a", "16k",
-                    "-ar", "16000", "-ac", "1", str(ogg)], **quiet)
-    subprocess.run(["ffmpeg", "-y", "-i", str(ogg), "-ar", str(OUT_SR), "-ac", "1", str(out)], **quiet)
+    done = False
+    for exe in _ffmpeg_candidates():
+        try:
+            subprocess.run([exe, "-y", "-i", str(in_path), "-c:a", "libopus", "-b:a", "16k",
+                            "-ar", "16000", "-ac", "1", str(ogg)], **quiet)
+            subprocess.run([exe, "-y", "-i", str(ogg), "-ar", str(OUT_SR), "-ac", "1", str(out)], **quiet)
+            done = True
+            break
+        except (subprocess.CalledProcessError, OSError):
+            continue
+    if not done:  # sin ffmpeg útil: Opus con libsndfile (~16-19 kb/s)
+        y, sr = sf.read(str(in_path), dtype="float32")
+        if sr != OUT_SR:
+            y = librosa.resample(y, orig_sr=sr, target_sr=OUT_SR)
+        sf.write(ogg, y, OUT_SR, format="OGG", subtype="OPUS", compression_level=0.96)
+        y, _ = sf.read(ogg, dtype="float32")
+        sf.write(out, y, OUT_SR, subtype="PCM_16")
     ogg.unlink(missing_ok=True)
     y, _ = sf.read(out, dtype="float32")
     sf.write(out, y / (np.max(np.abs(y)) + 1e-9) * 0.95, OUT_SR, subtype="PCM_16")

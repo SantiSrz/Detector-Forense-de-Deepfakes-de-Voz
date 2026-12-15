@@ -153,6 +153,8 @@ def clone_voice(audio_path: str, text: str):
         path, secs = clonador.clone(audio_path, text, TMP_DIR)
     except (RuntimeError, ValueError) as exc:
         raise gr.Error(str(exc))
+    except Exception as exc:  # noqa: BLE001 - en directo, mejor un aviso que un error mudo
+        raise gr.Error(f"XTTS-v2 falló al generar el clon: {type(exc).__name__}: {exc}")
     _, html = analyze(str(path))
     note = f"<div style='color:#666;font-size:13px'>Clon generado con XTTS-v2 en {secs:.0f} s</div>"
     return str(path), note + html, clonador.status()
@@ -164,7 +166,7 @@ def clone_whatsapp(clone_path: str):
         raise gr.Error("Primero genera un clon.")
     try:
         path = clonador.whatsapp(clone_path, TMP_DIR)
-    except (RuntimeError, OSError) as exc:
+    except Exception as exc:  # noqa: BLE001
         raise gr.Error(str(exc))
     _, html = analyze(str(path))
     note = "<div style='color:#666;font-size:13px'>El mismo clon tras WhatsApp (Opus a 16 kb/s)</div>"
