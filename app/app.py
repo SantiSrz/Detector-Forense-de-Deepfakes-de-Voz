@@ -7,6 +7,10 @@ Uso (desde la raíz del repo):
 Sube un audio o graba con el micrófono: se normaliza igual que el dataset (16 kHz mono,
 recorte de silencios, pico a 0.95, ventanas de 4 s), se muestra su espectrograma Log-Mel
 y se compara la probabilidad de fake de cada modelo disponible.
+
+Demo en directo: con coqui-tts instalado, el botón «Clonar mi voz» genera con XTTS-v2 una frase
+con la voz grabada y la analiza igual (ver app/clonador.py). Sin coqui-tts la app funciona igual.
+    python -m app.app --sin-clonador   # no carga XTTS-v2
 """
 import os
 
@@ -35,6 +39,11 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from evaluation.predictors import MODEL_LABELS, available_predictors  # noqa: E402
 from features.extract_features import HOP_LENGTH, N_FFT, N_MELS, SAMPLE_RATE  # noqa: E402
+
+try:
+    from app import clonador  # noqa: E402
+except ImportError:  # ejecutado como script: python app/app.py
+    import clonador  # noqa: E402
 
 CLIP = SAMPLE_RATE * 4
 MAX_WINDOWS = 3  # hasta 12 s de voz; se promedia la probabilidad de cada ventana de 4 s
@@ -132,8 +141,36 @@ DEMO_LABELS = {
     "1_voz_real_equipo.wav": "1 · Voz real de referencia",
     "2_clon_xtts_equipo.wav": "2 · Clon XTTS de esa voz",
     "3_clon_xtts_whatsapp.wav": "3 · El clon tras pasar por WhatsApp",
-    "4_fake_edge_tts.wav": "4 · Fake de edge-tts (motor no visto)",
+    "4_fake_edge_tts.wav": "4 · Voz de edge-tts que el modelo no ha oído",
 }
+
+
+def clone_voice(audio_path: str, text: str):
+    """Clona la voz grabada con XTTS-v2 y analiza el clon con los tres modelos."""
+    if not audio_path:
+        raise gr.Error("Primero graba o sube tu voz en «Audio de entrada».")
+    try:
+        path, secs = clonador.clone(audio_path, text, TMP_DIR)
+    except (RuntimeError, ValueError) as exc:
+        raise gr.Error(str(exc))
+    except Exception as exc:  # noqa: BLE001 - en directo, mejor un aviso que un error mudo
+        raise gr.Error(f"XTTS-v2 falló al generar el clon: {type(exc).__name__}: {exc}")
+    _, html = analyze(str(path))
+    note = f"<div style='color:#666;font-size:13px'>Clon generado con XTTS-v2 en {secs:.0f} s</div>"
+    return str(path), note + html, clonador.status()
+
+
+def clone_whatsapp(clone_path: str):
+    """Pasa el clon por una simulación de WhatsApp y lo vuelve a analizar."""
+    if not clone_path:
+        raise gr.Error("Primero genera un clon.")
+    try:
+        path = clonador.whatsapp(clone_path, TMP_DIR)
+    except Exception as exc:  # noqa: BLE001
+        raise gr.Error(str(exc))
+    _, html = analyze(str(path))
+    note = "<div style='color:#666;font-size:13px'>El mismo clon tras WhatsApp (Opus a 16 kb/s)</div>"
+    return str(path), note + html
 
 
 def examples() -> Tuple[List[List[str]], List[str]]:
@@ -175,6 +212,26 @@ def build_ui() -> gr.Blocks:
         )
         btn.click(analyze, inputs=audio, outputs=[spec, result])
         audio.change(analyze, inputs=audio, outputs=[spec, result])
+
+        gr.Markdown(
+            "## Demo en directo: clona tu voz\n"
+            "Graba unos 10 s hablando en «Audio de entrada» y pulsa **Clonar mi voz**: XTTS-v2 dirá la frase "
+            "de abajo con tu voz y los modelos analizarán el clon."
+        )
+        status = gr.Markdown(clonador.status())
+        with gr.Row():
+            with gr.Column(scale=1):
+                frase = gr.Textbox(value=clonador.FRASE_POR_DEFECTO, label="Frase que dirá tu clon", lines=2)
+                clone_btn = gr.Button("Clonar mi voz", variant="primary")
+                wa_btn = gr.Button("Pasar el clon por WhatsApp")
+                clone_audio = gr.Audio(type="filepath", label="Clon generado", interactive=False)
+                wa_audio = gr.Audio(type="filepath", label="Clon tras WhatsApp", interactive=False)
+            with gr.Column(scale=1):
+                clone_result = gr.HTML("<i>Aquí aparecerá el análisis del clon.</i>")
+                wa_result = gr.HTML("")
+        clone_btn.click(clone_voice, inputs=[audio, frase], outputs=[clone_audio, clone_result, status])
+        wa_btn.click(clone_whatsapp, inputs=clone_audio, outputs=[wa_audio, wa_result])
+        demo.load(clonador.status, outputs=status)
     return demo
 
 
@@ -182,5 +239,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--share", action="store_true", help="Enlace público temporal de Gradio")
     ap.add_argument("--port", type=int, default=7860)
+    ap.add_argument("--sin-clonador", action="store_true", help="No cargar XTTS-v2 para clonar voces")
     args = ap.parse_args()
+    if not args.sin_clonador:
+        clonador.start_loading()
     build_ui().launch(share=args.share, server_port=args.port)

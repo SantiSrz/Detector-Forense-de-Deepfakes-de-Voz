@@ -1,16 +1,20 @@
-torch
-torchaudio
-transformers
+# Para XTTS-v2 (clones y demo) hacen falta estas versiones exactas: con otras falla o produce clones ininteligibles
+torch==2.8.*
+torchaudio==2.8.*
+transformers==4.57.*
+coqui-tts>=0.28
 librosa
 soundfile
 pandas
 numpy
 scikit-learn
 xgboost
+joblib
 tqdm
 datasets
-coqui-tts
-edge-tts
 matplotlib
 seaborn
 gradio
+edge-tts
+six
+imageio-ffmpeg

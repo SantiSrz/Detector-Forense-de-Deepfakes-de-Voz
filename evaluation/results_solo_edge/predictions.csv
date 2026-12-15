@@ -1,0 +1,1065 @@
+file_path,label,speaker_id,tts_engine,condition,split,baseline,cnn,w2v
+data/processed/real/real_spk10206_0160.wav,0,spk_10206,none,clean,test,0.04,1.752181617575843e-07,4.7566838475177065e-05
+data/processed/real/real_spk10206_0161.wav,0,spk_10206,none,clean,test,0.295,2.133899243972337e-07,0.00022269878536462784
+data/processed/real/real_spk10206_0162.wav,0,spk_10206,none,clean,test,0.01,2.1682484657503664e-05,0.001068521523848176
+data/processed/real/real_spk10206_0163.wav,0,spk_10206,none,clean,test,0.01,2.658154940604618e-08,3.149767508148216e-05
+data/processed/real/real_spk10206_0164.wav,0,spk_10206,none,clean,test,0.095,3.69759959539806e-06,0.0005913712084293365
+data/processed/real/real_spk10206_0165.wav,0,spk_10206,none,clean,test,0.21,7.3265146056655794e-06,0.00045010721078142524
+data/processed/real/real_spk10206_0166.wav,0,spk_10206,none,clean,test,0.23,2.1628231934300857e-06,0.01693853549659252
+data/processed/real/real_spk10206_0167.wav,0,spk_10206,none,clean,test,0.12,8.146335517267289e-08,0.0036575172562152147
+data/processed/real/real_spk10206_0168.wav,0,spk_10206,none,clean,test,0.07,1.0719823251292837e-07,9.861421858659014e-05
+data/processed/real/real_spk10206_0169.wav,0,spk_10206,none,clean,test,0.1,4.8830656851350795e-06,8.133824303513393e-05
+data/processed/real/real_spk10206_0170.wav,0,spk_10206,none,clean,test,0.0,1.1755521427403437e-06,8.392226845899131e-06
+data/processed/real/real_spk10206_0171.wav,0,spk_10206,none,clean,test,0.13,2.0948539258824894e-07,9.249659342458472e-05
+data/processed/real/real_spk10206_0172.wav,0,spk_10206,none,clean,test,0.025,6.114563575465581e-07,7.060923235258088e-05
+data/processed/real/real_spk10206_0173.wav,0,spk_10206,none,clean,test,0.22,2.687712367333006e-06,0.0038063921965658665
+data/processed/real/real_spk10206_0174.wav,0,spk_10206,none,clean,test,0.13,1.5147435306062107e-06,0.023499788716435432
+data/processed/real/real_spk10206_0175.wav,0,spk_10206,none,clean,test,0.025,2.7207737730350345e-05,0.2288110852241516
+data/processed/real/real_spk10206_0176.wav,0,spk_10206,none,clean,test,0.02,4.299298694832032e-08,4.544031617115252e-05
+data/processed/real/real_spk10206_0177.wav,0,spk_10206,none,clean,test,0.01,5.795399715680105e-07,1.8431795979267918e-05
+data/processed/real/real_spk10206_0178.wav,0,spk_10206,none,clean,test,0.11,0.001292046974413097,0.0003630455757956952
+data/processed/real/real_spk10206_0179.wav,0,spk_10206,none,clean,test,0.095,5.41342792814703e-08,0.00187895935960114
+data/processed/real/real_spk10206_0180.wav,0,spk_10206,none,clean,test,0.135,1.197780193251674e-06,0.00025115470634773374
+data/processed/real/real_spk10206_0181.wav,0,spk_10206,none,clean,test,0.045,1.5439578646692098e-06,1.395939034409821e-05
+data/processed/real/real_spk10206_0182.wav,0,spk_10206,none,clean,test,0.06,8.49818135861824e-08,0.000168791098985821
+data/processed/real/real_spk10206_0183.wav,0,spk_10206,none,clean,test,0.165,7.763463827359374e-08,0.0003802289138548076
+data/processed/real/real_spk10206_0184.wav,0,spk_10206,none,clean,test,0.01,6.032345822859497e-08,2.331871110072825e-05
+data/processed/real/real_spk10206_0185.wav,0,spk_10206,none,clean,test,0.02,1.6167705041425506e-07,1.883310869743582e-05
+data/processed/real/real_spk10206_0186.wav,0,spk_10206,none,clean,test,0.0,1.5428744859491417e-07,7.414932042593136e-05
+data/processed/real/real_spk10206_0187.wav,0,spk_10206,none,clean,test,0.05,6.619261938567433e-08,2.215827043983154e-05
+data/processed/real/real_spk10206_0188.wav,0,spk_10206,none,clean,test,0.245,8.616921718385129e-07,0.000915509881451726
+data/processed/real/real_spk10206_0189.wav,0,spk_10206,none,clean,test,0.035,1.4225736322259763e-07,1.0843443305930123e-05
+data/processed/real/real_spk10206_0190.wav,0,spk_10206,none,clean,test,0.0,1.7275731352128787e-06,4.890477066510357e-05
+data/processed/real/real_spk10206_0191.wav,0,spk_10206,none,clean,test,0.03,8.927412409320823e-08,7.784080480632838e-06
+data/processed/real/real_spk10206_0192.wav,0,spk_10206,none,clean,test,0.065,1.5796118191246933e-07,0.00019899463222827762
+data/processed/real/real_spk10206_0193.wav,0,spk_10206,none,clean,test,0.055,2.3432140494605846e-07,7.189968164311722e-05
+data/processed/real/real_spk10206_0194.wav,0,spk_10206,none,clean,test,0.415,1.0714894749241921e-08,9.758763917488977e-05
+data/processed/real/real_spk10206_0195.wav,0,spk_10206,none,clean,test,0.255,0.0012940586311742663,0.94710773229599
+data/processed/real/real_spk10206_0196.wav,0,spk_10206,none,clean,test,0.095,1.9809815512417117e-06,0.0007400248432531953
+data/processed/real/real_spk10206_0197.wav,0,spk_10206,none,clean,test,0.015,4.4404288246369106e-08,0.0007408185629174113
+data/processed/real/real_spk10206_0198.wav,0,spk_10206,none,clean,test,0.06,5.1175156556837464e-08,7.158914377214387e-05
+data/processed/real/real_spk10206_0199.wav,0,spk_10206,none,clean,test,0.0,1.9824564390091837e-07,1.7000378647935577e-05
+data/processed/real/real_spk10678_0479.wav,0,spk_10678,none,clean,test,0.085,8.273438112382792e-08,5.698922450392274e-06
+data/processed/real/real_spk11048_0482.wav,0,spk_11048,none,clean,test,0.045,4.067132977070287e-06,1.7530788682051934e-05
+data/processed/real/real_spk11048_0483.wav,0,spk_11048,none,clean,test,0.075,6.321936962194741e-05,1.4756324162590317e-05
+data/processed/real/real_spk11048_0484.wav,0,spk_11048,none,clean,test,0.235,7.476896826119628e-06,9.96184826362878e-06
+data/processed/real/real_spk11048_0485.wav,0,spk_11048,none,clean,test,0.115,1.1358539495631703e-06,2.87264738290105e-05
+data/processed/real/real_spk11048_0486.wav,0,spk_11048,none,clean,test,0.31,3.883622048306279e-05,1.9999901269329712e-05
+data/processed/real/real_spk11048_0487.wav,0,spk_11048,none,clean,test,0.15,1.9451971411399427e-07,8.39700715005165e-06
+data/processed/real/real_spk11048_0488.wav,0,spk_11048,none,clean,test,0.015,4.870772499998566e-06,1.2888319361081813e-05
+data/processed/real/real_spk11048_0489.wav,0,spk_11048,none,clean,test,0.07,2.060414487914386e-07,4.422110578161664e-05
+data/processed/real/real_spk11048_0490.wav,0,spk_11048,none,clean,test,0.07,1.5003037105998374e-06,1.5032029295980465e-05
+data/processed/real/real_spk11048_0491.wav,0,spk_11048,none,clean,test,0.41,1.4364630260388367e-05,1.876398346212227e-05
+data/processed/real/real_spk11048_0492.wav,0,spk_11048,none,clean,test,0.01,2.194115324982704e-07,1.03846132333274e-05
+data/processed/real/real_spk11048_0493.wav,0,spk_11048,none,clean,test,0.585,3.262822065153159e-05,2.328440132259857e-05
+data/processed/real/real_spk11048_0494.wav,0,spk_11048,none,clean,test,0.26,5.9112127928528935e-05,7.203521818155423e-05
+data/processed/real/real_spk11048_0495.wav,0,spk_11048,none,clean,test,0.365,2.4655466859258013e-06,1.4662086869066115e-05
+data/processed/real/real_spk11048_0496.wav,0,spk_11048,none,clean,test,0.115,0.00030955541296862066,6.0995294916210696e-05
+data/processed/real/real_spk11048_0497.wav,0,spk_11048,none,clean,test,0.02,2.753454850790149e-07,8.212065040424932e-06
+data/processed/real/real_spk11048_0498.wav,0,spk_11048,none,clean,test,0.07,7.750518307148013e-06,2.7404865249991417e-05
+data/processed/real/real_spk11048_0499.wav,0,spk_11048,none,clean,test,0.235,1.8847395040211268e-05,2.293190118507482e-05
+data/processed/real/real_spk11048_0500.wav,0,spk_11048,none,clean,test,0.475,2.41120829969077e-07,1.0265745004289784e-05
+data/processed/real/real_spk11048_0501.wav,0,spk_11048,none,clean,test,0.005,4.832601007365156e-06,9.390103514306247e-06
+data/processed/real/real_spk11048_0502.wav,0,spk_11048,none,clean,test,0.025,2.5821018425631337e-06,2.612946991575882e-05
+data/processed/real/real_spk11048_0503.wav,0,spk_11048,none,clean,test,0.235,9.118353432313597e-07,7.158750122471247e-06
+data/processed/real/real_spk11048_0504.wav,0,spk_11048,none,clean,test,0.11,0.0003264883707743138,2.5107341571128927e-05
+data/processed/real/real_spk11048_0505.wav,0,spk_11048,none,clean,test,0.24,2.8676132046712155e-07,2.49658969551092e-05
+data/processed/real/real_spk11048_0506.wav,0,spk_11048,none,clean,test,0.27,3.010106297551829e-07,2.260768633277621e-05
+data/processed/real/real_spk11048_0507.wav,0,spk_11048,none,clean,test,0.195,4.447641899218979e-08,8.094941586023197e-05
+data/processed/real/real_spk11048_0508.wav,0,spk_11048,none,clean,test,0.01,5.158907470104168e-07,1.0725282663770486e-05
+data/processed/real/real_spk11048_0509.wav,0,spk_11048,none,clean,test,0.115,1.0241857353321393e-06,1.4064298738958314e-05
+data/processed/real/real_spk11048_0510.wav,0,spk_11048,none,clean,test,0.06,1.3634709361554087e-08,1.134674675995484e-05
+data/processed/real/real_spk11048_0511.wav,0,spk_11048,none,clean,test,0.08,7.656763045815751e-05,1.1201066627108958e-05
+data/processed/real/real_spk11048_0512.wav,0,spk_11048,none,clean,test,0.02,6.299213151095273e-09,7.684609954594634e-06
+data/processed/real/real_spk11048_0513.wav,0,spk_11048,none,clean,test,0.1,4.1456583943499936e-08,1.152905861090403e-05
+data/processed/real/real_spk11048_0514.wav,0,spk_11048,none,clean,test,0.05,2.4268700826723943e-07,2.1856769308215007e-05
+data/processed/real/real_spk11048_0515.wav,0,spk_11048,none,clean,test,0.405,2.1664293399226153e-06,2.5756366085261106e-05
+data/processed/real/real_spk11048_0516.wav,0,spk_11048,none,clean,test,0.035,7.144899427657947e-07,1.6600999515503645e-05
+data/processed/real/real_spk11048_0517.wav,0,spk_11048,none,clean,test,0.24,9.084916382562369e-05,1.400192195433192e-05
+data/processed/real/real_spk11048_0518.wav,0,spk_11048,none,clean,test,0.105,4.955754207003338e-08,5.871665962331463e-06
+data/processed/real/real_spk11048_0519.wav,0,spk_11048,none,clean,test,0.005,9.88721282624283e-08,7.856467163946945e-06
+data/processed/real/real_spk11048_0520.wav,0,spk_11048,none,clean,test,0.045,7.366080012616294e-07,6.63618920953013e-05
+data/processed/real/real_spk11048_0521.wav,0,spk_11048,none,clean,test,0.22,5.328030965756625e-05,2.631256211316213e-05
+data/processed/real/real_spk12341_0956.wav,0,spk_12341,none,clean,test,0.065,1.9189359591109678e-05,2.253968341392465e-05
+data/processed/real/real_spk12341_0957.wav,0,spk_12341,none,clean,test,0.025,2.6438478016643785e-05,1.2003144547634292e-05
+data/processed/real/real_spk12341_0958.wav,0,spk_12341,none,clean,test,0.44,0.00011080362310167402,0.0014234051341190934
+data/processed/real/real_spk12341_0959.wav,0,spk_12341,none,clean,test,0.065,7.167671719798818e-05,8.82218409969937e-06
+data/processed/real/real_spk12341_0960.wav,0,spk_12341,none,clean,test,0.005,5.435421917354688e-05,1.8557586372480728e-05
+data/processed/real/real_spk12341_0961.wav,0,spk_12341,none,clean,test,0.365,0.0006533200503326952,2.7976879209745675e-05
+data/processed/real/real_spk12341_0962.wav,0,spk_12341,none,clean,test,0.085,1.9430612155701965e-05,2.2356329282047227e-05
+data/processed/real/real_spk12341_0963.wav,0,spk_12341,none,clean,test,0.065,4.5970711653353646e-05,2.4383854906773195e-05
+data/processed/real/real_spk12341_0964.wav,0,spk_12341,none,clean,test,0.03,0.00010055403254227713,1.0876532542170025e-05
+data/processed/real/real_spk12341_0965.wav,0,spk_12341,none,clean,test,0.35,0.0025928665418177843,0.00018871843349188566
+data/processed/real/real_spk12341_0966.wav,0,spk_12341,none,clean,test,0.02,5.614385827357182e-06,9.821566891332623e-06
+data/processed/real/real_spk12341_0967.wav,0,spk_12341,none,clean,test,0.03,0.022773168981075287,8.002586400834844e-05
+data/processed/real/real_spk12341_0968.wav,0,spk_12341,none,clean,test,0.005,2.171762162106461e-06,7.1911704253579956e-06
+data/processed/real/real_spk12341_0969.wav,0,spk_12341,none,clean,test,0.225,0.00019739851995836943,0.000517998996656388
+data/processed/real/real_spk12341_0970.wav,0,spk_12341,none,clean,test,0.415,5.42442940059118e-05,3.77761825802736e-05
+data/processed/real/real_spk12341_0971.wav,0,spk_12341,none,clean,test,0.085,1.9112923837383278e-05,1.401437202730449e-05
+data/processed/real/real_spk12341_0972.wav,0,spk_12341,none,clean,test,0.125,1.7680838936939836e-05,2.0401943402248435e-05
+data/processed/real/real_spk12341_0973.wav,0,spk_12341,none,clean,test,0.09,1.6396661521866918e-05,7.80363643571036e-06
+data/processed/real/real_spk12341_0974.wav,0,spk_12341,none,clean,test,0.03,7.148885742935818e-06,1.1749027180485427e-05
+data/processed/real/real_spk12341_0975.wav,0,spk_12341,none,clean,test,0.02,1.0234698493150063e-05,5.926528501731809e-06
+data/processed/real/real_spk12341_0976.wav,0,spk_12341,none,clean,test,0.04,3.7447487557074055e-05,1.574158522998914e-05
+data/processed/real/real_spk12341_0977.wav,0,spk_12341,none,clean,test,0.115,0.0008158715791068971,0.0001245520106749609
+data/processed/real/real_spk12341_0978.wav,0,spk_12341,none,clean,test,0.075,4.686457759817131e-05,1.657904067542404e-05
+data/processed/real/real_spk12341_0979.wav,0,spk_12341,none,clean,test,0.095,1.06151510408381e-05,1.3475378182192799e-05
+data/processed/real/real_spk12341_0980.wav,0,spk_12341,none,clean,test,0.055,9.23221159609966e-05,1.5416362657560967e-05
+data/processed/real/real_spk12341_0981.wav,0,spk_12341,none,clean,test,0.05,8.822285963105969e-06,8.457531293970533e-06
+data/processed/real/real_spk12341_0982.wav,0,spk_12341,none,clean,test,0.0,1.0314920473319944e-05,7.64903143135598e-06
+data/processed/real/real_spk12341_0983.wav,0,spk_12341,none,clean,test,0.055,3.6143897887086496e-05,6.679924808850046e-06
+data/processed/real/real_spk12341_0984.wav,0,spk_12341,none,clean,test,0.07,5.987468102830462e-05,5.9951758885290474e-05
+data/processed/real/real_spk12341_0985.wav,0,spk_12341,none,clean,test,0.1,6.856238996988395e-06,1.976806925085839e-05
+data/processed/real/real_spk12341_0986.wav,0,spk_12341,none,clean,test,0.01,0.00013896726886741817,9.507252798357513e-06
+data/processed/real/real_spk12341_0987.wav,0,spk_12341,none,clean,test,0.045,9.273036994272843e-05,8.012581929506268e-06
+data/processed/real/real_spk12341_0988.wav,0,spk_12341,none,clean,test,0.055,1.517897817393532e-05,9.237025551556144e-06
+data/processed/real/real_spk12341_0989.wav,0,spk_12341,none,clean,test,0.105,0.00040171880391426384,1.5036488548503257e-05
+data/processed/real/real_spk12341_0990.wav,0,spk_12341,none,clean,test,0.01,9.95540995063493e-06,8.43214729684405e-06
+data/processed/real/real_spk12341_0991.wav,0,spk_12341,none,clean,test,0.015,2.0305551515775733e-05,1.0601099347695708e-05
+data/processed/real/real_spk12341_0992.wav,0,spk_12341,none,clean,test,0.06,0.001024781260639429,0.0001546643761685118
+data/processed/real/real_spk12341_0993.wav,0,spk_12341,none,clean,test,0.07,2.0497169316513464e-05,1.8860053387470543e-05
+data/processed/real/real_spk12341_0994.wav,0,spk_12341,none,clean,test,0.005,8.410102054767776e-06,1.630842780286912e-05
+data/processed/real/real_spk12341_0995.wav,0,spk_12341,none,clean,test,0.025,8.626017915958073e-06,1.2947797586093657e-05
+data/processed/fake_xtts/fake_xtts_spk_10206_0479.wav,1,spk_10206,edge_tts_us,clean,test,0.495,0.9998148083686829,0.9999947547912598
+data/processed/fake_xtts/fake_xtts_spk_10206_0480.wav,1,spk_10206,edge_tts_ar,clean,test,0.63,0.9994205236434937,0.9999903440475464
+data/processed/fake_xtts/fake_xtts_spk_10206_0481.wav,1,spk_10206,edge_tts_ar,clean,test,0.565,0.8260378837585449,0.9999912977218628
+data/processed/fake_xtts/fake_xtts_spk_10206_0482.wav,1,spk_10206,edge_tts_us,clean,test,0.7,0.9983017444610596,0.9999922513961792
+data/processed/fake_xtts/fake_xtts_spk_10206_0483.wav,1,spk_10206,edge_tts_us,clean,test,0.495,0.9951849579811096,0.9999860525131226
+data/processed/fake_xtts/fake_xtts_spk_10206_0484.wav,1,spk_10206,edge_tts_ar,clean,test,0.525,0.989791750907898,0.9999738931655884
+data/processed/fake_xtts/fake_xtts_spk_10206_0485.wav,1,spk_10206,edge_tts_ar,clean,test,0.625,0.055551376193761826,0.9999909400939941
+data/processed/fake_xtts/fake_xtts_spk_10206_0486.wav,1,spk_10206,edge_tts_us,clean,test,0.49,0.9996471405029297,0.9999951124191284
+data/processed/fake_xtts/fake_xtts_spk_10206_0487.wav,1,spk_10206,edge_tts_us,clean,test,0.475,0.9956085085868835,0.9999903440475464
+data/processed/fake_xtts/fake_xtts_spk_10206_0488.wav,1,spk_10206,edge_tts_ar,clean,test,0.15,0.99488765001297,0.9995580315589905
+data/processed/fake_xtts/fake_xtts_spk_10206_0489.wav,1,spk_10206,edge_tts_ar,clean,test,0.58,0.1052805557847023,0.999994158744812
+data/processed/fake_xtts/fake_xtts_spk_10206_0490.wav,1,spk_10206,edge_tts_us,clean,test,0.59,0.999942421913147,0.999992847442627
+data/processed/fake_xtts/fake_xtts_spk_10206_0491.wav,1,spk_10206,edge_tts_us,clean,test,0.47,0.9888775944709778,0.9999936819076538
+data/processed/fake_xtts/fake_xtts_spk_10206_0492.wav,1,spk_10206,edge_tts_ar,clean,test,0.325,0.9999784231185913,0.9999817609786987
+data/processed/fake_xtts/fake_xtts_spk_10206_0493.wav,1,spk_10206,edge_tts_ar,clean,test,0.63,0.9975420236587524,0.9999958276748657
+data/processed/fake_xtts/fake_xtts_spk_10206_0494.wav,1,spk_10206,edge_tts_us,clean,test,0.55,0.9715457558631897,0.999990701675415
+data/processed/fake_xtts/fake_xtts_spk_10206_0495.wav,1,spk_10206,edge_tts_us,clean,test,0.52,0.9999822378158569,0.999992847442627
+data/processed/fake_xtts/fake_xtts_spk_10206_0496.wav,1,spk_10206,edge_tts_ar,clean,test,0.15,0.9996601343154907,0.9977974891662598
+data/processed/fake_xtts/fake_xtts_spk_10206_0497.wav,1,spk_10206,edge_tts_ar,clean,test,0.585,0.999607503414154,0.9999942779541016
+data/processed/fake_xtts/fake_xtts_spk_10206_0498.wav,1,spk_10206,edge_tts_us,clean,test,0.375,0.9928272366523743,0.9999822378158569
+data/processed/fake_xtts/fake_xtts_spk_10206_0499.wav,1,spk_10206,edge_tts_us,clean,test,0.51,0.9997653365135193,0.9999947547912598
+data/processed/fake_xtts/fake_xtts_spk_10206_0500.wav,1,spk_10206,edge_tts_ar,clean,test,0.6,0.9994221925735474,0.9999902248382568
+data/processed/fake_xtts/fake_xtts_spk_10206_0501.wav,1,spk_10206,edge_tts_ar,clean,test,0.55,0.811171293258667,0.9999892711639404
+data/processed/fake_xtts/fake_xtts_spk_10206_0502.wav,1,spk_10206,edge_tts_us,clean,test,0.68,0.997562050819397,0.9999922513961792
+data/processed/fake_xtts/fake_xtts_spk_10206_0503.wav,1,spk_10206,edge_tts_us,clean,test,0.485,0.9945346117019653,0.9999841451644897
+data/processed/fake_xtts/fake_xtts_spk_10206_0504.wav,1,spk_10206,edge_tts_ar,clean,test,0.525,0.9914721846580505,0.9999748468399048
+data/processed/fake_xtts/fake_xtts_spk_10206_0505.wav,1,spk_10206,edge_tts_ar,clean,test,0.63,0.0614614374935627,0.9999903440475464
+data/processed/fake_xtts/fake_xtts_spk_10206_0506.wav,1,spk_10206,edge_tts_us,clean,test,0.495,0.9995927214622498,0.9999951124191284
+data/processed/fake_xtts/fake_xtts_spk_10206_0507.wav,1,spk_10206,edge_tts_us,clean,test,0.47,0.9943647384643555,0.9999899864196777
+data/processed/fake_xtts/fake_xtts_spk_10206_0508.wav,1,spk_10206,edge_tts_ar,clean,test,0.145,0.9961552023887634,0.9995750784873962
+data/processed/fake_xtts/fake_xtts_spk_10206_0509.wav,1,spk_10206,edge_tts_ar,clean,test,0.585,0.1027667298913002,0.999994158744812
+data/processed/fake_xtts/fake_xtts_spk_10206_0510.wav,1,spk_10206,edge_tts_us,clean,test,0.58,0.9999366998672485,0.9999927282333374
+data/processed/fake_xtts/fake_xtts_spk_10206_0511.wav,1,spk_10206,edge_tts_us,clean,test,0.47,0.9909015893936157,0.9999934434890747
+data/processed/fake_xtts/fake_xtts_spk_10206_0512.wav,1,spk_10206,edge_tts_ar,clean,test,0.32,0.9999817609786987,0.9999806880950928
+data/processed/fake_xtts/fake_xtts_spk_10206_0513.wav,1,spk_10206,edge_tts_ar,clean,test,0.615,0.9973668456077576,0.9999957084655762
+data/processed/fake_xtts/fake_xtts_spk_10206_0514.wav,1,spk_10206,edge_tts_us,clean,test,0.545,0.9617384672164917,0.9999895095825195
+data/processed/fake_xtts/fake_xtts_spk_10206_0515.wav,1,spk_10206,edge_tts_us,clean,test,0.515,0.9999845027923584,0.9999926090240479
+data/processed/fake_xtts/fake_xtts_spk_10206_0516.wav,1,spk_10206,edge_tts_ar,clean,test,0.165,0.9995400905609131,0.9976256489753723
+data/processed/fake_xtts/fake_xtts_spk_10206_0517.wav,1,spk_10206,edge_tts_ar,clean,test,0.555,0.9996539354324341,0.9999943971633911
+data/processed/fake_xtts/fake_xtts_spk_10206_0518.wav,1,spk_10206,edge_tts_us,clean,test,0.405,0.9927787184715271,0.9999828338623047
+data/processed/fake_xtts/fake_xtts_spk_10678_0519.wav,1,spk_10678,edge_tts_us,clean,test,0.475,0.9997968077659607,0.9999945163726807
+data/processed/fake_xtts/fake_xtts_spk_11048_0520.wav,1,spk_11048,edge_tts_ar,clean,test,0.61,0.9994743466377258,0.9999902248382568
+data/processed/fake_xtts/fake_xtts_spk_11048_0521.wav,1,spk_11048,edge_tts_ar,clean,test,0.56,0.8449521660804749,0.999990701675415
+data/processed/fake_xtts/fake_xtts_spk_11048_0522.wav,1,spk_11048,edge_tts_us,clean,test,0.7,0.9975661039352417,0.999992847442627
+data/processed/fake_xtts/fake_xtts_spk_11048_0523.wav,1,spk_11048,edge_tts_us,clean,test,0.48,0.9944341778755188,0.9999860525131226
+data/processed/fake_xtts/fake_xtts_spk_11048_0524.wav,1,spk_11048,edge_tts_ar,clean,test,0.505,0.9915784597396851,0.9999736547470093
+data/processed/fake_xtts/fake_xtts_spk_11048_0525.wav,1,spk_11048,edge_tts_ar,clean,test,0.63,0.07204144448041916,0.9999916553497314
+data/processed/fake_xtts/fake_xtts_spk_11048_0526.wav,1,spk_11048,edge_tts_us,clean,test,0.495,0.9996800422668457,0.9999951124191284
+data/processed/fake_xtts/fake_xtts_spk_11048_0527.wav,1,spk_11048,edge_tts_us,clean,test,0.485,0.9952862858772278,0.9999901056289673
+data/processed/fake_xtts/fake_xtts_spk_11048_0528.wav,1,spk_11048,edge_tts_ar,clean,test,0.145,0.995818555355072,0.9994390606880188
+data/processed/fake_xtts/fake_xtts_spk_11048_0529.wav,1,spk_11048,edge_tts_ar,clean,test,0.585,0.11961132287979126,0.999994158744812
+data/processed/fake_xtts/fake_xtts_spk_11048_0530.wav,1,spk_11048,edge_tts_us,clean,test,0.58,0.9999377727508545,0.9999921321868896
+data/processed/fake_xtts/fake_xtts_spk_11048_0531.wav,1,spk_11048,edge_tts_us,clean,test,0.48,0.9801152944564819,0.9999935626983643
+data/processed/fake_xtts/fake_xtts_spk_11048_0532.wav,1,spk_11048,edge_tts_ar,clean,test,0.325,0.9999793767929077,0.9999810457229614
+data/processed/fake_xtts/fake_xtts_spk_11048_0533.wav,1,spk_11048,edge_tts_ar,clean,test,0.625,0.9978269934654236,0.9999959468841553
+data/processed/fake_xtts/fake_xtts_spk_11048_0534.wav,1,spk_11048,edge_tts_us,clean,test,0.535,0.9720150828361511,0.9999885559082031
+data/processed/fake_xtts/fake_xtts_spk_11048_0535.wav,1,spk_11048,edge_tts_us,clean,test,0.52,0.9999833106994629,0.9999923706054688
+data/processed/fake_xtts/fake_xtts_spk_11048_0536.wav,1,spk_11048,edge_tts_ar,clean,test,0.165,0.9996271133422852,0.9981693029403687
+data/processed/fake_xtts/fake_xtts_spk_11048_0537.wav,1,spk_11048,edge_tts_ar,clean,test,0.555,0.9996697902679443,0.9999943971633911
+data/processed/fake_xtts/fake_xtts_spk_11048_0538.wav,1,spk_11048,edge_tts_us,clean,test,0.395,0.9922687411308289,0.9999818801879883
+data/processed/real/real_team_audio _00.wav,0,team_audio ,none,clean,test,0.17,4.512176747084595e-05,0.026869412511587143
+data/processed/real/real_team_audio _01.wav,0,team_audio ,none,clean,test,0.085,1.4434940567298327e-05,0.0013476150343194604
+data/processed/real/real_team_audio _02.wav,0,team_audio ,none,clean,test,0.135,6.155960727483034e-05,4.5420343667501584e-05
+data/processed/real/real_team_audio _03.wav,0,team_audio ,none,clean,test,0.38,8.980446000350639e-05,0.9999293088912964
+data/processed/real/real_team_audio _04.wav,0,team_audio ,none,clean,test,0.25,3.750298492377624e-05,0.4183894395828247
+data/processed/real/real_team_audio _05.wav,0,team_audio ,none,clean,test,0.215,5.65579321119003e-05,0.00019054771109949797
+data/processed/real/real_team_audio _06.wav,0,team_audio ,none,clean,test,0.615,0.005035609472543001,0.7776942253112793
+data/processed/real/real_team_audio _07.wav,0,team_audio ,none,clean,test,0.305,1.1404058568587061e-05,0.000590429815929383
+data/processed/real/real_team_audio _08.wav,0,team_audio ,none,clean,test,0.23,0.0010293223895132542,0.0005541391437873244
+data/processed/real/real_team_audio _09.wav,0,team_audio ,none,clean,test,0.28,0.0001465512759750709,0.9998582601547241
+data/processed/real/real_team_audio _10.wav,0,team_audio ,none,clean,test,0.295,0.00024454176309518516,0.0002534563245717436
+data/processed/real/real_team_audio _11.wav,0,team_audio ,none,clean,test,0.23,7.367145735770464e-05,0.0002891322073992342
+data/processed/fake_xtts/fake_xtts_team_audio _00.wav,1,edge_voz_nueva,edge_tts_us,clean,test,0.485,0.999749481678009,0.9999946355819702
+data/processed/fake_xtts/fake_xtts_team_audio _01.wav,1,edge_voz_nueva,edge_tts_ar,clean,test,0.64,0.9994127750396729,0.9999887943267822
+data/processed/fake_xtts/fake_xtts_team_audio _02.wav,1,edge_voz_nueva,edge_tts_ar,clean,test,0.56,0.851158618927002,0.9999905824661255
+data/processed/fake_xtts/fake_xtts_team_audio _03.wav,1,edge_voz_nueva,edge_tts_us,clean,test,0.7,0.9976584911346436,0.9999921321868896
+data/processed/fake_xtts/fake_xtts_team_audio _04.wav,1,edge_voz_nueva,edge_tts_us,clean,test,0.49,0.9948229789733887,0.999984860420227
+data/processed/fake_xtts/fake_xtts_team_audio _05.wav,1,edge_voz_nueva,edge_tts_ar,clean,test,0.52,0.9899749159812927,0.9999722242355347
+data/processed/fake_xtts/fake_xtts_team_audio _06.wav,1,edge_voz_nueva,edge_tts_ar,clean,test,0.615,0.08487462997436523,0.9999914169311523
+data/processed/fake_xtts/fake_xtts_team_audio _07.wav,1,edge_voz_nueva,edge_tts_us,clean,test,0.495,0.9996728897094727,0.999995231628418
+data/processed/fake_xtts/fake_xtts_team_audio _08.wav,1,edge_voz_nueva,edge_tts_us,clean,test,0.475,0.9949167966842651,0.9999899864196777
+data/processed/fake_xtts/fake_xtts_team_audio _09.wav,1,edge_voz_nueva,edge_tts_ar,clean,test,0.145,0.9944883584976196,0.9993147850036621
+data/processed/fake_xtts/fake_xtts_team_audio _10.wav,1,edge_voz_nueva,edge_tts_ar,clean,test,0.58,0.09557672590017319,0.999994158744812
+data/processed/fake_xtts/fake_xtts_team_audio _11.wav,1,edge_voz_nueva,edge_tts_us,clean,test,0.61,0.9999405145645142,0.999992847442627
+data/processed/fake_xtts_v2/test/xtts_team_00.wav,1,team_audio ,xtts_v2,clean,test,0.075,3.90622517443262e-06,0.00011016014468623325
+data/processed/fake_xtts_v2/test/xtts_team_01.wav,1,team_audio ,xtts_v2,clean,test,0.35,0.0003483438049443066,0.004739074036478996
+data/processed/fake_xtts_v2/test/xtts_team_02.wav,1,team_audio ,xtts_v2,clean,test,0.02,2.7992919058306143e-05,5.715057341149077e-05
+data/processed/fake_xtts_v2/test/xtts_team_03.wav,1,team_audio ,xtts_v2,clean,test,0.015,5.353158849175088e-05,0.0001815002760849893
+data/processed/fake_xtts_v2/test/xtts_team_04.wav,1,team_audio ,xtts_v2,clean,test,0.005,0.00013229668547865003,0.7232872843742371
+data/processed/fake_xtts_v2/test/xtts_team_05.wav,1,team_audio ,xtts_v2,clean,test,0.14,1.3287836736708414e-05,0.0005757053731940687
+data/processed/fake_xtts_v2/test/xtts_team_06.wav,1,team_audio ,xtts_v2,clean,test,0.02,1.1749542863981333e-05,0.000277510320302099
+data/processed/fake_xtts_v2/test/xtts_team_07.wav,1,team_audio ,xtts_v2,clean,test,0.07,3.9264959923457354e-05,0.00018922584422398359
+data/processed/fake_xtts_v2/test/xtts_team_08.wav,1,team_audio ,xtts_v2,clean,test,0.175,3.0134315238683484e-06,7.488350092899054e-06
+data/processed/fake_xtts_v2/test/xtts_team_09.wav,1,team_audio ,xtts_v2,clean,test,0.01,2.8523063519969583e-06,3.82947146135848e-05
+data/processed/fake_xtts_v2/test/xtts_team_10.wav,1,team_audio ,xtts_v2,clean,test,0.03,9.244078682968393e-05,0.20754042267799377
+data/processed/fake_xtts_v2/test/xtts_team_11.wav,1,team_audio ,xtts_v2,clean,test,0.15,5.329335635906318e-06,3.5684519389178604e-05
+data/processed/fake_xtts_v2/test/xtts_spk_10206_000.wav,1,spk_10206,xtts_v2,clean,test,0.025,3.3725718822097406e-06,1.9631863324320875e-05
+data/processed/fake_xtts_v2/test/xtts_spk_10678_001.wav,1,spk_10678,xtts_v2,clean,test,0.01,3.253732359098649e-07,7.670288141525816e-06
+data/processed/fake_xtts_v2/test/xtts_spk_11048_002.wav,1,spk_11048,xtts_v2,clean,test,0.05,6.435283808059467e-07,4.5205448259366676e-05
+data/processed/fake_xtts_v2/test/xtts_spk_12341_003.wav,1,spk_12341,xtts_v2,clean,test,0.005,2.0473531549214385e-05,3.1576320907333866e-05
+data/processed/fake_xtts_v2/test/xtts_spk_10206_004.wav,1,spk_10206,xtts_v2,clean,test,0.005,5.431367071651039e-07,7.074746827129275e-05
+data/processed/fake_xtts_v2/test/xtts_spk_10678_005.wav,1,spk_10678,xtts_v2,clean,test,0.015,4.351243774181057e-07,1.238228378497297e-05
+data/processed/fake_xtts_v2/test/xtts_spk_11048_006.wav,1,spk_11048,xtts_v2,clean,test,0.0,1.0460819765967244e-07,6.760597898392007e-05
+data/processed/fake_xtts_v2/test/xtts_spk_12341_007.wav,1,spk_12341,xtts_v2,clean,test,0.0,5.345364479580894e-05,0.00011736043961718678
+data/processed/fake_xtts_v2/test/xtts_spk_10206_008.wav,1,spk_10206,xtts_v2,clean,test,0.075,1.1687784962077785e-07,8.218872244469821e-05
+data/processed/fake_xtts_v2/test/xtts_spk_10678_009.wav,1,spk_10678,xtts_v2,clean,test,0.015,2.70561656634527e-07,6.505954843305517e-06
+data/processed/fake_xtts_v2/test/xtts_spk_11048_010.wav,1,spk_11048,xtts_v2,clean,test,0.005,7.1712134008805606e-09,5.0413862481946126e-05
+data/processed/fake_xtts_v2/test/xtts_spk_12341_011.wav,1,spk_12341,xtts_v2,clean,test,0.0,2.8098831535317004e-05,7.584341074107215e-05
+data/processed/fake_xtts_v2/test/xtts_spk_10206_012.wav,1,spk_10206,xtts_v2,clean,test,0.005,9.179865969599632e-07,4.9867569032358006e-05
+data/processed/fake_xtts_v2/test/xtts_spk_10678_013.wav,1,spk_10678,xtts_v2,clean,test,0.05,1.56084958291558e-08,8.271366823464632e-06
+data/processed/fake_xtts_v2/test/xtts_spk_11048_014.wav,1,spk_11048,xtts_v2,clean,test,0.03,1.6044212998167495e-06,6.300480890786275e-05
+data/processed/fake_xtts_v2/test/xtts_spk_12341_015.wav,1,spk_12341,xtts_v2,clean,test,0.005,2.5744406229932792e-05,3.93949230783619e-05
+data/processed/fake_xtts_v2/test/xtts_spk_10206_016.wav,1,spk_10206,xtts_v2,clean,test,0.01,1.248912485607434e-05,0.030841559171676636
+data/processed/fake_xtts_v2/test/xtts_spk_10678_017.wav,1,spk_10678,xtts_v2,clean,test,0.02,7.615890496026623e-08,5.4515448937308975e-06
+data/processed/fake_xtts_v2/test/xtts_spk_11048_018.wav,1,spk_11048,xtts_v2,clean,test,0.0,6.238936748559354e-06,3.811888018390164e-05
+data/processed/fake_xtts_v2/test/xtts_spk_12341_019.wav,1,spk_12341,xtts_v2,clean,test,0.005,0.00010271361679770052,0.0012709299335256219
+data/processed/fake_xtts_v2/test/xtts_spk_10206_020.wav,1,spk_10206,xtts_v2,clean,test,0.025,5.676206455973443e-06,2.0535735529847443e-05
+data/processed/fake_xtts_v2/test/xtts_spk_10678_021.wav,1,spk_10678,xtts_v2,clean,test,0.02,2.3536550486369379e-07,5.9195458561589476e-06
+data/processed/fake_xtts_v2/test/xtts_spk_11048_022.wav,1,spk_11048,xtts_v2,clean,test,0.125,5.993398417558637e-07,5.195251651457511e-05
+data/processed/fake_xtts_v2/test/xtts_spk_12341_023.wav,1,spk_12341,xtts_v2,clean,test,0.005,4.71444618597161e-05,0.0057169473730027676
+data/processed/fake_xtts_v2/test/xtts_spk_10206_024.wav,1,spk_10206,xtts_v2,clean,test,0.0,2.1542291506193578e-08,2.572303310444113e-05
+data/processed/fake_xtts_v2/test/xtts_spk_10678_025.wav,1,spk_10678,xtts_v2,clean,test,0.035,1.664783553678717e-06,8.137029908539262e-06
+data/processed/fake_xtts_v2/test/xtts_spk_11048_026.wav,1,spk_11048,xtts_v2,clean,test,0.0,2.432012813358142e-08,1.1391786756576039e-05
+data/processed/fake_xtts_v2/test/xtts_spk_12341_027.wav,1,spk_12341,xtts_v2,clean,test,0.0,5.267828601063229e-05,0.0007567454013042152
+data/processed/fake_xtts_v2/test/xtts_spk_10206_028.wav,1,spk_10206,xtts_v2,clean,test,0.1,2.1843205104232766e-05,0.0006587670650333166
+data/processed/fake_xtts_v2/test/xtts_spk_10678_029.wav,1,spk_10678,xtts_v2,clean,test,0.03,1.0833595354142744e-07,4.743538738694042e-06
+data/processed/fake_xtts_v2/test/xtts_spk_11048_030.wav,1,spk_11048,xtts_v2,clean,test,0.02,4.600345562266739e-07,8.012535545276478e-05
+data/processed/fake_xtts_v2/test/xtts_spk_12341_031.wav,1,spk_12341,xtts_v2,clean,test,0.0,0.0002010415482800454,0.001401199959218502
+data/processed/fake_xtts_v2/test/xtts_spk_10206_032.wav,1,spk_10206,xtts_v2,clean,test,0.005,4.706413619715022e-06,0.00016262952703982592
+data/processed/fake_xtts_v2/test/xtts_spk_10678_033.wav,1,spk_10678,xtts_v2,clean,test,0.065,1.4124868386033995e-08,7.923373232188169e-06
+data/processed/fake_xtts_v2/test/xtts_spk_11048_034.wav,1,spk_11048,xtts_v2,clean,test,0.01,7.808467671566177e-06,3.3709697163430974e-05
+data/processed/fake_xtts_v2/test/xtts_spk_12341_035.wav,1,spk_12341,xtts_v2,clean,test,0.005,4.285812974558212e-05,0.00033300722134299576
+data/processed/fake_xtts_v2/test/xtts_spk_10206_036.wav,1,spk_10206,xtts_v2,clean,test,0.005,7.127470598788932e-05,7.744470349280164e-05
+data/processed/fake_xtts_v2/test/xtts_spk_10678_037.wav,1,spk_10678,xtts_v2,clean,test,0.055,1.0302269259909735e-08,4.66694837086834e-06
+data/processed/fake_xtts_v2/test/xtts_spk_11048_038.wav,1,spk_11048,xtts_v2,clean,test,0.01,1.0942703738692217e-05,0.00021868407202418894
+data/processed/fake_xtts_v2/test/xtts_spk_12341_039.wav,1,spk_12341,xtts_v2,clean,test,0.0,7.120826921891421e-05,0.00117749092169106
+data/processed/fake_xtts_v2/test/xtts_spk_10206_040.wav,1,spk_10206,xtts_v2,clean,test,0.025,2.248677446914371e-06,1.60289419000037e-05
+data/processed/fake_xtts_v2/test/xtts_spk_10678_041.wav,1,spk_10678,xtts_v2,clean,test,0.025,8.911097637565035e-08,5.969331141386647e-06
+data/processed/fake_xtts_v2/test/xtts_spk_11048_042.wav,1,spk_11048,xtts_v2,clean,test,0.015,1.8013500380220648e-07,4.1543025872670114e-05
+data/processed/fake_xtts_v2/test/xtts_spk_12341_043.wav,1,spk_12341,xtts_v2,clean,test,0.005,5.961204078630544e-05,0.0029380538035184145
+data/processed/fake_xtts_v2/test/xtts_spk_10206_044.wav,1,spk_10206,xtts_v2,clean,test,0.01,4.2067909156173755e-09,1.9472739950288087e-05
+data/processed/fake_xtts_v2/test/xtts_spk_10678_045.wav,1,spk_10678,xtts_v2,clean,test,0.045,7.394339149868756e-07,7.4164058787573595e-06
+data/processed/fake_xtts_v2/test/xtts_spk_11048_046.wav,1,spk_11048,xtts_v2,clean,test,0.0,1.5532503994108993e-06,0.00010075262252939865
+data/processed/fake_xtts_v2/test/xtts_spk_12341_047.wav,1,spk_12341,xtts_v2,clean,test,0.0,9.127074008574709e-05,0.0005656071589328349
+data/processed/fake_xtts_v2/test/xtts_spk_10206_048.wav,1,spk_10206,xtts_v2,clean,test,0.11,7.515357992815552e-06,0.001253957045264542
+data/processed/test_degraded/whatsapp/real_spk10206_0160_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.035,1.8041815508240688e-07,4.822325718123466e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0161_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.05,1.257860446912673e-07,0.00014235010894481093
+data/processed/test_degraded/whatsapp/real_spk10206_0162_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.01,1.719665488053579e-05,0.0003448758798185736
+data/processed/test_degraded/whatsapp/real_spk10206_0163_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.005,2.7207866182266116e-08,3.290526365162805e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0164_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.05,1.612408254914044e-06,0.00044415314914658666
+data/processed/test_degraded/whatsapp/real_spk10206_0165_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.125,4.662707851821324e-06,0.0009607505635358393
+data/processed/test_degraded/whatsapp/real_spk10206_0166_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.135,8.549260996915109e-07,0.05786212161183357
+data/processed/test_degraded/whatsapp/real_spk10206_0167_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.145,7.021696291076296e-08,0.0025470778346061707
+data/processed/test_degraded/whatsapp/real_spk10206_0168_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.05,1.4034681328212173e-07,5.009970482205972e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0169_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.075,3.5108612337353406e-06,9.597859752830118e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0170_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.0,2.584737785582547e-06,7.92877017374849e-06
+data/processed/test_degraded/whatsapp/real_spk10206_0171_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.115,2.3732553700028802e-07,2.8200491215102375e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0172_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.01,9.192746119879303e-07,3.874703179462813e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0173_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.21,9.396020459462306e-07,0.0014218700816854835
+data/processed/test_degraded/whatsapp/real_spk10206_0174_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.07,7.543516744590306e-07,0.009501047432422638
+data/processed/test_degraded/whatsapp/real_spk10206_0175_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.01,1.2287962817936204e-05,0.11255662888288498
+data/processed/test_degraded/whatsapp/real_spk10206_0176_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.025,1.1647493636246509e-07,5.6650991609785706e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0177_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.0,5.448798674478894e-07,1.563677506055683e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0178_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.095,0.0008854605839587748,0.00021027970069553703
+data/processed/test_degraded/whatsapp/real_spk10206_0179_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.125,2.2122705445326574e-08,0.0016801625024527311
+data/processed/test_degraded/whatsapp/real_spk10206_0180_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.05,6.162608201520925e-07,0.00011441396782174706
+data/processed/test_degraded/whatsapp/real_spk10206_0181_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.015,1.7944055343832588e-06,1.328359212493524e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0182_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.03,2.1670236094450956e-07,7.541723607573658e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0183_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.015,5.8574663341914857e-08,0.0009463896858505905
+data/processed/test_degraded/whatsapp/real_spk10206_0184_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.01,6.768095772713423e-08,1.808755951060448e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0185_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.025,2.5156521132885246e-07,1.582762888574507e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0186_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.0,2.3051329378631635e-07,7.114886830095202e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0187_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.015,8.087535263712198e-08,2.400246557954233e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0188_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.16,4.5426324390973605e-07,0.0045578074641525745
+data/processed/test_degraded/whatsapp/real_spk10206_0189_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.03,1.503526192436766e-07,1.1215635822736658e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0190_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.0,2.178557906518108e-06,4.603418710757978e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0191_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.015,1.3354669192722213e-07,7.620839369337773e-06
+data/processed/test_degraded/whatsapp/real_spk10206_0192_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.075,1.5816497977994004e-07,0.00013669597683474422
+data/processed/test_degraded/whatsapp/real_spk10206_0193_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.08,3.3729855886122095e-07,4.640398037736304e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0194_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.205,7.309668870192354e-09,9.099950693780556e-05
+data/processed/test_degraded/whatsapp/real_spk10206_0195_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.27,0.00020415875769685954,0.9952073693275452
+data/processed/test_degraded/whatsapp/real_spk10206_0196_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.04,5.272470957606856e-07,0.00035334748099558055
+data/processed/test_degraded/whatsapp/real_spk10206_0197_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.01,7.717415684282969e-08,0.016921861097216606
+data/processed/test_degraded/whatsapp/real_spk10206_0198_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.045,2.876832816411934e-08,0.0004243006987962872
+data/processed/test_degraded/whatsapp/real_spk10206_0199_whatsapp.wav,0,spk_10206,none,whatsapp,test,0.0,2.476045892763068e-07,8.83205848367652e-06
+data/processed/test_degraded/whatsapp/real_spk10678_0479_whatsapp.wav,0,spk_10678,none,whatsapp,test,0.01,1.2478562894102652e-07,5.4593388085777406e-06
+data/processed/test_degraded/whatsapp/real_spk11048_0482_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.035,2.894829094657325e-06,1.5502164387726225e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0483_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.02,5.9863032220164314e-05,1.1848448593809735e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0484_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.235,1.284781774302246e-06,9.437640983378515e-06
+data/processed/test_degraded/whatsapp/real_spk11048_0485_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.065,6.159447138998075e-07,2.766418765531853e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0486_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.3,1.0092961929331068e-05,2.718542964430526e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0487_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.095,1.0861050014909779e-07,8.36202161735855e-06
+data/processed/test_degraded/whatsapp/real_spk11048_0488_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.0,3.3375458770024125e-06,1.1016649295925163e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0489_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.02,1.5575206191442703e-07,3.9197097066789865e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0490_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.145,1.1428656989664887e-06,1.2636340215976816e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0491_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.285,7.486593858629931e-06,2.016818143601995e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0492_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.0,1.991789702060487e-07,7.997771717782598e-06
+data/processed/test_degraded/whatsapp/real_spk11048_0493_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.215,7.966774319356773e-06,1.3389447303779889e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0494_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.335,9.485128430242185e-06,4.460116906557232e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0495_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.085,1.8297604356121155e-06,1.3013481293455698e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0496_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.06,0.00012384369620122015,4.7575180360581726e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0497_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.005,5.040093924435496e-07,7.700345122430008e-06
+data/processed/test_degraded/whatsapp/real_spk11048_0498_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.025,4.126558451389428e-06,2.1420522898552008e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0499_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.08,1.3501901776180603e-05,1.890588282549288e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0500_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.26,2.1540240879858175e-07,1.099014207284199e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0501_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.0,3.3259611882385798e-06,8.575254469178617e-06
+data/processed/test_degraded/whatsapp/real_spk11048_0502_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.0,2.2483986867882777e-06,2.776584187813569e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0503_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.075,3.3072035421355395e-07,7.207579074020032e-06
+data/processed/test_degraded/whatsapp/real_spk11048_0504_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.065,0.00015467041521333158,1.9444754798314534e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0505_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.105,1.589484099895344e-07,2.0652472812798806e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0506_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.0,2.2793183518388105e-07,1.7426127669750713e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0507_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.09,5.810286296537015e-08,4.620377876562998e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0508_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.01,9.078275979845785e-07,1.1532830285432283e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0509_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.115,1.1597001048357924e-06,1.5895031538093463e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0510_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.0,1.549947015178077e-08,1.103340764530003e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0511_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.145,7.952393207233399e-05,1.1504094800329767e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0512_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.005,1.0215724266515736e-08,6.387223493220517e-06
+data/processed/test_degraded/whatsapp/real_spk11048_0513_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.025,4.379029761025777e-08,1.0329577889933717e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0514_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.04,1.2446258779164054e-07,1.5048050954646897e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0515_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.42,2.415369863228989e-06,1.9263688955106772e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0516_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.0,6.238599894459185e-07,1.9973636881331913e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0517_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.26,1.2235961548867635e-05,1.1457769687694963e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0518_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.045,9.738099215894636e-09,5.390206752053928e-06
+data/processed/test_degraded/whatsapp/real_spk11048_0519_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.005,1.5781648698975914e-07,7.432159691234119e-06
+data/processed/test_degraded/whatsapp/real_spk11048_0520_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.005,3.2555297480030276e-07,3.0832910852041095e-05
+data/processed/test_degraded/whatsapp/real_spk11048_0521_whatsapp.wav,0,spk_11048,none,whatsapp,test,0.14,4.183219789410941e-05,2.3999466066015884e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0956_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.005,1.649100158829242e-05,2.167626007576473e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0957_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.01,3.0398648959817365e-05,1.1516355698404368e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0958_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.335,3.6346693377709016e-05,0.002012083074077964
+data/processed/test_degraded/whatsapp/real_spk12341_0959_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.045,6.296685751294717e-05,8.461968718620483e-06
+data/processed/test_degraded/whatsapp/real_spk12341_0960_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.005,5.2044051699340343e-05,1.3862600098946132e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0961_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.19,0.0003295863280072808,2.7837875677505508e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0962_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.085,2.707601379370317e-05,2.0856612536590546e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0963_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.035,4.5568373025162145e-05,2.815199150063563e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0964_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.015,0.00010558299254626036,1.1319564691802952e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0965_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.225,0.0012948871590197086,0.00019112489826511592
+data/processed/test_degraded/whatsapp/real_spk12341_0966_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.005,4.845614967052825e-06,8.275019354186952e-06
+data/processed/test_degraded/whatsapp/real_spk12341_0967_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.01,0.0036452473141252995,8.051122858887538e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0968_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.01,2.3846928343118634e-06,6.625028163398383e-06
+data/processed/test_degraded/whatsapp/real_spk12341_0969_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.08,7.335116242757067e-05,0.00017982916324399412
+data/processed/test_degraded/whatsapp/real_spk12341_0970_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.29,1.8351764083490707e-05,2.7863108698511496e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0971_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.085,2.157493872800842e-05,1.2932125173392706e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0972_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.03,1.027277630782919e-05,1.7191065126098692e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0973_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.06,1.3797010979033075e-05,6.613028745050542e-06
+data/processed/test_degraded/whatsapp/real_spk12341_0974_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.015,6.44763440504903e-06,1.1014190022251569e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0975_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.01,1.0635032595018856e-05,5.626923211821122e-06
+data/processed/test_degraded/whatsapp/real_spk12341_0976_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.015,3.474291952443309e-05,1.0181748621107545e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0977_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.025,0.0003970079415012151,6.35555770713836e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0978_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.04,3.9794103940948844e-05,1.3831038813805208e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0979_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.015,9.05091565073235e-06,1.0574020052445121e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0980_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.025,4.891410208074376e-05,1.2537885595520493e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0981_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.03,9.617741852707695e-06,8.850464837451e-06
+data/processed/test_degraded/whatsapp/real_spk12341_0982_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.0,1.4587052646675147e-05,7.77873083279701e-06
+data/processed/test_degraded/whatsapp/real_spk12341_0983_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.04,3.417303378228098e-05,5.8997197811549995e-06
+data/processed/test_degraded/whatsapp/real_spk12341_0984_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.005,3.1605817639501765e-05,6.616827158723027e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0985_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.135,6.893301815580344e-06,1.740681182127446e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0986_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.005,0.00013353125541470945,9.749579476192594e-06
+data/processed/test_degraded/whatsapp/real_spk12341_0987_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.035,8.600614819442853e-05,7.973842912178952e-06
+data/processed/test_degraded/whatsapp/real_spk12341_0988_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.025,1.331815747107612e-05,8.274490937765222e-06
+data/processed/test_degraded/whatsapp/real_spk12341_0989_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.055,0.00020423936075530946,1.0779302101582289e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0990_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.02,1.4232769899535924e-05,8.158787750289775e-06
+data/processed/test_degraded/whatsapp/real_spk12341_0991_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.01,1.7431844753446057e-05,8.15976000012597e-06
+data/processed/test_degraded/whatsapp/real_spk12341_0992_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.16,0.0003991854900959879,6.28974157734774e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0993_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.025,2.1844789444003254e-05,1.421828073944198e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0994_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.005,7.1543618105351925e-06,1.5692437955294736e-05
+data/processed/test_degraded/whatsapp/real_spk12341_0995_whatsapp.wav,0,spk_12341,none,whatsapp,test,0.005,1.0579234185570385e-05,1.2052030797349289e-05
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0479_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.615,0.8467289209365845,0.9999945163726807
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0480_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.31,0.6212259531021118,0.9999687671661377
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0481_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.58,0.06338843703269958,0.9999879598617554
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0482_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.28,0.2133089005947113,0.9999922513961792
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0483_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.36,0.036284010857343674,0.9999549388885498
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0484_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.36,0.11750617623329163,0.999724805355072
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0485_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.865,0.002531598787754774,0.9999899864196777
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0486_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.35,0.9602473974227905,0.9999958276748657
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0487_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.535,0.09177891910076141,0.9999860525131226
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0488_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.165,0.47122922539711,0.9981458187103271
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0489_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.655,0.005968546960502863,0.9999933242797852
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0490_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.52,0.9957559704780579,0.9999918937683105
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0491_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.46,0.0051015266217291355,0.9999903440475464
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0492_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.155,0.9914385080337524,0.9999393224716187
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0493_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.84,0.7625980377197266,0.9999959468841553
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0494_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.545,0.21905720233917236,0.9999923706054688
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0495_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.665,0.9981995820999146,0.9999911785125732
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0496_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.14,0.8128827214241028,0.9749596118927002
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0497_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.68,0.9961166381835938,0.9999945163726807
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0498_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.105,0.2661999762058258,0.9999887943267822
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0499_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.62,0.9211096167564392,0.9999945163726807
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0500_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.325,0.8327090740203857,0.9999327659606934
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0501_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.565,0.02374889887869358,0.9999856948852539
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0502_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.28,0.26058295369148254,0.9999912977218628
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0503_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.35,0.04276328906416893,0.99994957447052
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0504_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.365,0.07709535211324692,0.9999014139175415
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0505_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.865,0.004300684202462435,0.99998939037323
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0506_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.355,0.9601426720619202,0.9999948740005493
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0507_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.565,0.05194832384586334,0.9999858140945435
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0508_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.145,0.6191169023513794,0.9891421794891357
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0509_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.605,0.006468090694397688,0.999992847442627
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0510_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.54,0.9945072531700134,0.9999934434890747
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0511_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.455,0.006661259103566408,0.9999912977218628
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0512_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.195,0.9926555156707764,0.9999784231185913
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0513_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.84,0.7485660910606384,0.9999957084655762
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0514_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.61,0.12368827313184738,0.9999903440475464
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0515_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.66,0.9988346695899963,0.9999896287918091
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0516_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.14,0.5930153727531433,0.9749559760093689
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0517_whatsapp.wav,1,spk_10206,edge_tts_ar,whatsapp,test,0.65,0.9968348145484924,0.9999945163726807
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0518_whatsapp.wav,1,spk_10206,edge_tts_us,whatsapp,test,0.16,0.2815089225769043,0.9999879598617554
+data/processed/test_degraded/whatsapp/fake_xtts_spk_10678_0519_whatsapp.wav,1,spk_10678,edge_tts_us,whatsapp,test,0.525,0.8887811303138733,0.9999945163726807
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0520_whatsapp.wav,1,spk_11048,edge_tts_ar,whatsapp,test,0.315,0.8628373146057129,0.9999687671661377
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0521_whatsapp.wav,1,spk_11048,edge_tts_ar,whatsapp,test,0.59,0.033444032073020935,0.9999845027923584
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0522_whatsapp.wav,1,spk_11048,edge_tts_us,whatsapp,test,0.31,0.2690160274505615,0.9999909400939941
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0523_whatsapp.wav,1,spk_11048,edge_tts_us,whatsapp,test,0.35,0.04978423938155174,0.9999727010726929
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0524_whatsapp.wav,1,spk_11048,edge_tts_ar,whatsapp,test,0.365,0.020178530365228653,0.9997929930686951
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0525_whatsapp.wav,1,spk_11048,edge_tts_ar,whatsapp,test,0.865,0.007683527190238237,0.9999903440475464
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0526_whatsapp.wav,1,spk_11048,edge_tts_us,whatsapp,test,0.405,0.9787523150444031,0.9999955892562866
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0527_whatsapp.wav,1,spk_11048,edge_tts_us,whatsapp,test,0.565,0.053454093635082245,0.9999862909317017
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0528_whatsapp.wav,1,spk_11048,edge_tts_ar,whatsapp,test,0.12,0.6313009262084961,0.9957085847854614
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0529_whatsapp.wav,1,spk_11048,edge_tts_ar,whatsapp,test,0.605,0.006789845414459705,0.9999932050704956
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0530_whatsapp.wav,1,spk_11048,edge_tts_us,whatsapp,test,0.575,0.9940696954727173,0.9999936819076538
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0531_whatsapp.wav,1,spk_11048,edge_tts_us,whatsapp,test,0.49,0.011057743802666664,0.9999909400939941
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0532_whatsapp.wav,1,spk_11048,edge_tts_ar,whatsapp,test,0.135,0.9847609996795654,0.9999428987503052
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0533_whatsapp.wav,1,spk_11048,edge_tts_ar,whatsapp,test,0.865,0.7494871616363525,0.9999954700469971
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0534_whatsapp.wav,1,spk_11048,edge_tts_us,whatsapp,test,0.55,0.25690773129463196,0.9999918937683105
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0535_whatsapp.wav,1,spk_11048,edge_tts_us,whatsapp,test,0.655,0.9981576800346375,0.9999896287918091
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0536_whatsapp.wav,1,spk_11048,edge_tts_ar,whatsapp,test,0.14,0.8138768076896667,0.9293337464332581
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0537_whatsapp.wav,1,spk_11048,edge_tts_ar,whatsapp,test,0.825,0.997171938419342,0.9999948740005493
+data/processed/test_degraded/whatsapp/fake_xtts_spk_11048_0538_whatsapp.wav,1,spk_11048,edge_tts_us,whatsapp,test,0.12,0.24087397754192352,0.9999876022338867
+data/processed/test_degraded/whatsapp/real_team_audio _00_whatsapp.wav,0,team_audio ,none,whatsapp,test,0.095,3.6045003071194515e-05,0.037910014390945435
+data/processed/test_degraded/whatsapp/real_team_audio _01_whatsapp.wav,0,team_audio ,none,whatsapp,test,0.05,1.2212726687721442e-05,0.00011944471043534577
+data/processed/test_degraded/whatsapp/real_team_audio _02_whatsapp.wav,0,team_audio ,none,whatsapp,test,0.06,4.245719173923135e-05,3.315391222713515e-05
+data/processed/test_degraded/whatsapp/real_team_audio _03_whatsapp.wav,0,team_audio ,none,whatsapp,test,0.31,3.891188680427149e-05,0.9997512698173523
+data/processed/test_degraded/whatsapp/real_team_audio _04_whatsapp.wav,0,team_audio ,none,whatsapp,test,0.225,2.3012082237983122e-05,0.01666748709976673
+data/processed/test_degraded/whatsapp/real_team_audio _05_whatsapp.wav,0,team_audio ,none,whatsapp,test,0.18,3.173181175952777e-05,0.0001777239522198215
+data/processed/test_degraded/whatsapp/real_team_audio _06_whatsapp.wav,0,team_audio ,none,whatsapp,test,0.54,0.0011556614190340042,0.265043705701828
+data/processed/test_degraded/whatsapp/real_team_audio _07_whatsapp.wav,0,team_audio ,none,whatsapp,test,0.3,1.0248197213513777e-05,0.0004878343315795064
+data/processed/test_degraded/whatsapp/real_team_audio _08_whatsapp.wav,0,team_audio ,none,whatsapp,test,0.195,0.0003556630399543792,0.0003720573440659791
+data/processed/test_degraded/whatsapp/real_team_audio _09_whatsapp.wav,0,team_audio ,none,whatsapp,test,0.265,8.567185432184488e-05,0.9995984435081482
+data/processed/test_degraded/whatsapp/real_team_audio _10_whatsapp.wav,0,team_audio ,none,whatsapp,test,0.25,0.00018116552382707596,0.00018548341176938266
+data/processed/test_degraded/whatsapp/real_team_audio _11_whatsapp.wav,0,team_audio ,none,whatsapp,test,0.215,5.2172654250171036e-05,0.00020449796284083277
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _00_whatsapp.wav,1,edge_voz_nueva,edge_tts_us,whatsapp,test,0.61,0.8393218517303467,0.9999946355819702
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _01_whatsapp.wav,1,edge_voz_nueva,edge_tts_ar,whatsapp,test,0.33,0.6849968433380127,0.9999692440032959
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _02_whatsapp.wav,1,edge_voz_nueva,edge_tts_ar,whatsapp,test,0.58,0.03996331989765167,0.9999898672103882
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _03_whatsapp.wav,1,edge_voz_nueva,edge_tts_us,whatsapp,test,0.33,0.27320125699043274,0.999990701675415
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _04_whatsapp.wav,1,edge_voz_nueva,edge_tts_us,whatsapp,test,0.35,0.0626489669084549,0.9999696016311646
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _05_whatsapp.wav,1,edge_voz_nueva,edge_tts_ar,whatsapp,test,0.365,0.06044343486428261,0.9994377493858337
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _06_whatsapp.wav,1,edge_voz_nueva,edge_tts_ar,whatsapp,test,0.86,0.005597930401563644,0.9999909400939941
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _07_whatsapp.wav,1,edge_voz_nueva,edge_tts_us,whatsapp,test,0.375,0.979347288608551,0.9999954700469971
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _08_whatsapp.wav,1,edge_voz_nueva,edge_tts_us,whatsapp,test,0.57,0.04946136102080345,0.9999849796295166
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _09_whatsapp.wav,1,edge_voz_nueva,edge_tts_ar,whatsapp,test,0.13,0.52249675989151,0.9936496615409851
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _10_whatsapp.wav,1,edge_voz_nueva,edge_tts_ar,whatsapp,test,0.59,0.0065324376337230206,0.9999935626983643
+data/processed/test_degraded/whatsapp/fake_xtts_team_audio _11_whatsapp.wav,1,edge_voz_nueva,edge_tts_us,whatsapp,test,0.555,0.9922349452972412,0.9999926090240479
+data/processed/test_degraded/whatsapp/xtts_team_00_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test,0.055,5.869565939065069e-06,0.00010047706018667668
+data/processed/test_degraded/whatsapp/xtts_team_01_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test,0.26,0.000293183809844777,0.002818999346345663
+data/processed/test_degraded/whatsapp/xtts_team_02_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test,0.015,2.9251614250824787e-05,4.183579221717082e-05
+data/processed/test_degraded/whatsapp/xtts_team_03_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test,0.01,5.706474985345267e-05,4.7433753934456035e-05
+data/processed/test_degraded/whatsapp/xtts_team_04_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test,0.005,0.00012739664816763252,0.0002323788939975202
+data/processed/test_degraded/whatsapp/xtts_team_05_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test,0.08,1.4216775525710545e-05,6.747015140717849e-05
+data/processed/test_degraded/whatsapp/xtts_team_06_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test,0.02,1.2553521628433373e-05,4.315460319048725e-05
+data/processed/test_degraded/whatsapp/xtts_team_07_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test,0.04,4.0093655115924776e-05,5.021559991291724e-05
+data/processed/test_degraded/whatsapp/xtts_team_08_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test,0.125,2.893918008339824e-06,6.938169462955557e-06
+data/processed/test_degraded/whatsapp/xtts_team_09_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test,0.005,3.695435225381516e-06,2.9597907996503636e-05
+data/processed/test_degraded/whatsapp/xtts_team_10_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test,0.02,9.962423064280301e-05,0.0006798182148486376
+data/processed/test_degraded/whatsapp/xtts_team_11_whatsapp.wav,1,team_audio ,xtts_v2,whatsapp,test,0.095,5.218557362240972e-06,1.6140011211973615e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10206_000_whatsapp.wav,1,spk_10206,xtts_v2,whatsapp,test,0.0,4.421179255587049e-06,1.9711238564923406e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10678_001_whatsapp.wav,1,spk_10678,xtts_v2,whatsapp,test,0.01,5.096208610666508e-07,8.776190043136012e-06
+data/processed/test_degraded/whatsapp/xtts_spk_11048_002_whatsapp.wav,1,spk_11048,xtts_v2,whatsapp,test,0.015,7.559237360510451e-07,2.6146746677113697e-05
+data/processed/test_degraded/whatsapp/xtts_spk_12341_003_whatsapp.wav,1,spk_12341,xtts_v2,whatsapp,test,0.005,2.0703406335087493e-05,2.2208345399121754e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10206_004_whatsapp.wav,1,spk_10206,xtts_v2,whatsapp,test,0.0,6.484958703367738e-07,6.930062954779714e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10678_005_whatsapp.wav,1,spk_10678,xtts_v2,whatsapp,test,0.0,4.425105259997508e-07,1.1273488780716434e-05
+data/processed/test_degraded/whatsapp/xtts_spk_11048_006_whatsapp.wav,1,spk_11048,xtts_v2,whatsapp,test,0.0,8.147391383772629e-08,3.1429026421392336e-05
+data/processed/test_degraded/whatsapp/xtts_spk_12341_007_whatsapp.wav,1,spk_12341,xtts_v2,whatsapp,test,0.0,4.232612991472706e-05,3.676971755339764e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10206_008_whatsapp.wav,1,spk_10206,xtts_v2,whatsapp,test,0.035,1.2306853136578866e-07,7.05661514075473e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10678_009_whatsapp.wav,1,spk_10678,xtts_v2,whatsapp,test,0.015,2.2054777559787908e-07,5.713844529964263e-06
+data/processed/test_degraded/whatsapp/xtts_spk_11048_010_whatsapp.wav,1,spk_11048,xtts_v2,whatsapp,test,0.01,7.093535536739637e-09,3.072779509238899e-05
+data/processed/test_degraded/whatsapp/xtts_spk_12341_011_whatsapp.wav,1,spk_12341,xtts_v2,whatsapp,test,0.005,3.683590693981387e-05,6.913027755217627e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10206_012_whatsapp.wav,1,spk_10206,xtts_v2,whatsapp,test,0.0,1.271342739528336e-06,5.1805527618853375e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10678_013_whatsapp.wav,1,spk_10678,xtts_v2,whatsapp,test,0.025,1.9745856505437587e-08,7.381654540949967e-06
+data/processed/test_degraded/whatsapp/xtts_spk_11048_014_whatsapp.wav,1,spk_11048,xtts_v2,whatsapp,test,0.005,1.8599401983010466e-06,3.133872814942151e-05
+data/processed/test_degraded/whatsapp/xtts_spk_12341_015_whatsapp.wav,1,spk_12341,xtts_v2,whatsapp,test,0.005,2.8114884116803296e-05,2.679336648725439e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10206_016_whatsapp.wav,1,spk_10206,xtts_v2,whatsapp,test,0.005,1.6054182196967304e-05,0.0034817031119018793
+data/processed/test_degraded/whatsapp/xtts_spk_10678_017_whatsapp.wav,1,spk_10678,xtts_v2,whatsapp,test,0.0,1.0712444975524704e-07,5.779410912509775e-06
+data/processed/test_degraded/whatsapp/xtts_spk_11048_018_whatsapp.wav,1,spk_11048,xtts_v2,whatsapp,test,0.0,8.463575795758516e-06,4.738374991575256e-05
+data/processed/test_degraded/whatsapp/xtts_spk_12341_019_whatsapp.wav,1,spk_12341,xtts_v2,whatsapp,test,0.0,0.00011071586050093174,2.2233774870983325e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10206_020_whatsapp.wav,1,spk_10206,xtts_v2,whatsapp,test,0.015,4.856699888478033e-06,1.9322160369483754e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10678_021_whatsapp.wav,1,spk_10678,xtts_v2,whatsapp,test,0.015,2.918535813023482e-07,5.493971457326552e-06
+data/processed/test_degraded/whatsapp/xtts_spk_11048_022_whatsapp.wav,1,spk_11048,xtts_v2,whatsapp,test,0.065,3.1260623245543684e-07,7.310076034627855e-05
+data/processed/test_degraded/whatsapp/xtts_spk_12341_023_whatsapp.wav,1,spk_12341,xtts_v2,whatsapp,test,0.0,4.8923338908934966e-05,0.014352886937558651
+data/processed/test_degraded/whatsapp/xtts_spk_10206_024_whatsapp.wav,1,spk_10206,xtts_v2,whatsapp,test,0.005,2.900452678034071e-08,2.7863958166562952e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10678_025_whatsapp.wav,1,spk_10678,xtts_v2,whatsapp,test,0.015,1.4296774679678492e-06,5.834791409142781e-06
+data/processed/test_degraded/whatsapp/xtts_spk_11048_026_whatsapp.wav,1,spk_11048,xtts_v2,whatsapp,test,0.0,3.3169978763680774e-08,1.0653882782207802e-05
+data/processed/test_degraded/whatsapp/xtts_spk_12341_027_whatsapp.wav,1,spk_12341,xtts_v2,whatsapp,test,0.005,5.640065865009092e-05,0.00048690938274376094
+data/processed/test_degraded/whatsapp/xtts_spk_10206_028_whatsapp.wav,1,spk_10206,xtts_v2,whatsapp,test,0.07,1.3329186003829818e-05,0.0005106788012199104
+data/processed/test_degraded/whatsapp/xtts_spk_10678_029_whatsapp.wav,1,spk_10678,xtts_v2,whatsapp,test,0.025,9.842487713740411e-08,5.019960099161835e-06
+data/processed/test_degraded/whatsapp/xtts_spk_11048_030_whatsapp.wav,1,spk_11048,xtts_v2,whatsapp,test,0.005,5.636078981297032e-07,4.7482764784945175e-05
+data/processed/test_degraded/whatsapp/xtts_spk_12341_031_whatsapp.wav,1,spk_12341,xtts_v2,whatsapp,test,0.0,0.00013770793157164007,7.19680028851144e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10206_032_whatsapp.wav,1,spk_10206,xtts_v2,whatsapp,test,0.0,4.763594461110188e-06,2.3714555936749093e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10678_033_whatsapp.wav,1,spk_10678,xtts_v2,whatsapp,test,0.03,2.3233624801832775e-08,7.84165422373917e-06
+data/processed/test_degraded/whatsapp/xtts_spk_11048_034_whatsapp.wav,1,spk_11048,xtts_v2,whatsapp,test,0.005,1.015647649182938e-05,1.5546744180028327e-05
+data/processed/test_degraded/whatsapp/xtts_spk_12341_035_whatsapp.wav,1,spk_12341,xtts_v2,whatsapp,test,0.005,4.161649849265814e-05,0.00017895166820380837
+data/processed/test_degraded/whatsapp/xtts_spk_10206_036_whatsapp.wav,1,spk_10206,xtts_v2,whatsapp,test,0.005,5.978521585348062e-05,4.282066583982669e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10678_037_whatsapp.wav,1,spk_10678,xtts_v2,whatsapp,test,0.015,1.396254578622802e-08,5.171432349015959e-06
+data/processed/test_degraded/whatsapp/xtts_spk_11048_038_whatsapp.wav,1,spk_11048,xtts_v2,whatsapp,test,0.005,1.2558480193547439e-05,0.00013309407222550362
+data/processed/test_degraded/whatsapp/xtts_spk_12341_039_whatsapp.wav,1,spk_12341,xtts_v2,whatsapp,test,0.005,7.477353210560977e-05,0.0002935549709945917
+data/processed/test_degraded/whatsapp/xtts_spk_10206_040_whatsapp.wav,1,spk_10206,xtts_v2,whatsapp,test,0.01,1.6998540104395943e-06,2.008507181017194e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10678_041_whatsapp.wav,1,spk_10678,xtts_v2,whatsapp,test,0.025,1.48663900745305e-07,6.070948529668385e-06
+data/processed/test_degraded/whatsapp/xtts_spk_11048_042_whatsapp.wav,1,spk_11048,xtts_v2,whatsapp,test,0.01,1.499298036833352e-07,1.7759351976565085e-05
+data/processed/test_degraded/whatsapp/xtts_spk_12341_043_whatsapp.wav,1,spk_12341,xtts_v2,whatsapp,test,0.005,6.348887836793438e-05,0.0022683944553136826
+data/processed/test_degraded/whatsapp/xtts_spk_10206_044_whatsapp.wav,1,spk_10206,xtts_v2,whatsapp,test,0.0,5.743742370611926e-09,2.3772021449985914e-05
+data/processed/test_degraded/whatsapp/xtts_spk_10678_045_whatsapp.wav,1,spk_10678,xtts_v2,whatsapp,test,0.01,9.510376344223914e-07,6.861911060696002e-06
+data/processed/test_degraded/whatsapp/xtts_spk_11048_046_whatsapp.wav,1,spk_11048,xtts_v2,whatsapp,test,0.0,1.6978790426946944e-06,5.3244039008859545e-05
+data/processed/test_degraded/whatsapp/xtts_spk_12341_047_whatsapp.wav,1,spk_12341,xtts_v2,whatsapp,test,0.0,9.315917122876272e-05,0.0002111597132170573
+data/processed/test_degraded/whatsapp/xtts_spk_10206_048_whatsapp.wav,1,spk_10206,xtts_v2,whatsapp,test,0.015,6.398374353011604e-06,0.00014277370064519346
+data/processed/test_degraded/phone/real_spk10206_0160_phone.wav,0,spk_10206,none,phone,test,0.13,4.1302448039459705e-07,3.499323793221265e-05
+data/processed/test_degraded/phone/real_spk10206_0161_phone.wav,0,spk_10206,none,phone,test,0.19,4.5884715405009047e-07,4.320904554333538e-05
+data/processed/test_degraded/phone/real_spk10206_0162_phone.wav,0,spk_10206,none,phone,test,0.13,3.833743176073767e-05,4.7203349822666496e-05
+data/processed/test_degraded/phone/real_spk10206_0163_phone.wav,0,spk_10206,none,phone,test,0.12,1.6920067480441503e-07,1.786385109880939e-05
+data/processed/test_degraded/phone/real_spk10206_0164_phone.wav,0,spk_10206,none,phone,test,0.205,9.8707514553098e-06,0.0003160063934046775
+data/processed/test_degraded/phone/real_spk10206_0165_phone.wav,0,spk_10206,none,phone,test,0.165,3.942756848118734e-06,0.00034527096431702375
+data/processed/test_degraded/phone/real_spk10206_0166_phone.wav,0,spk_10206,none,phone,test,0.12,1.0621172350511188e-06,0.0007332402165047824
+data/processed/test_degraded/phone/real_spk10206_0167_phone.wav,0,spk_10206,none,phone,test,0.215,4.7298377126026026e-07,0.00012027448246954009
+data/processed/test_degraded/phone/real_spk10206_0168_phone.wav,0,spk_10206,none,phone,test,0.165,9.927913424689905e-07,1.9925084416172467e-05
+data/processed/test_degraded/phone/real_spk10206_0169_phone.wav,0,spk_10206,none,phone,test,0.155,5.944205440755468e-06,5.308368054102175e-05
+data/processed/test_degraded/phone/real_spk10206_0170_phone.wav,0,spk_10206,none,phone,test,0.08,6.258411758608418e-06,1.0295598258380778e-05
+data/processed/test_degraded/phone/real_spk10206_0171_phone.wav,0,spk_10206,none,phone,test,0.15,3.7527814811255666e-07,8.917696686694399e-05
+data/processed/test_degraded/phone/real_spk10206_0172_phone.wav,0,spk_10206,none,phone,test,0.1,2.3408204015140655e-06,6.960343307582662e-05
+data/processed/test_degraded/phone/real_spk10206_0173_phone.wav,0,spk_10206,none,phone,test,0.185,2.7921435048483545e-06,0.0002777538320515305
+data/processed/test_degraded/phone/real_spk10206_0174_phone.wav,0,spk_10206,none,phone,test,0.135,4.310973508836469e-06,0.00020451821910683066
+data/processed/test_degraded/phone/real_spk10206_0175_phone.wav,0,spk_10206,none,phone,test,0.135,2.3336262529483065e-05,0.001695138867944479
+data/processed/test_degraded/phone/real_spk10206_0176_phone.wav,0,spk_10206,none,phone,test,0.145,3.5075240134574415e-07,4.868829273618758e-05
+data/processed/test_degraded/phone/real_spk10206_0177_phone.wav,0,spk_10206,none,phone,test,0.13,1.264372144760273e-06,1.1748824363166932e-05
+data/processed/test_degraded/phone/real_spk10206_0178_phone.wav,0,spk_10206,none,phone,test,0.15,4.982849713996984e-05,5.691393744200468e-05
+data/processed/test_degraded/phone/real_spk10206_0179_phone.wav,0,spk_10206,none,phone,test,0.215,3.142583580029168e-07,0.0004428727552294731
+data/processed/test_degraded/phone/real_spk10206_0180_phone.wav,0,spk_10206,none,phone,test,0.125,6.094145646784455e-06,4.193556378595531e-05
+data/processed/test_degraded/phone/real_spk10206_0181_phone.wav,0,spk_10206,none,phone,test,0.085,1.2440042155503761e-05,9.16552835406037e-06
+data/processed/test_degraded/phone/real_spk10206_0182_phone.wav,0,spk_10206,none,phone,test,0.145,2.3988211523828795e-06,6.827127072028816e-05
+data/processed/test_degraded/phone/real_spk10206_0183_phone.wav,0,spk_10206,none,phone,test,0.115,6.489592010439083e-07,6.259691872401163e-05
+data/processed/test_degraded/phone/real_spk10206_0184_phone.wav,0,spk_10206,none,phone,test,0.15,1.642378151700541e-06,1.8132792320102453e-05
+data/processed/test_degraded/phone/real_spk10206_0185_phone.wav,0,spk_10206,none,phone,test,0.135,6.881045919726603e-07,2.4472894438076764e-05
+data/processed/test_degraded/phone/real_spk10206_0186_phone.wav,0,spk_10206,none,phone,test,0.07,1.637045897950884e-06,2.6794004952535033e-05
+data/processed/test_degraded/phone/real_spk10206_0187_phone.wav,0,spk_10206,none,phone,test,0.135,1.311177925344964e-06,1.1001320672221482e-05
+data/processed/test_degraded/phone/real_spk10206_0188_phone.wav,0,spk_10206,none,phone,test,0.18,1.2786993011104641e-06,0.00022542817168869078
+data/processed/test_degraded/phone/real_spk10206_0189_phone.wav,0,spk_10206,none,phone,test,0.135,1.6270007563434774e-06,9.097949259739835e-06
+data/processed/test_degraded/phone/real_spk10206_0190_phone.wav,0,spk_10206,none,phone,test,0.14,5.241366125119384e-06,4.9656304327072576e-05
+data/processed/test_degraded/phone/real_spk10206_0191_phone.wav,0,spk_10206,none,phone,test,0.09,9.179402695735916e-07,9.192349352815654e-06
+data/processed/test_degraded/phone/real_spk10206_0192_phone.wav,0,spk_10206,none,phone,test,0.17,7.828300567780389e-07,3.1684612622484565e-05
+data/processed/test_degraded/phone/real_spk10206_0193_phone.wav,0,spk_10206,none,phone,test,0.14,1.90804621524876e-06,1.7757642126525752e-05
+data/processed/test_degraded/phone/real_spk10206_0194_phone.wav,0,spk_10206,none,phone,test,0.16,3.1821542734178365e-07,5.340045754564926e-05
+data/processed/test_degraded/phone/real_spk10206_0195_phone.wav,0,spk_10206,none,phone,test,0.165,1.330500435869908e-05,0.00016446967492811382
+data/processed/test_degraded/phone/real_spk10206_0196_phone.wav,0,spk_10206,none,phone,test,0.135,6.684913387289271e-07,6.660636427113786e-05
+data/processed/test_degraded/phone/real_spk10206_0197_phone.wav,0,spk_10206,none,phone,test,0.125,7.112416824384127e-07,5.398183566285297e-05
+data/processed/test_degraded/phone/real_spk10206_0198_phone.wav,0,spk_10206,none,phone,test,0.155,5.925290338382183e-07,2.6371621061116457e-05
+data/processed/test_degraded/phone/real_spk10206_0199_phone.wav,0,spk_10206,none,phone,test,0.07,1.8067587461700896e-06,9.239633982360829e-06
+data/processed/test_degraded/phone/real_spk10678_0479_phone.wav,0,spk_10678,none,phone,test,0.115,1.0047996283901739e-06,1.368622270092601e-05
+data/processed/test_degraded/phone/real_spk11048_0482_phone.wav,0,spk_11048,none,phone,test,0.1,1.7302165360888466e-05,1.5938776414259337e-05
+data/processed/test_degraded/phone/real_spk11048_0483_phone.wav,0,spk_11048,none,phone,test,0.155,5.9155496273888275e-05,1.6563093595323153e-05
+data/processed/test_degraded/phone/real_spk11048_0484_phone.wav,0,spk_11048,none,phone,test,0.13,3.3376827559550293e-06,7.260175607370911e-06
+data/processed/test_degraded/phone/real_spk11048_0485_phone.wav,0,spk_11048,none,phone,test,0.095,1.734032412059605e-05,1.9203325791750103e-05
+data/processed/test_degraded/phone/real_spk11048_0486_phone.wav,0,spk_11048,none,phone,test,0.125,3.437876875977963e-05,2.9072461984469555e-05
+data/processed/test_degraded/phone/real_spk11048_0487_phone.wav,0,spk_11048,none,phone,test,0.12,2.4018725071073277e-06,7.771175660309382e-06
+data/processed/test_degraded/phone/real_spk11048_0488_phone.wav,0,spk_11048,none,phone,test,0.1,6.727874279022217e-05,1.2714938748104032e-05
+data/processed/test_degraded/phone/real_spk11048_0489_phone.wav,0,spk_11048,none,phone,test,0.1,2.744316134339897e-06,1.2963242625119165e-05
+data/processed/test_degraded/phone/real_spk11048_0490_phone.wav,0,spk_11048,none,phone,test,0.14,6.167709670990007e-06,1.7349519112030976e-05
+data/processed/test_degraded/phone/real_spk11048_0491_phone.wav,0,spk_11048,none,phone,test,0.215,3.7420893931994215e-05,4.1950366721721366e-05
+data/processed/test_degraded/phone/real_spk11048_0492_phone.wav,0,spk_11048,none,phone,test,0.06,1.7163439451906015e-06,3.080901296925731e-05
+data/processed/test_degraded/phone/real_spk11048_0493_phone.wav,0,spk_11048,none,phone,test,0.145,3.378194378456101e-05,9.98103860183619e-06
+data/processed/test_degraded/phone/real_spk11048_0494_phone.wav,0,spk_11048,none,phone,test,0.17,9.336777111457195e-06,5.18512460985221e-05
+data/processed/test_degraded/phone/real_spk11048_0495_phone.wav,0,spk_11048,none,phone,test,0.14,2.007128750847187e-05,3.049583210668061e-05
+data/processed/test_degraded/phone/real_spk11048_0496_phone.wav,0,spk_11048,none,phone,test,0.13,0.000330302253132686,2.1658657715306617e-05
+data/processed/test_degraded/phone/real_spk11048_0497_phone.wav,0,spk_11048,none,phone,test,0.11,1.4875290617055725e-05,8.158079253917094e-06
+data/processed/test_degraded/phone/real_spk11048_0498_phone.wav,0,spk_11048,none,phone,test,0.17,2.359526297368575e-05,2.281141496496275e-05
+data/processed/test_degraded/phone/real_spk11048_0499_phone.wav,0,spk_11048,none,phone,test,0.115,4.063710730406456e-05,1.3258419130579568e-05
+data/processed/test_degraded/phone/real_spk11048_0500_phone.wav,0,spk_11048,none,phone,test,0.14,2.125029368471587e-06,8.166066436388064e-06
+data/processed/test_degraded/phone/real_spk11048_0501_phone.wav,0,spk_11048,none,phone,test,0.095,4.883524161414243e-05,1.5068571883602999e-05
+data/processed/test_degraded/phone/real_spk11048_0502_phone.wav,0,spk_11048,none,phone,test,0.075,1.3506873074220493e-05,2.0552897694869898e-05
+data/processed/test_degraded/phone/real_spk11048_0503_phone.wav,0,spk_11048,none,phone,test,0.155,3.8997523006401025e-06,8.18446551420493e-06
+data/processed/test_degraded/phone/real_spk11048_0504_phone.wav,0,spk_11048,none,phone,test,0.11,0.00037297161179594696,1.573858389747329e-05
+data/processed/test_degraded/phone/real_spk11048_0505_phone.wav,0,spk_11048,none,phone,test,0.11,3.0018866254977183e-06,1.601958865649067e-05
+data/processed/test_degraded/phone/real_spk11048_0506_phone.wav,0,spk_11048,none,phone,test,0.17,6.464356374635827e-06,1.786613393051084e-05
+data/processed/test_degraded/phone/real_spk11048_0507_phone.wav,0,spk_11048,none,phone,test,0.24,2.9696338970097713e-06,7.253338117152452e-05
+data/processed/test_degraded/phone/real_spk11048_0508_phone.wav,0,spk_11048,none,phone,test,0.055,8.357309525308665e-06,1.1155409083585255e-05
+data/processed/test_degraded/phone/real_spk11048_0509_phone.wav,0,spk_11048,none,phone,test,0.155,1.573418740008492e-05,4.5597320422530174e-05
+data/processed/test_degraded/phone/real_spk11048_0510_phone.wav,0,spk_11048,none,phone,test,0.1,1.330663053522585e-06,8.280506335722748e-06
+data/processed/test_degraded/phone/real_spk11048_0511_phone.wav,0,spk_11048,none,phone,test,0.115,0.00025868252851068974,1.2328305274422746e-05
+data/processed/test_degraded/phone/real_spk11048_0512_phone.wav,0,spk_11048,none,phone,test,0.145,3.3926164633157896e-07,9.85891620075563e-06
+data/processed/test_degraded/phone/real_spk11048_0513_phone.wav,0,spk_11048,none,phone,test,0.17,3.308943405500031e-06,9.682993550086394e-06
+data/processed/test_degraded/phone/real_spk11048_0514_phone.wav,0,spk_11048,none,phone,test,0.18,3.1954573387338314e-06,4.369551606941968e-05
+data/processed/test_degraded/phone/real_spk11048_0515_phone.wav,0,spk_11048,none,phone,test,0.165,5.3497292356041726e-06,2.349061833228916e-05
+data/processed/test_degraded/phone/real_spk11048_0516_phone.wav,0,spk_11048,none,phone,test,0.09,1.0266791832691524e-05,1.973115467990283e-05
+data/processed/test_degraded/phone/real_spk11048_0517_phone.wav,0,spk_11048,none,phone,test,0.115,1.0723023478931282e-05,3.968889723182656e-05
+data/processed/test_degraded/phone/real_spk11048_0518_phone.wav,0,spk_11048,none,phone,test,0.13,8.943276839090686e-07,5.918728220422054e-06
+data/processed/test_degraded/phone/real_spk11048_0519_phone.wav,0,spk_11048,none,phone,test,0.08,1.6800838693598052e-06,6.968267825868679e-06
+data/processed/test_degraded/phone/real_spk11048_0520_phone.wav,0,spk_11048,none,phone,test,0.175,4.752354925585678e-06,8.410295413341373e-05
+data/processed/test_degraded/phone/real_spk11048_0521_phone.wav,0,spk_11048,none,phone,test,0.105,3.142986315651797e-05,2.2120520952739753e-05
+data/processed/test_degraded/phone/real_spk12341_0956_phone.wav,0,spk_12341,none,phone,test,0.105,4.3401363654993474e-05,1.8187189198215492e-05
+data/processed/test_degraded/phone/real_spk12341_0957_phone.wav,0,spk_12341,none,phone,test,0.09,2.5057206585188396e-05,1.0418648344057146e-05
+data/processed/test_degraded/phone/real_spk12341_0958_phone.wav,0,spk_12341,none,phone,test,0.165,0.00021993093832861632,0.0006772846099920571
+data/processed/test_degraded/phone/real_spk12341_0959_phone.wav,0,spk_12341,none,phone,test,0.115,0.00012253089516889304,1.06174593383912e-05
+data/processed/test_degraded/phone/real_spk12341_0960_phone.wav,0,spk_12341,none,phone,test,0.075,0.0001925042743096128,1.3209689313953277e-05
+data/processed/test_degraded/phone/real_spk12341_0961_phone.wav,0,spk_12341,none,phone,test,0.15,0.0024326376151293516,2.922333987953607e-05
+data/processed/test_degraded/phone/real_spk12341_0962_phone.wav,0,spk_12341,none,phone,test,0.14,7.95789310359396e-05,1.7473605112172663e-05
+data/processed/test_degraded/phone/real_spk12341_0963_phone.wav,0,spk_12341,none,phone,test,0.125,8.902700210455805e-05,2.5407531211385503e-05
+data/processed/test_degraded/phone/real_spk12341_0964_phone.wav,0,spk_12341,none,phone,test,0.09,0.00020450340525712818,1.1237261787755415e-05
+data/processed/test_degraded/phone/real_spk12341_0965_phone.wav,0,spk_12341,none,phone,test,0.135,0.001471510506235063,0.00042834560736082494
+data/processed/test_degraded/phone/real_spk12341_0966_phone.wav,0,spk_12341,none,phone,test,0.12,1.0070588359667454e-05,1.3992845197208226e-05
+data/processed/test_degraded/phone/real_spk12341_0967_phone.wav,0,spk_12341,none,phone,test,0.165,0.012935404665768147,3.70625130017288e-05
+data/processed/test_degraded/phone/real_spk12341_0968_phone.wav,0,spk_12341,none,phone,test,0.065,5.604093075817218e-06,1.0474496775714215e-05
+data/processed/test_degraded/phone/real_spk12341_0969_phone.wav,0,spk_12341,none,phone,test,0.205,0.0004459740885067731,0.00010725123138399795
+data/processed/test_degraded/phone/real_spk12341_0970_phone.wav,0,spk_12341,none,phone,test,0.15,8.838513895170763e-05,8.310910197906196e-05
+data/processed/test_degraded/phone/real_spk12341_0971_phone.wav,0,spk_12341,none,phone,test,0.105,1.737657657940872e-05,1.56345540744951e-05
+data/processed/test_degraded/phone/real_spk12341_0972_phone.wav,0,spk_12341,none,phone,test,0.125,3.1782419682713225e-05,2.2917822207091376e-05
+data/processed/test_degraded/phone/real_spk12341_0973_phone.wav,0,spk_12341,none,phone,test,0.125,5.8545017964206636e-05,8.808388884062879e-06
+data/processed/test_degraded/phone/real_spk12341_0974_phone.wav,0,spk_12341,none,phone,test,0.085,2.5557663320796564e-05,1.6600111848674715e-05
+data/processed/test_degraded/phone/real_spk12341_0975_phone.wav,0,spk_12341,none,phone,test,0.14,1.7463393305661157e-05,8.080309271463193e-06
+data/processed/test_degraded/phone/real_spk12341_0976_phone.wav,0,spk_12341,none,phone,test,0.09,0.00017244227638002485,1.2768841770594008e-05
+data/processed/test_degraded/phone/real_spk12341_0977_phone.wav,0,spk_12341,none,phone,test,0.145,0.001170490519143641,5.649594095302746e-05
+data/processed/test_degraded/phone/real_spk12341_0978_phone.wav,0,spk_12341,none,phone,test,0.175,0.00014510790060739964,1.577603143232409e-05
+data/processed/test_degraded/phone/real_spk12341_0979_phone.wav,0,spk_12341,none,phone,test,0.095,5.131497164256871e-05,1.37341821755399e-05
+data/processed/test_degraded/phone/real_spk12341_0980_phone.wav,0,spk_12341,none,phone,test,0.16,0.0001342771720374003,1.6577330825384706e-05
+data/processed/test_degraded/phone/real_spk12341_0981_phone.wav,0,spk_12341,none,phone,test,0.125,1.690894532657694e-05,1.8462336811353453e-05
+data/processed/test_degraded/phone/real_spk12341_0982_phone.wav,0,spk_12341,none,phone,test,0.09,2.998782838403713e-05,8.794572750048246e-06
+data/processed/test_degraded/phone/real_spk12341_0983_phone.wav,0,spk_12341,none,phone,test,0.1,5.860405872226693e-05,1.0952496268146206e-05
+data/processed/test_degraded/phone/real_spk12341_0984_phone.wav,0,spk_12341,none,phone,test,0.14,0.00011012137838406488,4.655055818147957e-05
+data/processed/test_degraded/phone/real_spk12341_0985_phone.wav,0,spk_12341,none,phone,test,0.105,2.684164974198211e-05,1.6972937373793684e-05
+data/processed/test_degraded/phone/real_spk12341_0986_phone.wav,0,spk_12341,none,phone,test,0.085,0.0001912078441819176,1.2035008694510907e-05
+data/processed/test_degraded/phone/real_spk12341_0987_phone.wav,0,spk_12341,none,phone,test,0.08,6.639296771027148e-05,9.43743361858651e-06
+data/processed/test_degraded/phone/real_spk12341_0988_phone.wav,0,spk_12341,none,phone,test,0.125,4.234793232171796e-05,1.0529181054153014e-05
+data/processed/test_degraded/phone/real_spk12341_0989_phone.wav,0,spk_12341,none,phone,test,0.125,0.0005059327813796699,2.2783498934586532e-05
+data/processed/test_degraded/phone/real_spk12341_0990_phone.wav,0,spk_12341,none,phone,test,0.105,1.2088993571524043e-05,1.074252122634789e-05
+data/processed/test_degraded/phone/real_spk12341_0991_phone.wav,0,spk_12341,none,phone,test,0.12,4.603704655892216e-05,2.242709342681337e-05
+data/processed/test_degraded/phone/real_spk12341_0992_phone.wav,0,spk_12341,none,phone,test,0.12,0.0004130146116949618,0.00011096465459559113
+data/processed/test_degraded/phone/real_spk12341_0993_phone.wav,0,spk_12341,none,phone,test,0.16,5.638302172883414e-05,2.9529706807807088e-05
+data/processed/test_degraded/phone/real_spk12341_0994_phone.wav,0,spk_12341,none,phone,test,0.095,1.1302790881018154e-05,1.5208348486339673e-05
+data/processed/test_degraded/phone/real_spk12341_0995_phone.wav,0,spk_12341,none,phone,test,0.105,4.920331411994994e-05,1.0781872333609499e-05
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0479_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.19,0.025452086701989174,0.9998010993003845
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0480_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.205,0.0004895702586509287,0.9922634363174438
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0481_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.21,0.0415911041200161,0.2671258747577667
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0482_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.285,0.01610618270933628,0.2226288765668869
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0483_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.22,0.002330617979168892,0.0010138641810044646
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0484_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.185,9.439876885153353e-05,0.5055608153343201
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0485_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.23,0.003995295614004135,0.9987828135490417
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0486_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.215,0.2966213822364807,0.9752721190452576
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0487_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.185,0.0006044668261893094,0.026358772069215775
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0488_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.185,0.0008596715051680803,0.04249792918562889
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0489_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.225,0.007427556905895472,0.9986276626586914
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0490_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.26,0.23331180214881897,0.0012088790535926819
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0491_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.325,0.00012623313523363322,0.5194377899169922
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0492_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.145,0.0005146188195794821,0.6947939991950989
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0493_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.225,0.5815613865852356,0.9999415874481201
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0494_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.275,0.017989519983530045,0.11217773705720901
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0495_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.225,0.015006167814135551,0.14400102198123932
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0496_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.215,0.0015283353859558702,0.05087241902947426
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0497_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.22,0.8961248993873596,0.999396562576294
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0498_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.195,0.011685676872730255,0.38892221450805664
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0499_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.19,0.023796958848834038,0.9998441934585571
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0500_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.205,0.0005009292508475482,0.9863298535346985
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0501_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.215,0.040697719901800156,0.2809576392173767
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0502_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.285,0.015795350074768066,0.3214170038700104
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0503_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.225,0.0020903353579342365,0.0010449871188029647
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0504_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.185,0.00011865742999361828,0.5018772482872009
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0505_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.23,0.004850445315241814,0.9983108043670654
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0506_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.225,0.32622581720352173,0.9860253930091858
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0507_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.19,0.0004942243103869259,0.026850169524550438
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0508_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.185,0.0010777649004012346,0.024269966408610344
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0509_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.225,0.007626362144947052,0.9989137649536133
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0510_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.255,0.21601194143295288,0.0009227997506968677
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0511_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.335,0.00012319388042669743,0.19582176208496094
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0512_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.145,0.0005351912695914507,0.7820999026298523
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0513_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.225,0.5796595215797424,0.9999402761459351
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0514_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.275,0.01856851577758789,0.11775337159633636
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0515_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.225,0.014592340216040611,0.13147789239883423
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0516_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.22,0.0014425801346078515,0.037776362150907516
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0517_phone.wav,1,spk_10206,edge_tts_ar,phone,test,0.22,0.9081565737724304,0.9994522929191589
+data/processed/test_degraded/phone/fake_xtts_spk_10206_0518_phone.wav,1,spk_10206,edge_tts_us,phone,test,0.195,0.012309908866882324,0.4154021143913269
+data/processed/test_degraded/phone/fake_xtts_spk_10678_0519_phone.wav,1,spk_10678,edge_tts_us,phone,test,0.19,0.026733942329883575,0.9998121857643127
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0520_phone.wav,1,spk_11048,edge_tts_ar,phone,test,0.205,0.00048262428026646376,0.9943205118179321
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0521_phone.wav,1,spk_11048,edge_tts_ar,phone,test,0.21,0.04369693621993065,0.24036505818367004
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0522_phone.wav,1,spk_11048,edge_tts_us,phone,test,0.285,0.014089906588196754,0.1894759088754654
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0523_phone.wav,1,spk_11048,edge_tts_us,phone,test,0.215,0.0021205684170126915,0.0010622339323163033
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0524_phone.wav,1,spk_11048,edge_tts_ar,phone,test,0.185,0.0001157236474682577,0.4481419622898102
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0525_phone.wav,1,spk_11048,edge_tts_ar,phone,test,0.225,0.005140203516930342,0.9990168809890747
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0526_phone.wav,1,spk_11048,edge_tts_us,phone,test,0.215,0.3112644851207733,0.9764165878295898
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0527_phone.wav,1,spk_11048,edge_tts_us,phone,test,0.19,0.0005227405345067382,0.025535451248288155
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0528_phone.wav,1,spk_11048,edge_tts_ar,phone,test,0.185,0.0010239258408546448,0.07837311923503876
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0529_phone.wav,1,spk_11048,edge_tts_ar,phone,test,0.225,0.007783824112266302,0.9994598031044006
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0530_phone.wav,1,spk_11048,edge_tts_us,phone,test,0.26,0.21709054708480835,0.0006201719515956938
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0531_phone.wav,1,spk_11048,edge_tts_us,phone,test,0.33,0.00011677171278279275,0.11732365936040878
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0532_phone.wav,1,spk_11048,edge_tts_ar,phone,test,0.145,0.00044859471381641924,0.7041887640953064
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0533_phone.wav,1,spk_11048,edge_tts_ar,phone,test,0.225,0.5760385394096375,0.9999533891677856
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0534_phone.wav,1,spk_11048,edge_tts_us,phone,test,0.275,0.01939276233315468,0.20258478820323944
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0535_phone.wav,1,spk_11048,edge_tts_us,phone,test,0.22,0.016435937955975533,0.13872437179088593
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0536_phone.wav,1,spk_11048,edge_tts_ar,phone,test,0.215,0.0015074327820912004,0.022332992404699326
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0537_phone.wav,1,spk_11048,edge_tts_ar,phone,test,0.22,0.897191047668457,0.999617338180542
+data/processed/test_degraded/phone/fake_xtts_spk_11048_0538_phone.wav,1,spk_11048,edge_tts_us,phone,test,0.195,0.012799946591258049,0.7679591774940491
+data/processed/test_degraded/phone/real_team_audio _00_phone.wav,0,team_audio ,none,phone,test,0.09,0.00011064840509789065,0.0001882935466710478
+data/processed/test_degraded/phone/real_team_audio _01_phone.wav,0,team_audio ,none,phone,test,0.315,0.00016924073861446232,6.268484867177904e-05
+data/processed/test_degraded/phone/real_team_audio _02_phone.wav,0,team_audio ,none,phone,test,0.15,0.00016453729767818004,2.252142076031305e-05
+data/processed/test_degraded/phone/real_team_audio _03_phone.wav,0,team_audio ,none,phone,test,0.185,0.00024868446053005755,0.008567798882722855
+data/processed/test_degraded/phone/real_team_audio _04_phone.wav,0,team_audio ,none,phone,test,0.32,0.00020680148736573756,0.0003121887275483459
+data/processed/test_degraded/phone/real_team_audio _05_phone.wav,0,team_audio ,none,phone,test,0.19,0.00032002964871935546,2.4033935915213078e-05
+data/processed/test_degraded/phone/real_team_audio _06_phone.wav,0,team_audio ,none,phone,test,0.185,0.003018524730578065,0.0076918392442166805
+data/processed/test_degraded/phone/real_team_audio _07_phone.wav,0,team_audio ,none,phone,test,0.345,0.0003768093592952937,2.131456130882725e-05
+data/processed/test_degraded/phone/real_team_audio _08_phone.wav,0,team_audio ,none,phone,test,0.195,0.0006722669932059944,3.96215109503828e-05
+data/processed/test_degraded/phone/real_team_audio _09_phone.wav,0,team_audio ,none,phone,test,0.165,0.0006065169000066817,0.0030293886084109545
+data/processed/test_degraded/phone/real_team_audio _10_phone.wav,0,team_audio ,none,phone,test,0.3,0.0014320919290184975,2.2073465515859425e-05
+data/processed/test_degraded/phone/real_team_audio _11_phone.wav,0,team_audio ,none,phone,test,0.19,0.00022690811601933092,4.223388168611564e-05
+data/processed/test_degraded/phone/fake_xtts_team_audio _00_phone.wav,1,edge_voz_nueva,edge_tts_us,phone,test,0.19,0.024969596415758133,0.999736487865448
+data/processed/test_degraded/phone/fake_xtts_team_audio _01_phone.wav,1,edge_voz_nueva,edge_tts_ar,phone,test,0.205,0.0005176012055017054,0.9880139827728271
+data/processed/test_degraded/phone/fake_xtts_team_audio _02_phone.wav,1,edge_voz_nueva,edge_tts_ar,phone,test,0.205,0.04385734349489212,0.3368450403213501
+data/processed/test_degraded/phone/fake_xtts_team_audio _03_phone.wav,1,edge_voz_nueva,edge_tts_us,phone,test,0.285,0.01539660431444645,0.131834477186203
+data/processed/test_degraded/phone/fake_xtts_team_audio _04_phone.wav,1,edge_voz_nueva,edge_tts_us,phone,test,0.22,0.0021106426138430834,0.0007144864648580551
+data/processed/test_degraded/phone/fake_xtts_team_audio _05_phone.wav,1,edge_voz_nueva,edge_tts_ar,phone,test,0.185,0.00010522687807679176,0.48081544041633606
+data/processed/test_degraded/phone/fake_xtts_team_audio _06_phone.wav,1,edge_voz_nueva,edge_tts_ar,phone,test,0.235,0.005235050804913044,0.9985805749893188
+data/processed/test_degraded/phone/fake_xtts_team_audio _07_phone.wav,1,edge_voz_nueva,edge_tts_us,phone,test,0.225,0.34553954005241394,0.974477231502533
+data/processed/test_degraded/phone/fake_xtts_team_audio _08_phone.wav,1,edge_voz_nueva,edge_tts_us,phone,test,0.185,0.0006093569099903107,0.02161501906812191
+data/processed/test_degraded/phone/fake_xtts_team_audio _09_phone.wav,1,edge_voz_nueva,edge_tts_ar,phone,test,0.185,0.0008070332696661353,0.030366720631718636
+data/processed/test_degraded/phone/fake_xtts_team_audio _10_phone.wav,1,edge_voz_nueva,edge_tts_ar,phone,test,0.225,0.007583382539451122,0.9989309906959534
+data/processed/test_degraded/phone/fake_xtts_team_audio _11_phone.wav,1,edge_voz_nueva,edge_tts_us,phone,test,0.255,0.21830691397190094,0.0009214305900968611
+data/processed/test_degraded/phone/xtts_team_00_phone.wav,1,team_audio ,xtts_v2,phone,test,0.105,2.4362772819586098e-05,0.00012037166743539274
+data/processed/test_degraded/phone/xtts_team_01_phone.wav,1,team_audio ,xtts_v2,phone,test,0.365,0.00437407661229372,3.1657880754210055e-05
+data/processed/test_degraded/phone/xtts_team_02_phone.wav,1,team_audio ,xtts_v2,phone,test,0.12,4.322577660786919e-05,1.3038275938015431e-05
+data/processed/test_degraded/phone/xtts_team_03_phone.wav,1,team_audio ,xtts_v2,phone,test,0.065,0.00041816895827651024,2.436360955471173e-05
+data/processed/test_degraded/phone/xtts_team_04_phone.wav,1,team_audio ,xtts_v2,phone,test,0.22,0.00015061881276778877,5.4242482292465866e-05
+data/processed/test_degraded/phone/xtts_team_05_phone.wav,1,team_audio ,xtts_v2,phone,test,0.115,3.6336849007057026e-05,3.538930832291953e-05
+data/processed/test_degraded/phone/xtts_team_06_phone.wav,1,team_audio ,xtts_v2,phone,test,0.05,4.949891444994137e-05,2.1232031940598972e-05
+data/processed/test_degraded/phone/xtts_team_07_phone.wav,1,team_audio ,xtts_v2,phone,test,0.385,0.00020620589202735573,3.951539838453755e-05
+data/processed/test_degraded/phone/xtts_team_08_phone.wav,1,team_audio ,xtts_v2,phone,test,0.125,1.0724731509981211e-05,6.7576470428321045e-06
+data/processed/test_degraded/phone/xtts_team_09_phone.wav,1,team_audio ,xtts_v2,phone,test,0.05,1.191790488519473e-05,4.615604120772332e-05
+data/processed/test_degraded/phone/xtts_team_10_phone.wav,1,team_audio ,xtts_v2,phone,test,0.285,0.0003489335940685123,0.000367948756320402
+data/processed/test_degraded/phone/xtts_team_11_phone.wav,1,team_audio ,xtts_v2,phone,test,0.135,1.2372143828542903e-05,8.036266990529839e-06
+data/processed/test_degraded/phone/xtts_spk_10206_000_phone.wav,1,spk_10206,xtts_v2,phone,test,0.06,7.198649200290674e-06,9.614716873329598e-06
+data/processed/test_degraded/phone/xtts_spk_10678_001_phone.wav,1,spk_10678,xtts_v2,phone,test,0.03,2.085279675156926e-06,1.2278720532776788e-05
+data/processed/test_degraded/phone/xtts_spk_11048_002_phone.wav,1,spk_11048,xtts_v2,phone,test,0.095,8.586637704866007e-06,4.2285908421035856e-05
+data/processed/test_degraded/phone/xtts_spk_12341_003_phone.wav,1,spk_12341,xtts_v2,phone,test,0.08,1.5446736142621376e-05,1.2896887710667215e-05
+data/processed/test_degraded/phone/xtts_spk_10206_004_phone.wav,1,spk_10206,xtts_v2,phone,test,0.05,2.3324726043938426e-06,0.00010284916061209515
+data/processed/test_degraded/phone/xtts_spk_10678_005_phone.wav,1,spk_10678,xtts_v2,phone,test,0.085,2.3704826617176877e-06,1.8683309463085607e-05
+data/processed/test_degraded/phone/xtts_spk_11048_006_phone.wav,1,spk_11048,xtts_v2,phone,test,0.08,6.779096565878717e-06,2.5037568775587715e-05
+data/processed/test_degraded/phone/xtts_spk_12341_007_phone.wav,1,spk_12341,xtts_v2,phone,test,0.05,4.429179534781724e-05,5.3336782002588734e-05
+data/processed/test_degraded/phone/xtts_spk_10206_008_phone.wav,1,spk_10206,xtts_v2,phone,test,0.115,7.608396686009655e-07,1.805293868528679e-05
+data/processed/test_degraded/phone/xtts_spk_10678_009_phone.wav,1,spk_10678,xtts_v2,phone,test,0.045,1.0867987612073193e-06,9.943368240783457e-06
+data/processed/test_degraded/phone/xtts_spk_11048_010_phone.wav,1,spk_11048,xtts_v2,phone,test,0.095,1.981504965442582e-06,2.709895488806069e-05
+data/processed/test_degraded/phone/xtts_spk_12341_011_phone.wav,1,spk_12341,xtts_v2,phone,test,0.045,1.643628638703376e-05,1.4025870768819004e-05
+data/processed/test_degraded/phone/xtts_spk_10206_012_phone.wav,1,spk_10206,xtts_v2,phone,test,0.12,4.34368257629103e-06,2.5419525627512485e-05
+data/processed/test_degraded/phone/xtts_spk_10678_013_phone.wav,1,spk_10678,xtts_v2,phone,test,0.085,1.3559296974108292e-07,3.643984018708579e-05
+data/processed/test_degraded/phone/xtts_spk_11048_014_phone.wav,1,spk_11048,xtts_v2,phone,test,0.09,8.57374761835672e-05,3.6501154681900516e-05
+data/processed/test_degraded/phone/xtts_spk_12341_015_phone.wav,1,spk_12341,xtts_v2,phone,test,0.04,2.8800155632779934e-05,1.878364128060639e-05
+data/processed/test_degraded/phone/xtts_spk_10206_016_phone.wav,1,spk_10206,xtts_v2,phone,test,0.04,8.376655023312196e-05,5.0924929382745177e-05
+data/processed/test_degraded/phone/xtts_spk_10678_017_phone.wav,1,spk_10678,xtts_v2,phone,test,0.105,5.966554113001621e-07,1.643707037146669e-05
+data/processed/test_degraded/phone/xtts_spk_11048_018_phone.wav,1,spk_11048,xtts_v2,phone,test,0.065,1.7457032299716957e-05,8.603125024819747e-05
+data/processed/test_degraded/phone/xtts_spk_12341_019_phone.wav,1,spk_12341,xtts_v2,phone,test,0.08,4.824592906516045e-05,2.284825313836336e-05
+data/processed/test_degraded/phone/xtts_spk_10206_020_phone.wav,1,spk_10206,xtts_v2,phone,test,0.09,1.1795336831710301e-05,9.776282240636647e-06
+data/processed/test_degraded/phone/xtts_spk_10678_021_phone.wav,1,spk_10678,xtts_v2,phone,test,0.065,1.8881328287534416e-06,1.4210892913979478e-05
+data/processed/test_degraded/phone/xtts_spk_11048_022_phone.wav,1,spk_11048,xtts_v2,phone,test,0.12,9.595699339115527e-06,3.889626532327384e-05
+data/processed/test_degraded/phone/xtts_spk_12341_023_phone.wav,1,spk_12341,xtts_v2,phone,test,0.09,3.070594175369479e-05,4.412430280353874e-05
+data/processed/test_degraded/phone/xtts_spk_10206_024_phone.wav,1,spk_10206,xtts_v2,phone,test,0.075,2.7843233851854166e-07,1.3157387911633123e-05
+data/processed/test_degraded/phone/xtts_spk_10678_025_phone.wav,1,spk_10678,xtts_v2,phone,test,0.09,5.1959573283966165e-06,2.771599974948913e-05
+data/processed/test_degraded/phone/xtts_spk_11048_026_phone.wav,1,spk_11048,xtts_v2,phone,test,0.065,3.285354068793822e-06,2.0251267415005714e-05
+data/processed/test_degraded/phone/xtts_spk_12341_027_phone.wav,1,spk_12341,xtts_v2,phone,test,0.035,0.00010742503218352795,0.0005916953668929636
+data/processed/test_degraded/phone/xtts_spk_10206_028_phone.wav,1,spk_10206,xtts_v2,phone,test,0.11,3.686835498228902e-06,6.0429651057347655e-05
+data/processed/test_degraded/phone/xtts_spk_10678_029_phone.wav,1,spk_10678,xtts_v2,phone,test,0.115,3.312335934424482e-07,9.713292456581257e-06
+data/processed/test_degraded/phone/xtts_spk_11048_030_phone.wav,1,spk_11048,xtts_v2,phone,test,0.1,2.7596972358878702e-05,4.750749940285459e-05
+data/processed/test_degraded/phone/xtts_spk_12341_031_phone.wav,1,spk_12341,xtts_v2,phone,test,0.065,0.00013949698768556118,4.007618554169312e-05
+data/processed/test_degraded/phone/xtts_spk_10206_032_phone.wav,1,spk_10206,xtts_v2,phone,test,0.055,2.1862837456865236e-05,3.859446587739512e-05
+data/processed/test_degraded/phone/xtts_spk_10678_033_phone.wav,1,spk_10678,xtts_v2,phone,test,0.095,1.5283718823866366e-07,2.0181032596156e-05
+data/processed/test_degraded/phone/xtts_spk_11048_034_phone.wav,1,spk_11048,xtts_v2,phone,test,0.09,6.494438275694847e-05,3.709412339958362e-05
+data/processed/test_degraded/phone/xtts_spk_12341_035_phone.wav,1,spk_12341,xtts_v2,phone,test,0.04,3.941991235478781e-05,3.540072066243738e-05
+data/processed/test_degraded/phone/xtts_spk_10206_036_phone.wav,1,spk_10206,xtts_v2,phone,test,0.045,8.508491737302393e-05,1.637108471186366e-05
+data/processed/test_degraded/phone/xtts_spk_10678_037_phone.wav,1,spk_10678,xtts_v2,phone,test,0.075,9.02692818272044e-08,1.3019749530940317e-05
+data/processed/test_degraded/phone/xtts_spk_11048_038_phone.wav,1,spk_11048,xtts_v2,phone,test,0.06,4.5974917156854644e-05,6.015391045366414e-05
+data/processed/test_degraded/phone/xtts_spk_12341_039_phone.wav,1,spk_12341,xtts_v2,phone,test,0.035,3.3398322557331994e-05,4.5635908463736996e-05
+data/processed/test_degraded/phone/xtts_spk_10206_040_phone.wav,1,spk_10206,xtts_v2,phone,test,0.065,6.183724053698825e-06,8.184871148841921e-06
+data/processed/test_degraded/phone/xtts_spk_10678_041_phone.wav,1,spk_10678,xtts_v2,phone,test,0.115,7.269446768987109e-07,1.4211298548616469e-05
+data/processed/test_degraded/phone/xtts_spk_11048_042_phone.wav,1,spk_11048,xtts_v2,phone,test,0.085,2.618405233079102e-06,4.188672755844891e-05
+data/processed/test_degraded/phone/xtts_spk_12341_043_phone.wav,1,spk_12341,xtts_v2,phone,test,0.09,6.374585791490972e-05,8.84041000972502e-05
+data/processed/test_degraded/phone/xtts_spk_10206_044_phone.wav,1,spk_10206,xtts_v2,phone,test,0.15,1.1241180430943132e-07,2.1336138161132112e-05
+data/processed/test_degraded/phone/xtts_spk_10678_045_phone.wav,1,spk_10678,xtts_v2,phone,test,0.095,2.898353841374046e-06,1.6358724678866565e-05
+data/processed/test_degraded/phone/xtts_spk_11048_046_phone.wav,1,spk_11048,xtts_v2,phone,test,0.055,1.7621638107812032e-05,3.645016113296151e-05
+data/processed/test_degraded/phone/xtts_spk_12341_047_phone.wav,1,spk_12341,xtts_v2,phone,test,0.03,0.00010153761104447767,5.998897904646583e-05
+data/processed/test_degraded/phone/xtts_spk_10206_048_phone.wav,1,spk_10206,xtts_v2,phone,test,0.09,1.6963309462880716e-05,7.5693336839322e-05
+data/processed/test_degraded/noise/real_spk10206_0160_noise.wav,0,spk_10206,none,noise,test,0.025,1.0,5.345635145204142e-05
+data/processed/test_degraded/noise/real_spk10206_0161_noise.wav,0,spk_10206,none,noise,test,0.14,1.0,0.00025328382616862655
+data/processed/test_degraded/noise/real_spk10206_0162_noise.wav,0,spk_10206,none,noise,test,0.095,1.0,0.0002637176075950265
+data/processed/test_degraded/noise/real_spk10206_0163_noise.wav,0,spk_10206,none,noise,test,0.08,1.0,7.396541332127526e-05
+data/processed/test_degraded/noise/real_spk10206_0164_noise.wav,0,spk_10206,none,noise,test,0.155,1.0,5.308641630108468e-05
+data/processed/test_degraded/noise/real_spk10206_0165_noise.wav,0,spk_10206,none,noise,test,0.08,1.0,0.0002177270216634497
+data/processed/test_degraded/noise/real_spk10206_0166_noise.wav,0,spk_10206,none,noise,test,0.15,0.9999998807907104,6.219124770723283e-05
+data/processed/test_degraded/noise/real_spk10206_0167_noise.wav,0,spk_10206,none,noise,test,0.2,1.0,8.720270852791145e-05
+data/processed/test_degraded/noise/real_spk10206_0168_noise.wav,0,spk_10206,none,noise,test,0.145,1.0,6.65634943288751e-05
+data/processed/test_degraded/noise/real_spk10206_0169_noise.wav,0,spk_10206,none,noise,test,0.06,1.0,6.195034075062722e-05
+data/processed/test_degraded/noise/real_spk10206_0170_noise.wav,0,spk_10206,none,noise,test,0.025,1.0,6.502011092379689e-05
+data/processed/test_degraded/noise/real_spk10206_0171_noise.wav,0,spk_10206,none,noise,test,0.23,1.0,6.741496326867491e-05
+data/processed/test_degraded/noise/real_spk10206_0172_noise.wav,0,spk_10206,none,noise,test,0.055,1.0,5.7270277466159314e-05
+data/processed/test_degraded/noise/real_spk10206_0173_noise.wav,0,spk_10206,none,noise,test,0.17,1.0,0.0002821109665092081
+data/processed/test_degraded/noise/real_spk10206_0174_noise.wav,0,spk_10206,none,noise,test,0.095,0.9999998807907104,0.0001723590976325795
+data/processed/test_degraded/noise/real_spk10206_0175_noise.wav,0,spk_10206,none,noise,test,0.19,1.0,0.00011897207150468603
+data/processed/test_degraded/noise/real_spk10206_0176_noise.wav,0,spk_10206,none,noise,test,0.045,0.9999998807907104,8.483093552058563e-05
+data/processed/test_degraded/noise/real_spk10206_0177_noise.wav,0,spk_10206,none,noise,test,0.04,1.0,0.000147013837704435
+data/processed/test_degraded/noise/real_spk10206_0178_noise.wav,0,spk_10206,none,noise,test,0.04,1.0,0.0002871293108910322
+data/processed/test_degraded/noise/real_spk10206_0179_noise.wav,0,spk_10206,none,noise,test,0.355,1.0,7.213275966932997e-05
+data/processed/test_degraded/noise/real_spk10206_0180_noise.wav,0,spk_10206,none,noise,test,0.29,1.0,0.0002651238755788654
+data/processed/test_degraded/noise/real_spk10206_0181_noise.wav,0,spk_10206,none,noise,test,0.04,1.0,0.0001255937822861597
+data/processed/test_degraded/noise/real_spk10206_0182_noise.wav,0,spk_10206,none,noise,test,0.3,1.0,9.564693755237386e-05
+data/processed/test_degraded/noise/real_spk10206_0183_noise.wav,0,spk_10206,none,noise,test,0.18,1.0,0.0005476177902892232
+data/processed/test_degraded/noise/real_spk10206_0184_noise.wav,0,spk_10206,none,noise,test,0.095,1.0,8.118752157315612e-05
+data/processed/test_degraded/noise/real_spk10206_0185_noise.wav,0,spk_10206,none,noise,test,0.04,1.0,6.390654743881896e-05
+data/processed/test_degraded/noise/real_spk10206_0186_noise.wav,0,spk_10206,none,noise,test,0.01,1.0,9.602106729289517e-05
+data/processed/test_degraded/noise/real_spk10206_0187_noise.wav,0,spk_10206,none,noise,test,0.05,1.0,0.00010206834122072905
+data/processed/test_degraded/noise/real_spk10206_0188_noise.wav,0,spk_10206,none,noise,test,0.175,1.0,0.00011622593592619523
+data/processed/test_degraded/noise/real_spk10206_0189_noise.wav,0,spk_10206,none,noise,test,0.03,1.0,5.072229396319017e-05
+data/processed/test_degraded/noise/real_spk10206_0190_noise.wav,0,spk_10206,none,noise,test,0.015,1.0,8.516114030499011e-05
+data/processed/test_degraded/noise/real_spk10206_0191_noise.wav,0,spk_10206,none,noise,test,0.025,1.0,6.831346399849281e-05
+data/processed/test_degraded/noise/real_spk10206_0192_noise.wav,0,spk_10206,none,noise,test,0.22,1.0,5.717674139305018e-05
+data/processed/test_degraded/noise/real_spk10206_0193_noise.wav,0,spk_10206,none,noise,test,0.215,1.0,0.00025359023129567504
+data/processed/test_degraded/noise/real_spk10206_0194_noise.wav,0,spk_10206,none,noise,test,0.16,1.0,8.697307930560783e-05
+data/processed/test_degraded/noise/real_spk10206_0195_noise.wav,0,spk_10206,none,noise,test,0.255,1.0,0.00010821474279509857
+data/processed/test_degraded/noise/real_spk10206_0196_noise.wav,0,spk_10206,none,noise,test,0.035,1.0,0.0001344173215329647
+data/processed/test_degraded/noise/real_spk10206_0197_noise.wav,0,spk_10206,none,noise,test,0.075,1.0,9.123097697738558e-05
+data/processed/test_degraded/noise/real_spk10206_0198_noise.wav,0,spk_10206,none,noise,test,0.21,1.0,4.9453385145170614e-05
+data/processed/test_degraded/noise/real_spk10206_0199_noise.wav,0,spk_10206,none,noise,test,0.02,1.0,9.906455670716241e-05
+data/processed/test_degraded/noise/real_spk10678_0479_noise.wav,0,spk_10678,none,noise,test,0.025,1.0,4.106359483557753e-05
+data/processed/test_degraded/noise/real_spk11048_0482_noise.wav,0,spk_11048,none,noise,test,0.075,1.0,3.105343057541177e-05
+data/processed/test_degraded/noise/real_spk11048_0483_noise.wav,0,spk_11048,none,noise,test,0.18,1.0,5.6269469496328384e-05
+data/processed/test_degraded/noise/real_spk11048_0484_noise.wav,0,spk_11048,none,noise,test,0.19,1.0,3.286258288426325e-05
+data/processed/test_degraded/noise/real_spk11048_0485_noise.wav,0,spk_11048,none,noise,test,0.13,1.0,3.5262437450001016e-05
+data/processed/test_degraded/noise/real_spk11048_0486_noise.wav,0,spk_11048,none,noise,test,0.11,1.0,3.644752359832637e-05
+data/processed/test_degraded/noise/real_spk11048_0487_noise.wav,0,spk_11048,none,noise,test,0.245,1.0,5.226168650551699e-05
+data/processed/test_degraded/noise/real_spk11048_0488_noise.wav,0,spk_11048,none,noise,test,0.01,1.0,3.4332242648815736e-05
+data/processed/test_degraded/noise/real_spk11048_0489_noise.wav,0,spk_11048,none,noise,test,0.105,1.0,5.9975423937430605e-05
+data/processed/test_degraded/noise/real_spk11048_0490_noise.wav,0,spk_11048,none,noise,test,0.065,1.0,3.273983747931197e-05
+data/processed/test_degraded/noise/real_spk11048_0491_noise.wav,0,spk_11048,none,noise,test,0.125,1.0,5.8106226788368076e-05
+data/processed/test_degraded/noise/real_spk11048_0492_noise.wav,0,spk_11048,none,noise,test,0.045,1.0,4.35620459029451e-05
+data/processed/test_degraded/noise/real_spk11048_0493_noise.wav,0,spk_11048,none,noise,test,0.23,1.0,3.2741398172220215e-05
+data/processed/test_degraded/noise/real_spk11048_0494_noise.wav,0,spk_11048,none,noise,test,0.15,1.0,8.020364475669339e-05
+data/processed/test_degraded/noise/real_spk11048_0495_noise.wav,0,spk_11048,none,noise,test,0.15,1.0,3.9599599404027686e-05
+data/processed/test_degraded/noise/real_spk11048_0496_noise.wav,0,spk_11048,none,noise,test,0.075,1.0,7.912197179393843e-05
+data/processed/test_degraded/noise/real_spk11048_0497_noise.wav,0,spk_11048,none,noise,test,0.055,1.0,4.281151996110566e-05
+data/processed/test_degraded/noise/real_spk11048_0498_noise.wav,0,spk_11048,none,noise,test,0.025,1.0,5.573845191975124e-05
+data/processed/test_degraded/noise/real_spk11048_0499_noise.wav,0,spk_11048,none,noise,test,0.09,1.0,3.755628131330013e-05
+data/processed/test_degraded/noise/real_spk11048_0500_noise.wav,0,spk_11048,none,noise,test,0.135,0.9999998807907104,2.836136809492018e-05
+data/processed/test_degraded/noise/real_spk11048_0501_noise.wav,0,spk_11048,none,noise,test,0.075,1.0,3.27046072925441e-05
+data/processed/test_degraded/noise/real_spk11048_0502_noise.wav,0,spk_11048,none,noise,test,0.04,1.0,3.848835694952868e-05
+data/processed/test_degraded/noise/real_spk11048_0503_noise.wav,0,spk_11048,none,noise,test,0.205,1.0,2.139249409083277e-05
+data/processed/test_degraded/noise/real_spk11048_0504_noise.wav,0,spk_11048,none,noise,test,0.26,1.0,4.4022799556842074e-05
+data/processed/test_degraded/noise/real_spk11048_0505_noise.wav,0,spk_11048,none,noise,test,0.105,1.0,3.131922130705789e-05
+data/processed/test_degraded/noise/real_spk11048_0506_noise.wav,0,spk_11048,none,noise,test,0.065,1.0,4.7067464038264006e-05
+data/processed/test_degraded/noise/real_spk11048_0507_noise.wav,0,spk_11048,none,noise,test,0.275,1.0,5.907764352741651e-05
+data/processed/test_degraded/noise/real_spk11048_0508_noise.wav,0,spk_11048,none,noise,test,0.045,1.0,3.125665170955472e-05
+data/processed/test_degraded/noise/real_spk11048_0509_noise.wav,0,spk_11048,none,noise,test,0.13,1.0,5.924644210608676e-05
+data/processed/test_degraded/noise/real_spk11048_0510_noise.wav,0,spk_11048,none,noise,test,0.17,0.9999998807907104,4.4627122406382114e-05
+data/processed/test_degraded/noise/real_spk11048_0511_noise.wav,0,spk_11048,none,noise,test,0.285,1.0,4.495044777286239e-05
+data/processed/test_degraded/noise/real_spk11048_0512_noise.wav,0,spk_11048,none,noise,test,0.04,1.0,2.7025042072637007e-05
+data/processed/test_degraded/noise/real_spk11048_0513_noise.wav,0,spk_11048,none,noise,test,0.135,1.0,4.011071359855123e-05
+data/processed/test_degraded/noise/real_spk11048_0514_noise.wav,0,spk_11048,none,noise,test,0.03,1.0,4.0243052353616804e-05
+data/processed/test_degraded/noise/real_spk11048_0515_noise.wav,0,spk_11048,none,noise,test,0.235,1.0,2.041408879449591e-05
+data/processed/test_degraded/noise/real_spk11048_0516_noise.wav,0,spk_11048,none,noise,test,0.05,1.0,8.323013025801629e-05
+data/processed/test_degraded/noise/real_spk11048_0517_noise.wav,0,spk_11048,none,noise,test,0.19,1.0,3.538107921485789e-05
+data/processed/test_degraded/noise/real_spk11048_0518_noise.wav,0,spk_11048,none,noise,test,0.135,0.999997615814209,3.192519216099754e-05
+data/processed/test_degraded/noise/real_spk11048_0519_noise.wav,0,spk_11048,none,noise,test,0.04,1.0,5.1533144869608805e-05
+data/processed/test_degraded/noise/real_spk11048_0520_noise.wav,0,spk_11048,none,noise,test,0.11,1.0,6.320237298496068e-05
+data/processed/test_degraded/noise/real_spk11048_0521_noise.wav,0,spk_11048,none,noise,test,0.135,1.0,4.1243107261834666e-05
+data/processed/test_degraded/noise/real_spk12341_0956_noise.wav,0,spk_12341,none,noise,test,0.025,0.9999998807907104,0.00019623784464783967
+data/processed/test_degraded/noise/real_spk12341_0957_noise.wav,0,spk_12341,none,noise,test,0.025,0.9999991655349731,0.00015485681069549173
+data/processed/test_degraded/noise/real_spk12341_0958_noise.wav,0,spk_12341,none,noise,test,0.335,0.9999997615814209,0.0002706718514673412
+data/processed/test_degraded/noise/real_spk12341_0959_noise.wav,0,spk_12341,none,noise,test,0.03,0.9999998807907104,0.00011186238407390192
+data/processed/test_degraded/noise/real_spk12341_0960_noise.wav,0,spk_12341,none,noise,test,0.02,1.0,0.00020895680063404143
+data/processed/test_degraded/noise/real_spk12341_0961_noise.wav,0,spk_12341,none,noise,test,0.07,1.0,0.000318642909405753
+data/processed/test_degraded/noise/real_spk12341_0962_noise.wav,0,spk_12341,none,noise,test,0.035,1.0,9.629441774450243e-05
+data/processed/test_degraded/noise/real_spk12341_0963_noise.wav,0,spk_12341,none,noise,test,0.02,0.9999998807907104,0.00026502125547267497
+data/processed/test_degraded/noise/real_spk12341_0964_noise.wav,0,spk_12341,none,noise,test,0.02,1.0,0.00010824136552400887
+data/processed/test_degraded/noise/real_spk12341_0965_noise.wav,0,spk_12341,none,noise,test,0.07,1.0,0.0001189817048725672
+data/processed/test_degraded/noise/real_spk12341_0966_noise.wav,0,spk_12341,none,noise,test,0.02,0.9999998807907104,0.00011525581794558093
+data/processed/test_degraded/noise/real_spk12341_0967_noise.wav,0,spk_12341,none,noise,test,0.035,1.0,0.00020564983424264938
+data/processed/test_degraded/noise/real_spk12341_0968_noise.wav,0,spk_12341,none,noise,test,0.02,0.999997615814209,0.00013063120422884822
+data/processed/test_degraded/noise/real_spk12341_0969_noise.wav,0,spk_12341,none,noise,test,0.04,0.9999996423721313,0.00034773562219925225
+data/processed/test_degraded/noise/real_spk12341_0970_noise.wav,0,spk_12341,none,noise,test,0.12,0.9999998807907104,0.00014558924885932356
+data/processed/test_degraded/noise/real_spk12341_0971_noise.wav,0,spk_12341,none,noise,test,0.07,0.9999998807907104,0.0001548339205328375
+data/processed/test_degraded/noise/real_spk12341_0972_noise.wav,0,spk_12341,none,noise,test,0.01,0.9999990463256836,0.00026573220384307206
+data/processed/test_degraded/noise/real_spk12341_0973_noise.wav,0,spk_12341,none,noise,test,0.025,0.9999998807907104,6.748025043634698e-05
+data/processed/test_degraded/noise/real_spk12341_0974_noise.wav,0,spk_12341,none,noise,test,0.025,0.9999996423721313,0.0001533341419417411
+data/processed/test_degraded/noise/real_spk12341_0975_noise.wav,0,spk_12341,none,noise,test,0.02,0.9999998807907104,9.762775880517438e-05
+data/processed/test_degraded/noise/real_spk12341_0976_noise.wav,0,spk_12341,none,noise,test,0.015,0.9999997615814209,0.0001647270837565884
+data/processed/test_degraded/noise/real_spk12341_0977_noise.wav,0,spk_12341,none,noise,test,0.025,1.0,0.00035408494295552373
+data/processed/test_degraded/noise/real_spk12341_0978_noise.wav,0,spk_12341,none,noise,test,0.02,0.9999998807907104,0.0001076256885426119
+data/processed/test_degraded/noise/real_spk12341_0979_noise.wav,0,spk_12341,none,noise,test,0.02,0.9999997615814209,0.0001618057140149176
+data/processed/test_degraded/noise/real_spk12341_0980_noise.wav,0,spk_12341,none,noise,test,0.03,1.0,0.0002792774757836014
+data/processed/test_degraded/noise/real_spk12341_0981_noise.wav,0,spk_12341,none,noise,test,0.03,0.9999998807907104,0.0001818701421143487
+data/processed/test_degraded/noise/real_spk12341_0982_noise.wav,0,spk_12341,none,noise,test,0.015,1.0,9.443244925932959e-05
+data/processed/test_degraded/noise/real_spk12341_0983_noise.wav,0,spk_12341,none,noise,test,0.035,1.0,0.00011100191477453336
+data/processed/test_degraded/noise/real_spk12341_0984_noise.wav,0,spk_12341,none,noise,test,0.03,0.9999998807907104,0.0004925510147586465
+data/processed/test_degraded/noise/real_spk12341_0985_noise.wav,0,spk_12341,none,noise,test,0.045,0.9999984502792358,0.00019210585742257535
+data/processed/test_degraded/noise/real_spk12341_0986_noise.wav,0,spk_12341,none,noise,test,0.02,0.9999997615814209,0.00015496612468268722
+data/processed/test_degraded/noise/real_spk12341_0987_noise.wav,0,spk_12341,none,noise,test,0.045,0.9999991655349731,8.93681644811295e-05
+data/processed/test_degraded/noise/real_spk12341_0988_noise.wav,0,spk_12341,none,noise,test,0.02,0.9999998807907104,0.00013322067388799042
+data/processed/test_degraded/noise/real_spk12341_0989_noise.wav,0,spk_12341,none,noise,test,0.02,0.9999998807907104,0.00015908534987829626
+data/processed/test_degraded/noise/real_spk12341_0990_noise.wav,0,spk_12341,none,noise,test,0.015,1.0,9.55816576606594e-05
+data/processed/test_degraded/noise/real_spk12341_0991_noise.wav,0,spk_12341,none,noise,test,0.015,0.9999998807907104,0.0001432040153304115
+data/processed/test_degraded/noise/real_spk12341_0992_noise.wav,0,spk_12341,none,noise,test,0.05,0.9999998807907104,0.0002803606039378792
+data/processed/test_degraded/noise/real_spk12341_0993_noise.wav,0,spk_12341,none,noise,test,0.03,0.9999998807907104,0.000222719187149778
+data/processed/test_degraded/noise/real_spk12341_0994_noise.wav,0,spk_12341,none,noise,test,0.025,0.9999996423721313,0.00014904086128808558
+data/processed/test_degraded/noise/real_spk12341_0995_noise.wav,0,spk_12341,none,noise,test,0.01,0.9999998807907104,0.00011559857375686988
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0479_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.48,1.0,0.002224080730229616
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0480_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.145,1.0,0.00019209082529414445
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0481_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.47,1.0,0.00019767200865317136
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0482_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.235,1.0,0.007338611874729395
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0483_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.485,1.0,0.0004313252866268158
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0484_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.095,1.0,5.899319512536749e-05
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0485_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.87,1.0,0.00035777909215539694
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0486_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.44,1.0,0.0031454020645469427
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0487_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.32,1.0,0.00029592521605081856
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0488_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.065,1.0,7.802773325238377e-05
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0489_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.31,1.0,0.0004559741646517068
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0490_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.405,1.0,0.0049582491628825665
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0491_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.555,1.0,9.323799895355478e-05
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0492_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.035,1.0,0.00010389185626991093
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0493_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.52,1.0,0.0028218505904078484
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0494_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.22,1.0,0.0041727363131940365
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0495_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.515,1.0,0.0006912423996254802
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0496_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.09,1.0,4.42461168859154e-05
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0497_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.52,1.0,0.0023768071550875902
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0498_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.4,1.0,0.0006731292814947665
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0499_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.485,1.0,0.001382616232149303
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0500_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.135,1.0,0.00023265644267667085
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0501_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.58,1.0,0.00025318629923276603
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0502_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.25,1.0,0.003966286312788725
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0503_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.525,1.0,0.00027162424521520734
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0504_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.095,1.0,6.454202230088413e-05
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0505_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.865,1.0,0.0005342906224541366
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0506_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.475,1.0,0.006644470617175102
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0507_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.42,1.0,0.0002658072335179895
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0508_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.065,1.0,6.708470027660951e-05
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0509_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.335,1.0,0.0004408167442306876
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0510_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.41,1.0,0.002116865711286664
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0511_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.545,1.0,6.57827258692123e-05
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0512_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.05,1.0,0.00010117208148585632
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0513_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.425,1.0,0.001913604442961514
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0514_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.225,1.0,0.006108866073191166
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0515_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.515,1.0,0.000635388249065727
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0516_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.085,1.0,3.72431350115221e-05
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0517_noise.wav,1,spk_10206,edge_tts_ar,noise,test,0.385,1.0,0.00259851454757154
+data/processed/test_degraded/noise/fake_xtts_spk_10206_0518_noise.wav,1,spk_10206,edge_tts_us,noise,test,0.3,1.0,0.0007105274708010256
+data/processed/test_degraded/noise/fake_xtts_spk_10678_0519_noise.wav,1,spk_10678,edge_tts_us,noise,test,0.5,1.0,0.0010869679972529411
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0520_noise.wav,1,spk_11048,edge_tts_ar,noise,test,0.155,1.0,0.00018280759104527533
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0521_noise.wav,1,spk_11048,edge_tts_ar,noise,test,0.58,1.0,0.0002891936746891588
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0522_noise.wav,1,spk_11048,edge_tts_us,noise,test,0.395,1.0,0.004462078213691711
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0523_noise.wav,1,spk_11048,edge_tts_us,noise,test,0.485,1.0,0.00031151677831076086
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0524_noise.wav,1,spk_11048,edge_tts_ar,noise,test,0.115,1.0,6.929819210199639e-05
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0525_noise.wav,1,spk_11048,edge_tts_ar,noise,test,0.735,1.0,0.00047306454507634044
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0526_noise.wav,1,spk_11048,edge_tts_us,noise,test,0.43,1.0,0.004704577382653952
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0527_noise.wav,1,spk_11048,edge_tts_us,noise,test,0.42,1.0,0.00021307254792191088
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0528_noise.wav,1,spk_11048,edge_tts_ar,noise,test,0.065,1.0,6.23755477136001e-05
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0529_noise.wav,1,spk_11048,edge_tts_ar,noise,test,0.5,1.0,0.000452128384495154
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0530_noise.wav,1,spk_11048,edge_tts_us,noise,test,0.435,1.0,0.0037051753606647253
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0531_noise.wav,1,spk_11048,edge_tts_us,noise,test,0.465,1.0,6.343804852804169e-05
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0532_noise.wav,1,spk_11048,edge_tts_ar,noise,test,0.035,1.0,9.727463475428522e-05
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0533_noise.wav,1,spk_11048,edge_tts_ar,noise,test,0.43,1.0,0.00248534488491714
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0534_noise.wav,1,spk_11048,edge_tts_us,noise,test,0.25,1.0,0.002785175573080778
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0535_noise.wav,1,spk_11048,edge_tts_us,noise,test,0.51,1.0,0.0007048545521683991
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0536_noise.wav,1,spk_11048,edge_tts_ar,noise,test,0.085,1.0,4.622793130693026e-05
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0537_noise.wav,1,spk_11048,edge_tts_ar,noise,test,0.455,1.0,0.0015046026092022657
+data/processed/test_degraded/noise/fake_xtts_spk_11048_0538_noise.wav,1,spk_11048,edge_tts_us,noise,test,0.22,1.0,0.0006147369858808815
+data/processed/test_degraded/noise/real_team_audio _00_noise.wav,0,team_audio ,none,noise,test,0.26,1.0,0.0002744664379861206
+data/processed/test_degraded/noise/real_team_audio _01_noise.wav,0,team_audio ,none,noise,test,0.08,1.0,8.709334360901266e-05
+data/processed/test_degraded/noise/real_team_audio _02_noise.wav,0,team_audio ,none,noise,test,0.14,1.0,8.437736687483266e-05
+data/processed/test_degraded/noise/real_team_audio _03_noise.wav,0,team_audio ,none,noise,test,0.26,0.9999998807907104,0.00016895760199986398
+data/processed/test_degraded/noise/real_team_audio _04_noise.wav,0,team_audio ,none,noise,test,0.15,0.9999998807907104,7.46506339055486e-05
+data/processed/test_degraded/noise/real_team_audio _05_noise.wav,0,team_audio ,none,noise,test,0.56,1.0,9.511703683529049e-05
+data/processed/test_degraded/noise/real_team_audio _06_noise.wav,0,team_audio ,none,noise,test,0.315,1.0,0.000270871416432783
+data/processed/test_degraded/noise/real_team_audio _07_noise.wav,0,team_audio ,none,noise,test,0.215,0.9999998807907104,6.155449227662757e-05
+data/processed/test_degraded/noise/real_team_audio _08_noise.wav,0,team_audio ,none,noise,test,0.55,1.0,0.00011594045645324513
+data/processed/test_degraded/noise/real_team_audio _09_noise.wav,0,team_audio ,none,noise,test,0.29,1.0,0.00014915999781806022
+data/processed/test_degraded/noise/real_team_audio _10_noise.wav,0,team_audio ,none,noise,test,0.205,1.0,5.299264012137428e-05
+data/processed/test_degraded/noise/real_team_audio _11_noise.wav,0,team_audio ,none,noise,test,0.535,0.9999998807907104,0.00016564756515435874
+data/processed/test_degraded/noise/fake_xtts_team_audio _00_noise.wav,1,edge_voz_nueva,edge_tts_us,noise,test,0.5,1.0,0.0014059399254620075
+data/processed/test_degraded/noise/fake_xtts_team_audio _01_noise.wav,1,edge_voz_nueva,edge_tts_ar,noise,test,0.14,1.0,0.0002374921168666333
+data/processed/test_degraded/noise/fake_xtts_team_audio _02_noise.wav,1,edge_voz_nueva,edge_tts_ar,noise,test,0.615,1.0,0.00036361816455610096
+data/processed/test_degraded/noise/fake_xtts_team_audio _03_noise.wav,1,edge_voz_nueva,edge_tts_us,noise,test,0.305,1.0,0.004967637360095978
+data/processed/test_degraded/noise/fake_xtts_team_audio _04_noise.wav,1,edge_voz_nueva,edge_tts_us,noise,test,0.475,1.0,0.0003896127745974809
+data/processed/test_degraded/noise/fake_xtts_team_audio _05_noise.wav,1,edge_voz_nueva,edge_tts_ar,noise,test,0.095,1.0,7.176432700362056e-05
+data/processed/test_degraded/noise/fake_xtts_team_audio _06_noise.wav,1,edge_voz_nueva,edge_tts_ar,noise,test,0.75,1.0,0.00045499595580622554
+data/processed/test_degraded/noise/fake_xtts_team_audio _07_noise.wav,1,edge_voz_nueva,edge_tts_us,noise,test,0.42,1.0,0.0036037482786923647
+data/processed/test_degraded/noise/fake_xtts_team_audio _08_noise.wav,1,edge_voz_nueva,edge_tts_us,noise,test,0.24,1.0,0.00025266612647101283
+data/processed/test_degraded/noise/fake_xtts_team_audio _09_noise.wav,1,edge_voz_nueva,edge_tts_ar,noise,test,0.065,1.0,6.340562686091289e-05
+data/processed/test_degraded/noise/fake_xtts_team_audio _10_noise.wav,1,edge_voz_nueva,edge_tts_ar,noise,test,0.355,1.0,0.0005912032793276012
+data/processed/test_degraded/noise/fake_xtts_team_audio _11_noise.wav,1,edge_voz_nueva,edge_tts_us,noise,test,0.41,1.0,0.0031093319412320852
+data/processed/test_degraded/noise/xtts_team_00_noise.wav,1,team_audio ,xtts_v2,noise,test,0.175,1.0,0.00015720989904366434
+data/processed/test_degraded/noise/xtts_team_01_noise.wav,1,team_audio ,xtts_v2,noise,test,0.345,1.0,7.111644663382322e-05
+data/processed/test_degraded/noise/xtts_team_02_noise.wav,1,team_audio ,xtts_v2,noise,test,0.05,1.0,0.00013125926489010453
+data/processed/test_degraded/noise/xtts_team_03_noise.wav,1,team_audio ,xtts_v2,noise,test,0.055,1.0,0.00010729849600465968
+data/processed/test_degraded/noise/xtts_team_04_noise.wav,1,team_audio ,xtts_v2,noise,test,0.04,1.0,0.00010011697304435074
+data/processed/test_degraded/noise/xtts_team_05_noise.wav,1,team_audio ,xtts_v2,noise,test,0.15,1.0,9.138264431385323e-05
+data/processed/test_degraded/noise/xtts_team_06_noise.wav,1,team_audio ,xtts_v2,noise,test,0.07,1.0,0.00011634502152446657
+data/processed/test_degraded/noise/xtts_team_07_noise.wav,1,team_audio ,xtts_v2,noise,test,0.035,1.0,5.9925576351815835e-05
+data/processed/test_degraded/noise/xtts_team_08_noise.wav,1,team_audio ,xtts_v2,noise,test,0.185,0.9999998807907104,7.881728379288688e-05
+data/processed/test_degraded/noise/xtts_team_09_noise.wav,1,team_audio ,xtts_v2,noise,test,0.04,0.9999998807907104,6.20499049546197e-05
+data/processed/test_degraded/noise/xtts_team_10_noise.wav,1,team_audio ,xtts_v2,noise,test,0.04,1.0,8.390854054596275e-05
+data/processed/test_degraded/noise/xtts_team_11_noise.wav,1,team_audio ,xtts_v2,noise,test,0.145,0.9999991655349731,7.479999476345256e-05
+data/processed/test_degraded/noise/xtts_spk_10206_000_noise.wav,1,spk_10206,xtts_v2,noise,test,0.05,1.0,6.32554292678833e-05
+data/processed/test_degraded/noise/xtts_spk_10678_001_noise.wav,1,spk_10678,xtts_v2,noise,test,0.035,1.0,2.9297814762685448e-05
+data/processed/test_degraded/noise/xtts_spk_11048_002_noise.wav,1,spk_11048,xtts_v2,noise,test,0.03,1.0,4.479207927943207e-05
+data/processed/test_degraded/noise/xtts_spk_12341_003_noise.wav,1,spk_12341,xtts_v2,noise,test,0.025,0.9999997615814209,0.00015003426233306527
+data/processed/test_degraded/noise/xtts_spk_10206_004_noise.wav,1,spk_10206,xtts_v2,noise,test,0.03,1.0,6.365784065565094e-05
+data/processed/test_degraded/noise/xtts_spk_10678_005_noise.wav,1,spk_10678,xtts_v2,noise,test,0.01,1.0,4.0337417885893956e-05
+data/processed/test_degraded/noise/xtts_spk_11048_006_noise.wav,1,spk_11048,xtts_v2,noise,test,0.04,1.0,3.455250771366991e-05
+data/processed/test_degraded/noise/xtts_spk_12341_007_noise.wav,1,spk_12341,xtts_v2,noise,test,0.015,0.9999998807907104,0.00011622228339547291
+data/processed/test_degraded/noise/xtts_spk_10206_008_noise.wav,1,spk_10206,xtts_v2,noise,test,0.09,1.0,0.00013559937360696495
+data/processed/test_degraded/noise/xtts_spk_10678_009_noise.wav,1,spk_10678,xtts_v2,noise,test,0.015,1.0,2.5809573344304226e-05
+data/processed/test_degraded/noise/xtts_spk_11048_010_noise.wav,1,spk_11048,xtts_v2,noise,test,0.09,1.0,4.0148985135601833e-05
+data/processed/test_degraded/noise/xtts_spk_12341_011_noise.wav,1,spk_12341,xtts_v2,noise,test,0.015,0.9999998807907104,0.0001588540180819109
+data/processed/test_degraded/noise/xtts_spk_10206_012_noise.wav,1,spk_10206,xtts_v2,noise,test,0.045,1.0,0.00015218967746477574
+data/processed/test_degraded/noise/xtts_spk_10678_013_noise.wav,1,spk_10678,xtts_v2,noise,test,0.03,1.0,4.543030809145421e-05
+data/processed/test_degraded/noise/xtts_spk_11048_014_noise.wav,1,spk_11048,xtts_v2,noise,test,0.055,1.0,3.062969699385576e-05
+data/processed/test_degraded/noise/xtts_spk_12341_015_noise.wav,1,spk_12341,xtts_v2,noise,test,0.02,1.0,0.00015642114158254117
+data/processed/test_degraded/noise/xtts_spk_10206_016_noise.wav,1,spk_10206,xtts_v2,noise,test,0.045,1.0,0.0001863270008470863
+data/processed/test_degraded/noise/xtts_spk_10678_017_noise.wav,1,spk_10678,xtts_v2,noise,test,0.005,0.9999998807907104,2.5152874513878487e-05
+data/processed/test_degraded/noise/xtts_spk_11048_018_noise.wav,1,spk_11048,xtts_v2,noise,test,0.035,1.0,5.702514681615867e-05
+data/processed/test_degraded/noise/xtts_spk_12341_019_noise.wav,1,spk_12341,xtts_v2,noise,test,0.015,0.9999998807907104,0.00031814328394830227
+data/processed/test_degraded/noise/xtts_spk_10206_020_noise.wav,1,spk_10206,xtts_v2,noise,test,0.055,1.0,8.681564213475212e-05
+data/processed/test_degraded/noise/xtts_spk_10678_021_noise.wav,1,spk_10678,xtts_v2,noise,test,0.04,1.0,2.459514325892087e-05
+data/processed/test_degraded/noise/xtts_spk_11048_022_noise.wav,1,spk_11048,xtts_v2,noise,test,0.025,1.0,3.432441735640168e-05
+data/processed/test_degraded/noise/xtts_spk_12341_023_noise.wav,1,spk_12341,xtts_v2,noise,test,0.025,0.9999996423721313,0.00015662575606256723
+data/processed/test_degraded/noise/xtts_spk_10206_024_noise.wav,1,spk_10206,xtts_v2,noise,test,0.065,1.0,7.613136403961107e-05
+data/processed/test_degraded/noise/xtts_spk_10678_025_noise.wav,1,spk_10678,xtts_v2,noise,test,0.015,1.0,2.751836655079387e-05
+data/processed/test_degraded/noise/xtts_spk_11048_026_noise.wav,1,spk_11048,xtts_v2,noise,test,0.015,1.0,6.213191227288917e-05
+data/processed/test_degraded/noise/xtts_spk_12341_027_noise.wav,1,spk_12341,xtts_v2,noise,test,0.02,1.0,0.00013111354201100767
+data/processed/test_degraded/noise/xtts_spk_10206_028_noise.wav,1,spk_10206,xtts_v2,noise,test,0.1,1.0,6.355115328915417e-05
+data/processed/test_degraded/noise/xtts_spk_10678_029_noise.wav,1,spk_10678,xtts_v2,noise,test,0.015,1.0,1.929487189045176e-05
+data/processed/test_degraded/noise/xtts_spk_11048_030_noise.wav,1,spk_11048,xtts_v2,noise,test,0.09,1.0,7.290124631254002e-05
+data/processed/test_degraded/noise/xtts_spk_12341_031_noise.wav,1,spk_12341,xtts_v2,noise,test,0.015,0.9999998807907104,0.0002717905445024371
+data/processed/test_degraded/noise/xtts_spk_10206_032_noise.wav,1,spk_10206,xtts_v2,noise,test,0.045,1.0,0.00018875965906772763
+data/processed/test_degraded/noise/xtts_spk_10678_033_noise.wav,1,spk_10678,xtts_v2,noise,test,0.035,0.9999998807907104,2.984204729727935e-05
+data/processed/test_degraded/noise/xtts_spk_11048_034_noise.wav,1,spk_11048,xtts_v2,noise,test,0.06,1.0,3.9631257095607e-05
+data/processed/test_degraded/noise/xtts_spk_12341_035_noise.wav,1,spk_12341,xtts_v2,noise,test,0.015,1.0,0.00018841818382497877
+data/processed/test_degraded/noise/xtts_spk_10206_036_noise.wav,1,spk_10206,xtts_v2,noise,test,0.055,1.0,0.00012611148122232407
+data/processed/test_degraded/noise/xtts_spk_10678_037_noise.wav,1,spk_10678,xtts_v2,noise,test,0.025,1.0,1.8680049834074453e-05
+data/processed/test_degraded/noise/xtts_spk_11048_038_noise.wav,1,spk_11048,xtts_v2,noise,test,0.06,1.0,9.915217378875241e-05
+data/processed/test_degraded/noise/xtts_spk_12341_039_noise.wav,1,spk_12341,xtts_v2,noise,test,0.02,0.9999998807907104,0.000285848043859005
+data/processed/test_degraded/noise/xtts_spk_10206_040_noise.wav,1,spk_10206,xtts_v2,noise,test,0.05,1.0,8.002104732440785e-05
+data/processed/test_degraded/noise/xtts_spk_10678_041_noise.wav,1,spk_10678,xtts_v2,noise,test,0.04,1.0,3.147854658891447e-05
+data/processed/test_degraded/noise/xtts_spk_11048_042_noise.wav,1,spk_11048,xtts_v2,noise,test,0.04,1.0,5.1277696911711246e-05
+data/processed/test_degraded/noise/xtts_spk_12341_043_noise.wav,1,spk_12341,xtts_v2,noise,test,0.02,0.9999998807907104,0.0001363603660138324
+data/processed/test_degraded/noise/xtts_spk_10206_044_noise.wav,1,spk_10206,xtts_v2,noise,test,0.09,1.0,3.9653903513681144e-05
+data/processed/test_degraded/noise/xtts_spk_10678_045_noise.wav,1,spk_10678,xtts_v2,noise,test,0.005,1.0,3.6572168028214946e-05
+data/processed/test_degraded/noise/xtts_spk_11048_046_noise.wav,1,spk_11048,xtts_v2,noise,test,0.03,1.0,3.960088361054659e-05
+data/processed/test_degraded/noise/xtts_spk_12341_047_noise.wav,1,spk_12341,xtts_v2,noise,test,0.015,0.9999998807907104,0.0001451641001040116
+data/processed/test_degraded/noise/xtts_spk_10206_048_noise.wav,1,spk_10206,xtts_v2,noise,test,0.11,1.0,0.00026311486726626754

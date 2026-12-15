@@ -1,142 +1,110 @@
 # Detector Forense de Deepfakes de Voz
 
-Proyecto de aprendizaje automático para detectar audio de voz sintético o manipulado y evaluar la robustez de los detectores frente a cambios de motor TTS y degradaciones habituales de canal. El objetivo es comparar modelos reproducibles usando un manifiesto común y datos de audio normalizados.
+Tres detectores de voz sintética en español (Random Forest sobre MFCC, CNN 2D sobre espectrogramas Log-Mel y Wav2Vec2 ajustado) evaluados con un protocolo forense. El protocolo separa la robustez al canal (WhatsApp, llamada, ruido) de la generalización a motores de síntesis no vistos. Incluye una demo web que graba tu voz, la clona con XTTS-v2 y comprueba si los modelos detectan el clon.
 
-## Datos y formato
+Proyecto de Inteligencia Artificial, diciembre de 2026.
 
-El manifiesto estándar del conjunto completo es `data/metadata.csv`. Debe incluir estas columnas, en este orden:
+| Persona | Responsabilidad | Carpetas |
+| --- | --- | --- |
+| Santi (Persona 1) | Dataset, síntesis TTS, degradaciones y entrenamiento final | `data/` |
+| Fabián Ruiz (Persona 2) | Características, baseline y CNN 2D | `features/`, `models/cnn_spectral/`, `notebooks/` |
+| Aarón (Persona 3) | Wav2Vec2, evaluación forense, demo y clonación en directo | `models/wav2vec/`, `evaluation/`, `app/` |
 
-```csv
-file_path,label,speaker_id,tts_engine,split,condition
+## Resultados principales
+
+Test con locutores que no aparecen en entrenamiento: 133 audios reales, 72 de 4 voces de edge-tts que no están en train y 61 clones de XTTS-v2 de los locutores de test (12 de ellos, de las voces del equipo).
+
+**1. Entrenados solo con edge-tts, ningún modelo detecta XTTS-v2** (`evaluation/results_solo_edge/`).
+
+| AUC, audio limpio | Baseline | CNN 2D | Wav2Vec2 |
+| --- | --- | --- | --- |
+| edge-tts, voces nuevas | 0,956 | 1,000 | 0,999 |
+| Clones de XTTS-v2 | 0,215 | 0,460 | 0,570 |
+
+**2. Reentrenados con los dos motores, la CNN 2D es el mejor detector** (`evaluation/results/`).
+
+| EER (menor es mejor) | Baseline | CNN 2D | Wav2Vec2 |
+| --- | --- | --- | --- |
+| Limpio · edge-tts | 21,3 % | **5,4 %** | 19,1 % |
+| Limpio · XTTS-v2 | 32,6 % | **5,1 %** | 19,5 % |
+| WhatsApp (Opus 16 kbps) | 31,2 % | **11,7 %** | 21,8 % |
+| Llamada (8 kHz) | 53,8 % | 28,6 % | **23,7 %** |
+| Ruido (15 dB) | 45,1 % | 40,2 % | **39,1 %** |
+
+**3. En directo** (demo, voz grabada con el micrófono de un portátil, 3 intentos): la CNN nunca marcó la voz real como falsa y detectó el clon en 2 de 3 intentos, y en los 3 tras pasarlo por WhatsApp. Con solo 5 s de voz de referencia no lo detectó.
+
+**Limitaciones:** un detector solo reconoce los motores que ha visto, el ruido deja a los tres modelos cerca del azar, Wav2Vec2 queda mal calibrado con dos motores (marca como falsas muchas voces reales con el umbral de 0,5) y el test tiene pocos locutores. Las tablas completas están en `evaluation/results/metrics_by_scenario.md`.
+
+## Demo: detectar y clonar tu voz
+
+En Windows, desde la raíz del repositorio:
+
+```
+.\demo_clonar_voz.bat
 ```
 
-- `file_path`: ruta relativa al archivo de audio.
-- `label`: `0` para voz real y `1` para voz sintética.
-- `speaker_id`: identificador seudónimo del hablante; debe permitir separar hablantes entre particiones.
-- `tts_engine`: motor generador del audio sintético o `none` para voz real.
-- `split`: partición del experimento, normalmente `train`, `val` o `test`.
-- `condition`: condición de audio, por ejemplo `clean`, `whatsapp_opus`, `phone_8khz` o `noise_10db`.
+La primera vez crea el entorno `demo-voz` (Python 3.12, PyTorch 2.8, transformers 4.57, coqui-tts) y descarga XTTS-v2 (~1,8 GB). Después abre http://127.0.0.1:7860.
 
-Todos los audios WAV deben estar en mono, a 16 kHz y tener exactamente 4,0 segundos (64 000 muestras). Las particiones se deben asignar evitando que un mismo hablante aparezca en más de una partición. Los audios de muestra pueden almacenarse en `data/sample/`; los datos procesados y los pesos de modelos no se versionan.
+1. Graba al menos **10 s** de voz en «Audio de entrada»: los tres modelos dan su probabilidad de falso.
+2. «Clonar mi voz»: XTTS-v2 dice la frase del cuadro con tu voz (~20–40 s en CPU) y los modelos analizan el clon.
+3. «Pasar el clon por WhatsApp»: el mismo clon, comprimido con Opus, analizado otra vez.
 
-## Estructura del repositorio
+En otros sistemas: `python -m app.app` en un entorno con esas versiones. Sin coqui-tts la demo funciona igual, sin el botón de clonar (`--sin-clonador` lo desactiva).
 
-```text
+> **Versiones de XTTS-v2.** XTTS-v2 necesita **transformers 4.57** y **PyTorch 2.8**. Con versiones más nuevas falla, y la solución de «parchear» su función `forward` produce clones ininteligibles (ver la incidencia más abajo). No parchees XTTS-v2: fija esas versiones.
+
+## Estructura
+
+```
 data/
-  sample/
-    real/
-    fake/
-  processed/
-    real/
-    fake_xtts/
-    fake_cross_tts/
-    degraded/
-      whatsapp_opus/
-      phone_8khz/
-      noise_10db/
-features/
+  build_full_dataset.py      voz real de Multilingual LibriSpeech (es) + normalización
+  add_team_voices.py         grabaciones del equipo (solo test)
+  fix_fake_audios.py         falsos de edge-tts (10 voces en train/val, 4 nuevas en test)
+  anadir_xtts.py             clones de XTTS-v2 de los locutores de cada partición
+  create_degraded_test.py    WhatsApp, llamada y ruido sobre el test
+  metadata.csv               índice: file_path, label, speaker_id, tts_engine, condition, split
+  metadata_solo_edge.csv     índice anterior, solo con edge-tts
+  sample/demo/               4 audios de ejemplo para la demo
+features/extract_features.py MFCC (40) y Log-Mel (128 × 126)
 models/
-  baseline/
-  cnn_spectral/
-  wav2vec/
+  cnn_spectral/              baseline_mfcc.joblib, best_cnn.pt, infer.py, reentrenar_cnn_y_baseline.py
+  wav2vec/                   model.py, train.py, infer.py, best_w2v.pt (solo capas ajustadas, fp16)
+notebooks/02_baseline_y_cnn.ipynb
 evaluation/
-  results/
+  predictors.py              registro común: predict(wav_path) -> probabilidad de falso
+  evaluate_all.py            escenarios, métricas (AUC, EER, F1…) y figuras
+  results/                   modelos finales (edge-tts + XTTS-v2)
+  results_solo_edge/         modelos entrenados solo con edge-tts
 app/
-notebooks/
-build_sample_dataset.py
-requirements.txt
+  app.py                     demo Gradio
+  clonador.py                clonación en directo con XTTS-v2
+demo_clonar_voz.bat          lanza la demo (Windows)
+entrenar_con_xtts.bat        pipeline completo con GPU (Windows)
 ```
 
-`data/sample/` contiene ejemplos pequeños para desarrollo; `data/processed/` organiza las clases y condiciones experimentales. `features/` almacena código o artefactos de extracción de características, `models/` separa las familias de modelos, `evaluation/` contiene evaluación y resultados, `app/` aloja la interfaz de demostración y `notebooks/` los análisis exploratorios.
+Todos los audios son WAV mono a 16 kHz de exactamente 4 s, con recorte de silencios y pico a 0,95. Ningún locutor real aparece en dos particiones y cada clon queda en la partición de la persona a la que imita. Los audios (`data/processed/`) no se versionan: se comparten aparte como `processed.zip`.
 
-## Reparto de módulos del equipo
+## Reproducir los resultados
 
-- **Datos y preparación:** mantener el manifiesto, generar o validar muestras, normalizar audio y preparar las variantes de `data/processed/`.
-- **Características y baseline:** implementar extracción de características acústicas en `features/` y modelos clásicos en `models/baseline/`.
-- **Modelos de voz:** desarrollar y comparar la CNN espectral en `models/cnn_spectral/` y el enfoque basado en wav2vec en `models/wav2vec/`.
-- **Evaluación:** diseñar particiones sin fuga de hablantes, medir resultados por motor y condición, y guardar informes en `evaluation/results/`.
-- **Aplicación e integración:** exponer inferencia y resultados mediante `app/`, integrar los módulos y mantener los experimentos reproducibles.
-
-## Instalación
-
-Instala las dependencias base con:
+Desde la raíz, con `processed.zip` descomprimido dentro de `data/`:
 
 ```bash
 pip install -r requirements.txt
+python data/fix_fake_audios.py                          # falsos de edge-tts (si no vienen en el zip)
+python data/anadir_xtts.py                              # clones de XTTS-v2 (GPU recomendada)
+python data/create_degraded_test.py                     # WhatsApp, llamada y ruido
+python -m evaluation.evaluate_all --recompute --results-dir evaluation/results_solo_edge   # opcional: modelos anteriores
+python models/cnn_spectral/reentrenar_cnn_y_baseline.py # baseline y CNN 2D
+python -m models.wav2vec.train --epochs 10 --patience 3 # Wav2Vec2
+python -m evaluation.evaluate_all --recompute           # métricas y figuras en evaluation/results/
 ```
 
-La generación de algunas muestras puede requerir herramientas externas como `ffmpeg` y acceso a los conjuntos de datos o servicios TTS correspondientes.
+`entrenar_con_xtts.bat` ejecuta seguidos los pasos de los clones a la evaluación final, con GPU NVIDIA, en un entorno conda llamado `deepfake-voz` con PyTorch 2.8 (CUDA), transformers 4.57 y coqui-tts. Semillas fijadas a 42. `python -m evaluation.evaluate_all --plots-only` rehace tablas y figuras desde `predictions.csv` sin audios ni modelos.
 
-### Añadir muestras clonadas con XTTS-v2
+## Incidencia: los primeros clones de XTTS-v2 eran balbuceo
 
-Desde la raíz del repositorio y con el entorno Conda `deepfake-voz` activo (CUDA, `ffmpeg` y el snapshot local de XTTS-v2 disponibles):
+En la primera versión del dataset, todos los clones de XTTS-v2 eran ininteligibles («no, no, no…», «leco, leco…»). Lo detectamos al transcribir con Whisper: la voz real y edge-tts salían bien, y ninguno de los 27 clones revisados decía su frase. El script de generación sustituía la función `forward` del GPT interno de XTTS para usarlo con un transformers reciente, y lo hacía con las capas de GPT-2 (`transformer.wte`, `position_ids`) en lugar de las de XTTS. Los modelos entrenados con aquellos datos daban AUC 1,0 en validación porque distinguían habla de balbuceo. La lección: una métrica perfecta hay que investigarla antes de celebrarla, y los datos sintéticos hay que verificarlos, no solo los modelos.
 
-```powershell
-C:\Users\santi\miniconda3\envs\deepfake-voz\python.exe data\add_xtts_samples.py
-```
+## Créditos
 
-El script reemplaza 160 fakes limpios de `train`, 32 de `val` y 32 de `test`, conserva su referencia real y regenera las copias degradadas seleccionadas de test. Actualiza `tts_engine` sin cambiar el tamaño ni el balance del manifiesto.
-
-## Wav2Vec2, evaluación forense y demo
-
-Todos los comandos se ejecutan desde la raíz del repositorio, con `data/processed/` ya descomprimido.
-
-### 1. Entrenar el modelo Wav2Vec2 (`models/wav2vec/`)
-
-```bash
-python -m models.wav2vec.train
-```
-
-- Backbone `facebook/wav2vec2-base` (la primera vez se descargan unos 360 MB de Hugging Face).
-- Se congelan el extractor convolucional y las primeras 10 capas Transformer; se ajustan las 2 últimas y una cabeza `Dropout + Linear` sobre el *mean pooling* temporal de la forma de onda cruda.
-- Early stopping con el mismo criterio que la CNN (ROC-AUC y, en empate, val loss). Solo usa `train` y `val`.
-- Guarda `best_w2v.pt` (solo las capas entrenadas y la cabeza, en float16, unos 30 MB, por lo que cabe en GitHub), `training_history.csv` y `training_curves.png`.
-- Opciones útiles: `--trainable-layers 4`, `--epochs 20`, `--batch-size 4` (si falta memoria), `--augment` (ganancia, desplazamiento y ruido suave) o `--backbone facebook/wav2vec2-xls-r-300m`.
-- Prueba rápida sin el dataset completo: `python -m models.wav2vec.train --metadata data/sample/metadata_sample.csv --epochs 2`.
-
-Inferencia, con la misma firma que la CNN:
-
-```python
-from models.wav2vec.infer import predict_w2v
-predict_w2v("ruta/audio.wav")  # -> float en [0, 1], probabilidad de fake
-```
-
-### 2. Evaluación forense (`evaluation/`)
-
-```bash
-python -m evaluation.evaluate_all
-```
-
-Evalúa Baseline RF, CNN 2D y Wav2Vec2 sobre `split == test` en siete escenarios: limpio XTTS, Cross-TTS (edge-tts), limpio total, WhatsApp Opus, llamada 8 kHz, ruido y voces del equipo. Las predicciones se guardan en caché en `evaluation/results/predictions.csv`, de modo que si se reentrena un solo modelo basta con borrar su columna o usar `--recompute`. Genera:
-
-- `metrics_by_scenario.csv` y `.md`: AUC, EER, F1, accuracy, precisión y recall.
-- `metrics_engine_condition.csv`: desglose por motor TTS y condición de canal.
-- `figures/`: `auc_motor_condicion.png`, `roc_por_escenario.png`, `roc_<modelo>.png`, `eer_comparativa.png`, `f1_comparativa.png`, `eer_heatmap.png` y `matrices_confusion.png`.
-
-Con `--plots-only` se rehacen las tablas y las gráficas a partir de `predictions.csv`, sin necesidad de los audios ni de los modelos.
-
-`evaluation/predictors.py` reúne los tres modelos con la firma `f(wav_path) -> float` y omite cualquiera cuyos pesos no estén disponibles. El baseline actual se reentrenó con 200 árboles, `random_state=42` y el split train; `scikit-learn` ejecuta este Random Forest en CPU.
-
-#### Resultados en test
-
-Resultados de la última ejecución de `evaluation.evaluate_all --recompute`. «Limpio · XTTS» contiene 133 audios reales y las 32 muestras clonadas de test; las métricas completas por escenario y condición están en los CSV indicados arriba.
-
-| Escenario | n | Modelo | ROC-AUC | EER | F1 (umbral 0,5) | Accuracy |
-|---|---:|---|---:|---:|---:|---:|
-| Limpio · XTTS | 165 | Baseline RF | 0.851 | 0.180 | 0.525 | 0.824 |
-| Limpio · XTTS | 165 | CNN 2D | 1.000 | 0.000 | 1.000 | 1.000 |
-| Limpio · XTTS | 165 | Wav2Vec2 | 0.994 | 0.015 | 0.928 | 0.970 |
-| Limpio · todo | 266 | Baseline RF | 0.760 | 0.338 | 0.589 | 0.680 |
-| Limpio · todo | 266 | CNN 2D | 0.699 | 0.372 | 0.663 | 0.748 |
-| Limpio · todo | 266 | Wav2Vec2 | 0.945 | 0.109 | 0.762 | 0.801 |
-
-En las 32 clonaciones XTTS limpias, CNN y Wav2Vec2 muestran alta discriminación; el baseline también supera el azar por AUC, aunque su F1 al umbral fijo es menor. AUC y F1 miden aspectos distintos y el resultado debe interpretarse considerando el tamaño reducido del subconjunto XTTS de test.
-
-### 3. Demo web (`app/`)
-
-```bash
-python -m app.app            # http://127.0.0.1:7860
-python -m app.app --share    # enlace público temporal para el tribunal
-```
-
-Permite subir un audio o grabar con el micrófono. El audio se normaliza igual que el dataset (16 kHz mono, recorte de silencios, pico a 0,95 y ventanas de 4 s; con audios largos se promedian hasta 3 ventanas). La demo muestra el espectrograma Log-Mel que recibe la CNN y la probabilidad de fake de cada modelo.
+PyTorch, Hugging Face Transformers (`facebook/wav2vec2-base`, Whisper), Coqui TTS (XTTS-v2), edge-tts, librosa, scikit-learn, XGBoost, Gradio y FFmpeg. Voz real: Multilingual LibriSpeech (Pratap et al., 2020).

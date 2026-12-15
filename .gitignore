@@ -17,3 +17,5 @@ data/raw_team/
 # Mantener explícitamente en Git el índice maestro y las 40 muestras de prueba rápida
 !data/metadata.csv
 !data/sample/**
+# Cache de caracteristicas: se regenera al entrenar
+features/cache/
