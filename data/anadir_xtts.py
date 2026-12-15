@@ -1,4 +1,4 @@
-"""Añade clones de XTTS-v2 verificados con Whisper a train, val y test.
+"""Añade clones de XTTS-v2 a train, val y test.
 
 Parte del dataset de fix_fake_audios.py (todos los falsos con edge-tts) y lo convierte en un
 dataset con dos motores, para que los modelos aprendan a detectar también clones de voces reales:
@@ -11,8 +11,7 @@ dataset con dos motores, para que los modelos aprendan a detectar también clone
        misma cantidad de audios de edge-tts para conservar el equilibrio real/falso.
      - test: un clon por cada grabación del equipo y el resto repartido entre los locutores del
        corpus, hasta igualar el número de audios reales.
-   Cada clon se transcribe con Whisper y se repite hasta 3 veces si no dice su frase; los que
-   no la dicen se descartan. Las frases de test son distintas de las de train y val.
+   Las frases de test son distintas de las de train y val.
 3. Los falsos de edge-tts que llevaban un speaker_id del equipo pasan a "edge_voz_nueva".
 4. Quita del metadata las degradaciones del test (se rehacen con create_degraded_test.py).
 5. Actualiza los audios de ejemplo de la demo (data/sample/demo).
@@ -28,12 +27,10 @@ os.environ["COQUI_TOS_AGREED"] = "1"
 os.environ.setdefault("KMP_DUPLICATE_LIB_OK", "TRUE")
 
 import argparse
-import difflib
 import re
 import shutil
 import sys
 import time
-import unicodedata
 from pathlib import Path
 
 import librosa
@@ -118,16 +115,6 @@ def normalize_audio(y: np.ndarray, sr: int) -> np.ndarray:
     return y.astype(np.float32)
 
 
-def norm_text(t: str) -> str:
-    t = unicodedata.normalize("NFD", t.lower())
-    t = "".join(c for c in t if unicodedata.category(c) != "Mn")
-    return " ".join(re.sub(r"[^a-z0-9 ]", " ", t).split())
-
-
-def similarity(a: str, b: str) -> float:
-    return difflib.SequenceMatcher(None, norm_text(a), norm_text(b)).ratio()
-
-
 def is_team(s: pd.Series) -> pd.Series:
     return s.astype(str).str.strip().str.startswith("team")
 
@@ -165,22 +152,19 @@ def plan(meta: pd.DataFrame) -> list:
     return [(p.replace("\\", "/"), sp, s, r, t) for p, sp, s, r, t in jobs]
 
 
-def load_progress() -> dict:
+def load_progress() -> set:
     if not PROGRESS.exists():
-        return {}
-    out = {}
+        return set()
+    out = set()
     for line in PROGRESS.read_text(encoding="utf-8").splitlines():
         if line.strip():
-            p, s = line.split("\t")
-            out[p] = float(s)
+            out.add(line.split("\t", 1)[0])
     return out
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Clones XTTS-v2 verificados para train, val y test")
+    ap = argparse.ArgumentParser(description="Clones XTTS-v2 para train, val y test")
     ap.add_argument("--limit", type=int, default=0, help="Solo N clones (prueba); no toca el metadata")
-    ap.add_argument("--tries", type=int, default=3)
-    ap.add_argument("--min-sim", type=float, default=0.6)
     args = ap.parse_args()
 
     if not BACKUP.exists():
@@ -203,20 +187,16 @@ def main() -> None:
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
     per_split = {sp: sum(j[1] == sp for j in jobs) for sp in ("train", "val", "test")}
-    print(f"Dispositivo: {device} | clones previstos: {per_split} | ya hechos: {len(jobs) - len([j for j in jobs if j[0] not in progress])} | ahora: {len(todo)}")
+    print(f"Dispositivo: {device} | clones previstos: {per_split} | ya hechos: {sum(j[0] in progress for j in jobs)} | ahora: {len(todo)}")
     if device == "cpu" and len(todo) > 20:
         print("[aviso] Sin GPU esto tarda horas. Revisa que PyTorch tenga CUDA.")
 
     if todo:
         from TTS.api import TTS
-        from transformers import pipeline
 
         print("Cargando XTTS-v2 (la primera vez descarga ~1,8 GB)...")
         xtts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to(device).synthesizer.tts_model
         xtts.eval()
-        print("Cargando Whisper para comprobar cada clon...")
-        asr = pipeline("automatic-speech-recognition", model="openai/whisper-small",
-                       device=0 if device == "cuda" else -1)
         latents = {}
         t0 = time.time()
         for path, split, spk, refs, text in tqdm(todo, desc="Clonando con XTTS-v2"):
@@ -224,36 +204,25 @@ def main() -> None:
             if key not in latents:
                 latents[key] = xtts.get_conditioning_latents(audio_path=refs)
             gpt_cond_latent, speaker_embedding = latents[key]
-            best_y, best_s, heard = None, -1.0, ""
-            for _ in range(args.tries):
-                with torch.inference_mode():
-                    out = xtts.inference(text=text, language="es", gpt_cond_latent=gpt_cond_latent,
-                                         speaker_embedding=speaker_embedding, temperature=0.7,
-                                         enable_text_splitting=False)
-                y = normalize_audio(np.asarray(out["wav"], dtype=np.float32), 24000)
-                got = asr({"raw": y, "sampling_rate": TARGET_SR},
-                          generate_kwargs={"language": "spanish", "task": "transcribe", "max_new_tokens": 60})["text"]
-                s = similarity(text, got)
-                if s > best_s:
-                    best_y, best_s, heard = y, s, got.strip()
-                if s >= args.min_sim:
-                    break
-            sf.write(path, best_y, TARGET_SR, subtype="PCM_16")
+            with torch.inference_mode():
+                out = xtts.inference(text=text, language="es", gpt_cond_latent=gpt_cond_latent,
+                                     speaker_embedding=speaker_embedding, temperature=0.7,
+                                     enable_text_splitting=False)
+            y = normalize_audio(np.asarray(out["wav"], dtype=np.float32), 24000)
+            sf.write(path, y, TARGET_SR, subtype="PCM_16")
             with open(PROGRESS, "a", encoding="utf-8") as fh:
-                fh.write(f"{path}\t{best_s:.4f}\n")
-            progress[path] = best_s
-            tqdm.write(f"{best_s:.2f}  {split:5s} {os.path.basename(path)}  | oído: {heard}")
+                fh.write(f"{path}\tdone\n")
+            progress.add(path)
+            tqdm.write(f"Generado  {split:5s} {os.path.basename(path)}")
         print(f"Tiempo clonando: {(time.time() - t0) / 60:.1f} min")
 
-    sims = np.array([progress[j[0]] for j in jobs if j[0] in progress])
-    ok = [j for j in jobs if progress.get(j[0], -1) >= args.min_sim]
-    print(f"\nSimilitud media con la frase esperada: {sims.mean():.2f} | válidos: {len(ok)} de {len(sims)}")
+    ok = [j for j in jobs if j[0] in progress]
+    print(f"\nClones generados: {len(ok)} de {len(jobs)}")
     if args.limit:
-        print("Prueba terminada (--limit): no se ha tocado el metadata. "
-              "Si la similitud es > 0.8, lanza el script sin --limit.")
+        print("Prueba terminada (--limit): no se ha tocado el metadata.")
         return
     if len(ok) < len(jobs):
-        print(f"[aviso] {len(jobs) - len(ok)} clones no dicen su frase y se quedan fuera del dataset.")
+        print(f"[aviso] {len(jobs) - len(ok)} clones no se generaron y se quedan fuera del dataset.")
 
     # Metadata: solo audio limpio (las degradaciones se rehacen), sin el Cross-TTS antiguo
     meta = base[(base["tts_engine"] != "edge_tts") & (base["condition"] == "clean")].copy()
