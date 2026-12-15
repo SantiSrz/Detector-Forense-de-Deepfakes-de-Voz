@@ -67,6 +67,16 @@ pip install -r requirements.txt
 
 La generación de algunas muestras puede requerir herramientas externas como `ffmpeg` y acceso a los conjuntos de datos o servicios TTS correspondientes.
 
+### Añadir muestras clonadas con XTTS-v2
+
+Desde la raíz del repositorio y con el entorno Conda `deepfake-voz` activo (CUDA, `ffmpeg` y el snapshot local de XTTS-v2 disponibles):
+
+```powershell
+C:\Users\santi\miniconda3\envs\deepfake-voz\python.exe data\add_xtts_samples.py
+```
+
+El script reemplaza 160 fakes limpios de `train`, 32 de `val` y 32 de `test`, conserva su referencia real y regenera las copias degradadas seleccionadas de test. Actualiza `tts_engine` sin cambiar el tamaño ni el balance del manifiesto.
+
 ## Wav2Vec2, evaluación forense y demo
 
 Todos los comandos se ejecutan desde la raíz del repositorio, con `data/processed/` ya descomprimido.
@@ -105,36 +115,22 @@ Evalúa Baseline RF, CNN 2D y Wav2Vec2 sobre `split == test` en siete escenarios
 
 Con `--plots-only` se rehacen las tablas y las gráficas a partir de `predictions.csv`, sin necesidad de los audios ni de los modelos.
 
-`evaluation/predictors.py` reúne los tres modelos con la firma `f(wav_path) -> float` y omite cualquiera cuyos pesos no estén disponibles. Si el `baseline_mfcc.joblib` original (guardado con scikit-learn 1.3.2) no se puede abrir con la versión instalada, reentrena el mismo Random Forest (200 árboles, `random_state=42`, split train) y lo guarda como `baseline_mfcc_sklearn<versión>.joblib`.
+`evaluation/predictors.py` reúne los tres modelos con la firma `f(wav_path) -> float` y omite cualquiera cuyos pesos no estén disponibles. El baseline actual se reentrenó con 200 árboles, `random_state=42` y el split train; `scikit-learn` ejecuta este Random Forest en CPU.
 
 #### Resultados en test
 
-ROC-AUC por motor TTS registrado y condición de canal (`evaluation/results/metrics_engine_condition.csv`; `n` es el número de audios del grupo):
+Resultados de la última ejecución de `evaluation.evaluate_all --recompute`. «Limpio · XTTS» contiene 133 audios reales y las 32 muestras clonadas de test; las métricas completas por escenario y condición están en los CSV indicados arriba.
 
-| Motor TTS | Condición | n | Baseline RF | CNN 2D | Wav2Vec2 |
-|---|---|---:|---:|---:|---:|
-| `edge_tts_us` | Limpio | 169 | 0.982 | 1.000 | 1.000 |
-| `edge_tts_us` | WhatsApp Opus | 169 | 0.976 | 1.000 | 1.000 |
-| `edge_tts_us` | Llamada 8 kHz | 169 | 0.951 | 0.972 | 0.993 |
-| `edge_tts_us` | Ruido | 169 | 0.951 | 0.643 | 0.937 |
-| `edge_tts_ar` | Limpio | 169 | 0.930 | 1.000 | 0.997 |
-| `edge_tts_ar` | WhatsApp Opus | 169 | 0.940 | 1.000 | 0.996 |
-| `edge_tts_ar` | Llamada 8 kHz | 169 | 0.913 | 0.953 | 1.000 |
-| `edge_tts_ar` | Ruido | 169 | 0.761 | 0.643 | 0.722 |
-| `edge_tts` (Cross-TTS) | Limpio | 194 | 0.472 | 0.867 | 0.921 |
-| `edge_tts` (Cross-TTS) | WhatsApp Opus | 194 | 0.409 | 0.882 | 0.919 |
-| `edge_tts` (Cross-TTS) | Llamada 8 kHz | 194 | 0.316 | 0.802 | 0.781 |
-| `edge_tts` (Cross-TTS) | Ruido | 194 | 0.445 | 0.628 | 0.701 |
+| Escenario | n | Modelo | ROC-AUC | EER | F1 (umbral 0,5) | Accuracy |
+|---|---:|---|---:|---:|---:|---:|
+| Limpio · XTTS | 165 | Baseline RF | 0.851 | 0.180 | 0.525 | 0.824 |
+| Limpio · XTTS | 165 | CNN 2D | 1.000 | 0.000 | 1.000 | 1.000 |
+| Limpio · XTTS | 165 | Wav2Vec2 | 0.994 | 0.015 | 0.928 | 0.970 |
+| Limpio · todo | 266 | Baseline RF | 0.760 | 0.338 | 0.589 | 0.680 |
+| Limpio · todo | 266 | CNN 2D | 0.699 | 0.372 | 0.663 | 0.748 |
+| Limpio · todo | 266 | Wav2Vec2 | 0.945 | 0.109 | 0.762 | 0.801 |
 
-Conclusiones de `evaluation/results/metrics_by_scenario.csv` (umbral de clasificación 0,5):
-
-- En el conjunto limpio completo (n = 266), Wav2Vec2 obtiene el mejor resultado (AUC 0.963, F1 0.829), seguido de la CNN (0.939, 0.650) y el baseline (0.734, 0.457).
-- En WhatsApp, Wav2Vec2 mantiene AUC 0.962 y F1 0.833. La CNN alcanza AUC 0.946, pero su F1 es 0.388; un buen AUC no garantiza una clasificación bien calibrada al umbral fijo.
-- En llamada telefónica, Wav2Vec2 logra AUC 0.898 y F1 0.388; la CNN obtiene 0.889 y 0.086, y el baseline 0.650 y 0.000.
-- Con ruido, Wav2Vec2 tiene el AUC más alto (0.771) pero F1 0.000; la CNN alcanza F1 0.667 con AUC 0.636. Esto muestra que el umbral 0,5 produce decisiones muy distintas de lo que sugiere el AUC.
-- En Cross-TTS limpio, Wav2Vec2 (AUC 0.921, F1 0.556) y la CNN (0.867, F1 0.000) superan al baseline (0.472, F1 0.000); la generalización sigue dependiendo del motor y del umbral.
-- Para las voces del equipo (n = 24), la CNN alcanza AUC 1.000 y F1 0.909; Wav2Vec2, 0.986 y 0.889; el baseline, 0.868 y 0.700.
-- El escenario «Limpio · XTTS» no tiene métricas válidas en esta ejecución: `metrics_by_scenario.csv` contiene 133 reales y 0 fakes, por lo que AUC y EER quedan vacíos. No debe interpretarse como rendimiento del modelo; hay que alinear el filtro del escenario con los valores `tts_engine` del manifiesto y volver a evaluar.
+En las 32 clonaciones XTTS limpias, CNN y Wav2Vec2 muestran alta discriminación; el baseline también supera el azar por AUC, aunque su F1 al umbral fijo es menor. AUC y F1 miden aspectos distintos y el resultado debe interpretarse considerando el tamaño reducido del subconjunto XTTS de test.
 
 ### 3. Demo web (`app/`)
 

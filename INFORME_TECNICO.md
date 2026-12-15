@@ -1,6 +1,24 @@
 # Informe técnico: Detector Forense de Deepfakes de Voz
 
-Informe elaborado a partir del estado actual del repositorio. La fuente de verdad para los conteos es `data/metadata.csv`; para la evaluación, los CSV de `evaluation/results/`. Los comentarios y textos del README o de los notebooks se contrastan con el código y los artefactos actuales.
+Informe de auditoría del repositorio. La fuente de verdad para los conteos es `data/metadata.csv`; para la evaluación, los CSV de `evaluation/results/`. La actualización siguiente registra el estado posterior a la incorporación de XTTS-v2 y al reentrenamiento; algunas tablas detalladas más abajo conservan la auditoría anterior y se identifican como tales.
+
+## Actualización XTTS-v2 y modelos (15-12-2026)
+
+- `data/metadata.csv` conserva 2.022 filas y el balance 1.011 reales / 1.011 fakes, sin fuga de `speaker_id` entre splits.
+- `data/add_xtts_samples.py` sustituyó 160 fakes limpios de train, 32 de val y 32 de test por clones locales XTTS-v2. Las 32 muestras seleccionadas de test tienen sus copias `whatsapp`, `phone` y `noise` regeneradas y etiquetadas con `tts_engine=xtts_v2`.
+- Los WAV nuevos son mono, PCM_16, 16 kHz, 64.000 muestras y pico 0,95. La distribución limpia XTTS es 160/32/32; contando degradaciones, `xtts_v2` suma 320 filas en el manifiesto.
+- Se reentrenaron `models/cnn_spectral/baseline_mfcc.joblib`, `models/cnn_spectral/best_cnn.pt` y `models/wav2vec/best_w2v.pt`. CNN y Wav2Vec2 entrenaron en CUDA; el Random Forest de scikit-learn se ejecuta en CPU.
+- La evaluación actual (`predictions.csv`, `metrics_by_scenario.csv` y `metrics_engine_condition.csv`) cubre 1.064 audios y contiene las tres predicciones sin valores ausentes.
+
+Resultados actuales para «Limpio · XTTS» (133 reales y 32 fakes; umbral 0,5):
+
+| Modelo | ROC-AUC | EER | F1 | Accuracy |
+|---|---:|---:|---:|---:|
+| Baseline RF | 0,851 | 0,180 | 0,525 | 0,824 |
+| CNN 2D | 1,000 | 0,000 | 1,000 | 1,000 |
+| Wav2Vec2 | 0,994 | 0,015 | 0,928 | 0,970 |
+
+El subconjunto XTTS de test es reducido y no balanceado (133 reales frente a 32 fakes); interpretar F1 y accuracy teniendo en cuenta esa composición. Los CSV de evaluación son la fuente de verdad para las métricas completas.
 
 ## 1. Dataset y Preprocesamiento (`data/`)
 
@@ -23,22 +41,23 @@ Conteo exacto por `tts_engine` (todos los registros `none` son reales; todos los
 |---|---:|---:|---:|
 | `none` | 1.011 | 1.011 | 0 |
 | `edge_tts` | 244 | 0 | 244 |
-| `edge_tts_ar` | 144 | 0 | 144 |
-| `edge_tts_us` | 144 | 0 | 144 |
-| `edge_tts_cl` | 96 | 0 | 96 |
-| `edge_tts_co` | 96 | 0 | 96 |
-| `edge_tts_es` | 96 | 0 | 96 |
-| `edge_tts_mx` | 96 | 0 | 96 |
-| `edge_tts_pe` | 95 | 0 | 95 |
+| `edge_tts_ar` | 80 | 0 | 80 |
+| `edge_tts_us` | 80 | 0 | 80 |
+| `edge_tts_cl` | 58 | 0 | 58 |
+| `edge_tts_co` | 54 | 0 | 54 |
+| `edge_tts_es` | 59 | 0 | 59 |
+| `edge_tts_mx` | 63 | 0 | 63 |
+| `edge_tts_pe` | 53 | 0 | 53 |
+| `xtts_v2` | 320 | 0 | 320 |
 | **Total** | **2.022** | **1.011** | **1.011** |
 
 Distribución de motores por partición:
 
-| Split | `none` | `edge_tts` | `edge_tts_ar` | `edge_tts_us` | `edge_tts_cl` | `edge_tts_co` | `edge_tts_es` | `edge_tts_mx` | `edge_tts_pe` |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| train | 393 | 0 | 0 | 0 | 78 | 79 | 79 | 80 | 77 |
-| val | 86 | 0 | 0 | 0 | 18 | 17 | 17 | 16 | 18 |
-| test | 532 | 244 | 144 | 144 | 0 | 0 | 0 | 0 | 0 |
+| Split | `none` | `edge_tts` | `edge_tts_ar` | `edge_tts_us` | `edge_tts_cl` | `edge_tts_co` | `edge_tts_es` | `edge_tts_mx` | `edge_tts_pe` | `xtts_v2` |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| train | 393 | 0 | 0 | 0 | 42 | 45 | 51 | 54 | 41 | 160 |
+| val | 86 | 0 | 0 | 0 | 16 | 9 | 8 | 9 | 12 | 32 |
+| test | 532 | 244 | 80 | 80 | 0 | 0 | 0 | 0 | 0 | 128 |
 
 Distribución por condición y clase:
 
@@ -55,7 +74,7 @@ Las tres degradaciones se generan solo desde las 266 muestras limpias de test (1
 
 - `data/build_full_dataset.py` toma voz real del subconjunto español de MLS (`facebook/multilingual_librispeech`, streaming); filtra audios de al menos 3 s y limita la recolección a 40 clips por locutor. La normalización común convierte a mono promediando canales, remuestrea a 16 kHz, recorta silencios con `librosa.effects.trim(top_db=25)`, trunca o rellena con ceros hasta 4 s y escala el pico absoluto a `0.95`. Se escriben WAV PCM_16.
 - La generación XTTS original de ese script usa XTTS-v2, español, temperatura `0.7`, sin división de texto y condicionamiento por voz. El script también genera Cross-TTS con `edge_tts` y `ffmpeg`.
-- **Discrepancia de procedencia relevante:** el script actual `data/fix_fake_audios.py` borra y regenera los ficheros limpios ubicados bajo `data/processed/fake_xtts/` usando `edge_tts.Communicate` (concurrencia 6), no la inferencia XTTS del generador original. Actualiza el manifiesto con motores `edge_tts_<región>` según la voz usada. Por tanto, en el estado actual el nombre del directorio `fake_xtts` no basta para afirmar que esos audios se generaron con XTTS-v2; los valores `tts_engine` y el script de regeneración indican Edge-TTS.
+- `data/fix_fake_audios.py` regenera ficheros limpios bajo `data/processed/fake_xtts/` con `edge_tts.Communicate` y actualiza `tts_engine` a `edge_tts_<región>`. Posteriormente, `data/add_xtts_samples.py` reemplazó 224 ficheros seleccionados (160 train, 32 val, 32 test) por clones Coqui XTTS-v2 generados desde el snapshot local; esos registros y sus degradaciones de test están identificados como `xtts_v2`. Los demás fakes de ese directorio siguen siendo Edge-TTS, así que el nombre de carpeta por sí solo no determina la procedencia.
 - `data/create_degraded_test.py` genera:
   - `whatsapp`: codifica y decodifica Opus a 16 kb/s, 16 kHz, mono, y vuelve a normalizar longitud y pico.
   - `phone`: filtro paso alto de 300 Hz y paso bajo de 3.400 Hz, conversión a 8 kHz, remuestreo de vuelta a 16 kHz y normalización.
@@ -70,7 +89,7 @@ Comprobación sobre el manifiesto actual: 16 locutores únicos en train, 3 en va
 
 ### Integridad y diferencias de inventario
 
-`data/metadata.csv` es el universo experimental: tiene 2.022 rutas válidas y únicas. `data/processed/real/` contiene 1.012 WAV en disco, pero solo **612** aparecen en el manifiesto (400 no están referenciados y no cuentan como muestras del experimento). Todos los 551 WAV de `fake_xtts`, 61 de `fake_cross_tts` y los 266 de cada subcarpeta degradada sí están referenciados. `data/sample/metadata_sample.csv` es un manifiesto de desarrollo separado de 40 ejemplos y no forma parte de esos 2.022 registros.
+`data/metadata.csv` es el universo experimental: tiene 2.022 rutas válidas y únicas. `data/processed/real/` contiene 1.012 WAV en disco, pero solo **612** aparecen en el manifiesto (400 no están referenciados y no cuentan como muestras del experimento). Todos los 551 WAV de `fake_xtts`, 61 de `fake_cross_tts` y los 266 de cada subcarpeta degradada sí están referenciados; 224 de esos fakes limpios se sustituyeron por XTTS-v2. `data/sample/metadata_sample.csv` es un manifiesto de desarrollo separado de 40 ejemplos y no forma parte de esos 2.022 registros.
 
 ## 2. Extracción de Características y Baseline (`features/` y `models/baseline/`)
 
@@ -82,7 +101,7 @@ El baseline calcula `librosa.feature.mfcc(..., n_mfcc=40, n_fft=1024, hop_length
 
 ### Random Forest y estado real de `models/baseline/`
 
-El artefacto cargado por la evaluación es `models/cnn_spectral/baseline_mfcc.joblib`; se inspeccionó y es un `sklearn.ensemble.RandomForestClassifier` serializado con scikit-learn 1.10.0. Sus parámetros efectivos son:
+El artefacto cargado por la evaluación es `models/cnn_spectral/baseline_mfcc.joblib`; se inspeccionó y es un `sklearn.ensemble.RandomForestClassifier` serializado con scikit-learn 1.9.1. Sus parámetros efectivos son:
 
 | Parámetro | Valor |
 |---|---|
@@ -98,7 +117,7 @@ El artefacto cargado por la evaluación es `models/cnn_spectral/baseline_mfcc.jo
 
 `models/baseline/` contiene solo `.gitkeep`: no hay en esa carpeta ni entrenador ni pesos. `evaluation/predictors.py` apunta `BASELINE_PATH` a `models/cnn_spectral/baseline_mfcc.joblib`; también contiene una rutina de reentrenamiento RF de compatibilidad que usa 200 árboles, semilla 42 y train. El notebook `notebooks/02_baseline_y_cnn.ipynb` es el entrenamiento disponible: calcula las características de train/val, ajusta RF y XGBoost y guarda el que tenga mayor ROC-AUC de validación. En el entorno auditado XGBoost no está instalado; el RF se pudo entrenar de forma aislada. El notebook, por tanto, no es actualmente un comando reproducible de RF-only sin esa dependencia.
 
-El entrenamiento reciente produjo validación RF `accuracy=1.000`, `F1=1.000`, `ROC-AUC=1.000` (786 train y 172 val); esas métricas no se guardan en el joblib. Las métricas de test que sí son artefactos persistentes se transcriben en el bloque 5. El `predict_baseline()` calcula la media de probabilidad por árbol cuando detecta árboles de sklearn, para mantener probabilidades válidas con formatos de árbol antiguos.
+El RF actual se reentrenó con las 786 filas de train (200 árboles, `random_state=42`, `n_jobs=1`); la implementación de scikit-learn no utiliza CUDA y no conserva métricas de validación en el joblib. El `predict_baseline()` calcula la media de probabilidad por árbol cuando detecta árboles de sklearn, para mantener probabilidades válidas con formatos de árbol antiguos.
 
 ## 3. CNN Espectral 2D (`models/cnn_spectral/`)
 
@@ -120,7 +139,7 @@ La implementación `SpectralCNN` está en `models/cnn_spectral/infer.py` y el c�
 
 El notebook cachea 958 espectrogramas de desarrollo en `features/cache/logmel/` y escribe `features/cache/dev_manifest.csv`: 786 train y 172 val; test no participa. La CNN usa batch size 32, shuffle en train, BCEWithLogitsLoss, AdamW (`lr=1e-3`, `weight_decay=1e-4`), clipping de gradiente a norma 1, y `ReduceLROnPlateau(mode="min", factor=0.5, patience=3)`. Semilla: 42. Límite: 35 épocas; early stopping tras 8 épocas sin mejora, ordenando por `(round(ROC-AUC,6), -val_loss)`. Durante train se aplica SpecAugment probabilístico: con probabilidad 0,5 se enmascara una banda Mel de ancho aleatorio 4–15; independientemente, con probabilidad 0,5 se enmascara un tramo temporal de ancho 4–15. Val no se aumenta.
 
-`best_cnn.pt` contiene los parámetros y configuración espectral; su `val_metrics` actual es accuracy 1,0, F1 1,0, AUC 1,0 y loss `0.00035667089612743014`. El notebook no contiene un módulo de entrenamiento bajo `models/cnn_spectral/`; además, su resumen de consola conserva una línea de baseline hardcodeada de una ejecución anterior, no una lectura de los pesos o métricas actuales.
+`best_cnn.pt` contiene los parámetros y configuración espectral; tras el reentrenamiento en CUDA, `val_metrics` es accuracy 1,0, F1 1,0, AUC 1,0 y loss `0.002455365179420644`. El notebook no contiene un módulo de entrenamiento bajo `models/cnn_spectral/`; además, su resumen de consola conserva una línea de baseline hardcodeada de una ejecución anterior, no una lectura de los pesos o métricas actuales.
 
 ## 4. Modelo Wav2Vec2 (`models/wav2vec/`)
 
@@ -148,17 +167,19 @@ Antes del backbone se normaliza cada waveform con media cero y desviación está
 
 Con `--augment`, se aplica ganancia uniforme entre 0,5 y 1, desplazamiento circular aleatorio de ±1.600 muestras (±0,1 s) y, con probabilidad 0,3, ruido gaussiano a SNR aleatoria de 20–40 dB. No se simulan las degradaciones exactas de test. El bucle no usa autocast ni entrenamiento mixed-precision: el entrenamiento es float32; la conversión a float16 ocurre al serializar los parámetros entrenables.
 
-El checkpoint actual registra `epoch=15`, `n_trainable_layers=2`, 14,2 M parámetros entrenables de 94,4 M y validación accuracy/F1/AUC `1.0` (loss `1.3017245099797228e-05`). `training_history.csv` tiene 15 épocas y `training_curves.png` grafica loss de train/val y AUC/F1 de validación. El dispositivo se selecciona como CUDA si está disponible; si no, CPU.
+El checkpoint actual registra `epoch=6`, `n_trainable_layers=2`, 14,2 M parámetros entrenables de 94,4 M y validación accuracy/F1/AUC `1.0` (loss `0.000324517726724924`). `training_history.csv` tiene 6 épocas y `training_curves.png` grafica loss de train/val y AUC/F1 de validación. Este entrenamiento se ejecutó en CUDA con `HF_HUB_OFFLINE=1` y `TRANSFORMERS_OFFLINE=1`.
 
 ## 5. Resultados Cuantitativos Completos (`evaluation/results/`)
 
 ### Lectura de las métricas
 
-La evaluación toma `split=test` y usa umbral fijo `0.5` para accuracy, F1, precision y recall. AUC mide ordenamiento de scores, no calibración de ese umbral. EER es la tasa donde FPR y FNR quedan más próximas en la curva ROC; el CSV también conserva `eer_threshold`. `metrics_by_scenario.csv` tiene 21 filas (7 escenarios × 3 modelos). `metrics_engine_condition.csv` tiene 36 filas; para cada motor y condición compara los reales de esa condición con los fakes de ese motor. El CSV por motor solo define `auc`, `eer`, `f1` y `n`; no contiene accuracy, precision o recall. El CSV por escenario sí conserva todos esos campos.
+La evaluación toma `split=test` y usa umbral fijo `0.5` para accuracy, F1, precision y recall. AUC mide ordenamiento de scores, no calibración de ese umbral. EER es la tasa donde FPR y FNR quedan más próximas en la curva ROC; el CSV también conserva `eer_threshold`. `metrics_by_scenario.csv` tiene 21 filas (7 escenarios × 3 modelos). `metrics_engine_condition.csv` tiene 48 filas; para cada motor y condición compara los reales de esa condición con los fakes de ese motor. El CSV por motor solo define `auc`, `eer`, `f1` y `n`; no contiene accuracy, precision o recall. El CSV por escenario sí conserva todos esos campos.
 
-**Limitación de cobertura:** «Limpio · XTTS» aparece en el CSV por escenario con `n=133`, `n_real=133`, `n_fake=0`; AUC, EER y su threshold quedan vacíos. `build_scenarios()` selecciona fakes con `tts_engine == "xtts_v2"`, pero el manifiesto actual contiene `edge_tts_us` y `edge_tts_ar` para esos grupos. No se debe presentar ese renglón como medición de XTTS. También `ENGINE_LABELS` solo conoce `xtts_v2` y `edge_tts`; por eso la figura de motor/condición no representa las variantes `edge_tts_us` ni `edge_tts_ar`.
+**Cobertura XTTS actual:** «Limpio · XTTS» contiene 165 audios (133 reales y 32 XTTS), por lo que ya hay métricas válidas. AUC/EER/F1/accuracy son 0,851/0,180/0,525/0,824 para el baseline; 1,000/0,000/1,000/1,000 para CNN; y 0,994/0,015/0,928/0,970 para Wav2Vec2. `ENGINE_LABELS` solo conoce `xtts_v2` y `edge_tts`, así que la figura de motor/condición omite las variantes `edge_tts_us` y `edge_tts_ar` presentes en el CSV.
 
-### `evaluation/results/metrics_by_scenario.csv` — contenido íntegro
+Los bloques CSV siguientes conservan la captura de la evaluación anterior a la incorporación de XTTS-v2; no son las métricas vigentes. Los artefactos actuales en `evaluation/results/` son la fuente de verdad.
+
+### `evaluation/results/metrics_by_scenario.csv` — captura anterior
 
 ```csv
 scenario,model,model_name,n,n_real,n_fake,accuracy,f1,precision,recall,auc,eer,eer_threshold
@@ -185,7 +206,7 @@ Voces del equipo,cnn,CNN 2D (Log-Mel),24,12,12,0.9166666666666666,0.909090909090
 Voces del equipo,w2v,Wav2Vec2,24,12,12,0.875,0.8888888888888888,0.8,1.0,0.9861111111111112,0.125,0.9998582601547241
 ```
 
-### `evaluation/results/metrics_engine_condition.csv` — contenido íntegro
+### `evaluation/results/metrics_engine_condition.csv` — captura anterior
 
 ```csv
 tts_engine,condition,model,auc,eer,f1,n
@@ -229,13 +250,13 @@ edge_tts,noise,w2v,0.7013435227412794,0.36077899667200786,0.0,194
 
 ### Interpretación y figuras
 
-En los escenarios balanceados, Wav2Vec2 obtiene AUC 0,963 en limpio, 0,962 en WhatsApp y 0,898 en teléfono; en Cross-TTS limpio llega a 0,921. El F1 no sigue siempre al AUC: con ruido, Wav2Vec2 presenta AUC 0,771 y F1 0, mientras la CNN da AUC 0,636 y F1 0,667 al umbral 0,5. En Cross-TTS limpio, baseline/CNN tienen F1 0 y Wav2Vec2 0,556. Las voces del equipo (24 clips) dan AUC 1,000 para CNN, 0,986 para Wav2Vec2 y 0,868 para baseline. La separación de umbral debe explicarse junto a AUC; estos resultados no demuestran una calibración universal.
+En el test limpio XTTS, la CNN obtiene AUC/F1 de 1,000/1,000, Wav2Vec2 0,994/0,928 y el baseline 0,851/0,525. En el conjunto limpio total (n=266), AUC/F1 son 0,760/0,589 para baseline, 0,699/0,663 para CNN y 0,945/0,762 para Wav2Vec2. El AUC no sustituye F1 al umbral 0,5 y el subconjunto XTTS de test es pequeño y desbalanceado (133 reales, 32 fakes).
 
 Las nueve figuras actuales de `evaluation/results/figures/` significan:
 
 | Archivo | Qué representa |
 |---|---|
-| `roc_por_escenario.png` | Curvas ROC de los tres modelos en escenarios con ambas clases; anota AUC/EER y `n`. Excluye «Limpio · XTTS» por tener una sola clase. |
+| `roc_por_escenario.png` | Curvas ROC de los tres modelos en escenarios con ambas clases; anota AUC/EER y `n`. Incluye «Limpio · XTTS». |
 | `roc_baseline.png` | Curvas ROC del baseline RF comparadas entre escenarios válidos. |
 | `roc_cnn.png` | Curvas ROC de la CNN comparadas entre escenarios válidos. |
 | `roc_w2v.png` | Curvas ROC de Wav2Vec2 comparadas entre escenarios válidos. |
@@ -262,8 +283,8 @@ Si existe `data/sample/demo/`, `examples()` carga todos sus WAV ordenados por no
 | Ruta | Etiqueta UI | Procedencia actual |
 |---|---|---|
 | `data/sample/demo/1_voz_real_equipo.wav` | Voz real de referencia | Copia exacta de `data/processed/real/real_spk10206_0160.wav`. |
-| `data/sample/demo/2_clon_xtts_equipo.wav` | Clon XTTS de esa voz | Copia exacta de `data/processed/fake_xtts/fake_xtts_spk_10206_0479.wav`. Su ruta cae bajo `fake_xtts`, pero el manifiesto actual registra `edge_tts_us` y `fix_fake_audios.py` regenera ese directorio usando Edge-TTS; la etiqueta UI debe entenderse como histórica, no como prueba de XTTS-v2. |
-| `data/sample/demo/3_clon_xtts_whatsapp.wav` | El clon tras pasar por WhatsApp | Copia exacta de `data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0479_whatsapp.wav`. |
+| `data/sample/demo/2_clon_xtts_equipo.wav` | Clon XTTS de esa voz | Copia actualizada de `data/processed/fake_xtts/fake_xtts_spk_10206_0479.wav`, generada con XTTS-v2 y condicionada con la voz real `spk_10206`. |
+| `data/sample/demo/3_clon_xtts_whatsapp.wav` | El clon tras pasar por WhatsApp | Copia actualizada de `data/processed/test_degraded/whatsapp/fake_xtts_spk_10206_0479_whatsapp.wav`, regenerada desde el clon XTTS-v2. |
 | `data/sample/demo/4_fake_edge_tts.wav` | Fake de edge-tts (motor no visto) | Copia exacta de `data/processed/fake_cross_tts/fake_cross_0000.wav`. |
 
 Los cuatro WAV de demo son de 16 kHz, mono y 4 s. Si la carpeta `demo` no contiene WAV, el fallback carga los dos primeros ficheros ordenados de `data/sample/real/` y los dos primeros de `data/sample/fake/`; son ejemplos de desarrollo y no parte del manifiesto completo. La app se inicia desde la raíz con `python -m app.app` y, por defecto, sirve en `http://127.0.0.1:7860`.
